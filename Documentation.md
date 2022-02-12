@@ -1,5 +1,3 @@
-# Documentation Repomanager
-
 ### Installation de Repomanager
 
 * Première installation
