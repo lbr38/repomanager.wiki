@@ -8,7 +8,7 @@
 
 Un miroir de repo est un "clone" ou une "copie" à l'identique d'un repo distant (hébergé sur un autre serveur). 
 
-La création d'un nouveau miroir passe donc d'abord par l'ajout du repo source que l'on souhaite cloner, si ce n'est pas déjà fait : [Ajouter un repo source](https://github.com/lbr38/repomanager/wiki/Documentation/_edit#cr%C3%A9er-ou-modifier-une-source)
+La création d'un nouveau miroir passe donc d'abord par l'ajout du repo source que l'on souhaite cloner, si ce n'est pas déjà fait : [Ajouter un repo source](https://github.com/lbr38/repomanager/wiki/Documentation-%28WIP%29/_edit#ajouter-ou-modifier-un-repo-source)
 
 Il devient alors possible de créer un nouveau miroir à partir du repo source : 
 
@@ -22,7 +22,7 @@ Il devient alors possible de créer un nouveau miroir à partir du repo source :
 
 (insérer capture)
 
-Repomanager copie l'ensemble des paquets du repo source, les signe (si la signature GPG est activée) et crée les fichiers de metadatas.
+Au cours de l'opération, Repomanager copie l'ensemble des paquets du repo source, les signe (si la signature GPG est activée) et crée les fichiers de metadatas.
 
 Une fois l'opération terminée, le(s) hôte(s) client(s) peuvent alors accéder au repo et installer des paquets en installant le fichier de configuration du repo : (insérer lien)
 
@@ -35,7 +35,17 @@ Tout comme un miroir, le(s) hôte(s) client(s) peuvent alors accéder au repo et
 
 ### Mettre à jour un miroir de repo existant
 
+Les miroirs de repo sont horodatés et figés à leur date de création (le moment où ils ont cloné un repo distant). Il est possible de les mettre à jour afin de récupérer les dernières version de paquets présentes sur le repo source distant dont ils sont originaires.
 
+Il est possible de visualiser le repo source dont est originaire un miroir en survolant l'icone (insérer capture) avec la souris.
+
+Pour mettre à jour un miroir, cliquer sur l'icone (insérer capture). L'activation ou non des paramètres **GPG Check** et **Signer avec GPG** sera demandé.
+
+Au cours de l'opération, Repomanager copie l'ensemble des paquets du repo source, les signe (si la signature GPG est activée) et crée les fichiers de metadatas.
+
+Une fois l'opération terminée, la date du miroir sera modifiée à la date du jour et les paquets du miroir seront accessibles au(x) hôte(s) client(s).
+
+NB: la mise à jour d'un miroir est uniquement possible sur l'environnement par défaut (bas de la chaine) du miroir. Pour plus d'informations concernant les environnements : (insérer lien)
 
 ### Pointer un environnement
 ### Dupliquer un repo
@@ -57,8 +67,8 @@ Tout comme un miroir, le(s) hôte(s) client(s) peuvent alors accéder au repo et
 
 ## Gestion des repos sources
 
-### Créer ou modifier une source
-### Supprimer une source
+### Ajouter ou modifier un repo source
+### Supprimer un repo source
 
 ## Gestion des groupes
 
