@@ -5,7 +5,10 @@
 ## Operations sur les repos
 
 ### Créer un miroir de repo
-La création d'un nouveau miroir passe d'abord par l'ajout du repo source que l'on souhaite cloner, si ce n'est pas déjà fait : [Créer un repo source](https://github.com/lbr38/repomanager/wiki/Documentation/_edit#cr%C3%A9er-ou-modifier-une-source)
+
+Un miroir de repo est un "clone" ou une "copie" à l'identique d'un repo distant (hébergé sur un autre serveur). 
+
+La création d'un nouveau miroir passe donc d'abord par l'ajout du repo source que l'on souhaite cloner, si ce n'est pas déjà fait : [Créer un repo source](https://github.com/lbr38/repomanager/wiki/Documentation/_edit#cr%C3%A9er-ou-modifier-une-source)
 
 Il devient alors possible de créer un nouveau miroir à partir du repo source : 
 
@@ -18,6 +21,10 @@ Il devient alors possible de créer un nouveau miroir à partir du repo source :
 * Le paramètre **Ajouter à un groupe** permet d'ajouter le miroir à un groupe existant à la fin de l'opération. Pour créer un nouveau groupe : [Créer un groupe](https://github.com/lbr38/repomanager/wiki/Documentation/_edit#cr%C3%A9er-un-groupe-de-repos)
 
 (insérer capture)
+
+Repomanager copie l'ensemble des paquets du repo source, les signe (si la signature a été activée) et crée les différents fichiers de metadatas.
+
+Une fois l'opération terminée, le(s) hôte(s) client(s) peuvent alors accéder au repo et installer des paquets en installant le fichier de configuration du repo : (insérer lien)
 
 ### Créer un repo local
 La création d'un nouveau repo local permet créer un repo qui n'est pas issu d'un repo source distant. L'opération créera un repo vide auquel il sera alors possible de charger des paquets depuis le navigateur.
