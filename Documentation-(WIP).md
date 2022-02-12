@@ -65,6 +65,12 @@ NB: la mise à jour d'un miroir est uniquement possible sur l'environnement par 
 ### Créer une nouvelle tâche récurrente
 ### Supprimer une tâche récurrente
 
+## Gestion des environnements de repo
+
+### Concept d'environnement
+### Créer un environnement
+### Supprimer un environnement
+
 ## Gestion des repos sources
 
 ### Ajouter ou modifier un repo source
@@ -94,7 +100,6 @@ NB: la mise à jour d'un miroir est uniquement possible sur l'environnement par 
 ## Administration de Repomanager
 
 ### Configuration principale
-### Création ou suppression d'environnements
 ### Tâches cron
 ### Vérification des bases de données
 ### Mettre à jour Repomanager
