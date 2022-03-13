@@ -6,13 +6,15 @@
 
 ### Créer un miroir de repo
 
-Un miroir de repo est un "clone" ou une "copie" à l'identique d'un repo distant (hébergé sur un autre serveur). 
+Un miroir de repo est un "clone" ou "copie" à l'identique d'un repo distant (hébergé sur un autre serveur). 
 
 La création d'un nouveau miroir passe donc d'abord par l'ajout du repo source que l'on souhaite cloner, si ce n'est pas déjà fait : [Ajouter un repo source](https://github.com/lbr38/repomanager/wiki/Documentation-%28WIP%29/_edit#ajouter-ou-modifier-un-repo-source)
 
 Il devient alors possible de créer un nouveau miroir à partir du repo source : 
 
-(insérer capture)
+![alt text](https://github.com/lbr38/repomanager-docs/blob/main/screenshots/operations/new/newrepo-1.png?raw=true)
+
+![alt text](https://github.com/lbr38/repomanager-docs/blob/main/screenshots/operations/new/newrepo-2.png?raw=true)
 
 * Le nom du miroir peut être personnalisé ou bien il peut conserver le nom du repo source d'origine (si aucun nom personnalisé n'est spécifié).
 * Sur un système Debian il faut préciser la **distribution** et la **section** que l'on souhaite copier.
@@ -50,8 +52,6 @@ NB: la mise à jour d'un miroir est uniquement possible sur l'environnement par 
 ### Pointer un environnement
 ### Dupliquer un repo
 ### Supprimer un miroir
-### (Debian) Supprimer une distribution et ses miroirs
-### (Debian) Supprimer un repo, ses distributions et ses miroirs
 ### Restaurer un miroir de repo archivé
 ### Supprimer définitivement un miroir de repo archivé
 ### Uploader ou supprimer des paquets d'un repo
