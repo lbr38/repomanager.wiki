@@ -33,6 +33,10 @@ La création d'un nouveau repo local permet créer un repo qui n'est pas issu d'
 
 Cela peut être utile lorsqu'on souhaite publier des paquets personnels, publier un patch zero-day...
 
+<p align="center"><img src="https://github.com/lbr38/repomanager-docs/blob/main/screenshots/operations/new/newrepo-1.png?raw=true" width="850" title="hover text"></p>
+
+<p align="center"><img src="https://github.com/lbr38/repomanager-docs/blob/main/screenshots/operations/new/newrepo-4.png?raw=true" width="450" title="hover text"></p>
+
 Tout comme un miroir, le(s) hôte(s) client(s) peuvent alors accéder au repo et installer des paquets en installant le fichier de configuration du repo : (insérer lien)
 
 ### Mettre à jour un miroir de repo existant
