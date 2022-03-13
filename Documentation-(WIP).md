@@ -12,9 +12,9 @@ La création d'un nouveau miroir passe donc d'abord par l'ajout du repo source q
 
 Il devient alors possible de créer un nouveau miroir à partir du repo source : 
 
-![alt text](https://github.com/lbr38/repomanager-docs/blob/main/screenshots/operations/new/newrepo-1.png?raw=true)
+<p align="center"><img src="https://github.com/lbr38/repomanager-docs/blob/main/screenshots/operations/new/newrepo-1.png?raw=true" width="850" title="hover text"></p>
 
-![alt text](https://github.com/lbr38/repomanager-docs/blob/main/screenshots/operations/new/newrepo-2.png?raw=true)
+<p align="center"><img src="https://github.com/lbr38/repomanager-docs/blob/main/screenshots/operations/new/newrepo-2.png?raw=true" width="450" title="hover text"></p>
 
 * Le nom du miroir peut être personnalisé ou bien il peut conserver le nom du repo source d'origine (si aucun nom personnalisé n'est spécifié).
 * Sur un système Debian il faut préciser la **distribution** et la **section** que l'on souhaite copier.
@@ -22,7 +22,7 @@ Il devient alors possible de créer un nouveau miroir à partir du repo source :
 * Le paramètre **Signer avec GPG** peut être activé ou désactivé en fonction de si l'on souhaite signer les paquets copiés avec une clé GPG. 
 * Le paramètre **Ajouter à un groupe** permet d'ajouter le miroir à un groupe existant à la fin de l'opération. Pour créer un nouveau groupe : [Créer un groupe](https://github.com/lbr38/repomanager/wiki/Documentation/_edit#cr%C3%A9er-un-groupe-de-repos)
 
-(insérer capture)
+<p align="center"><img src="https://github.com/lbr38/repomanager-docs/blob/main/screenshots/operations/new/newrepo-3.png?raw=true" width="850" title="hover text"></p>
 
 Au cours de l'opération, Repomanager copie l'ensemble des paquets du repo source, les signe (si la signature GPG est activée) et crée les fichiers de metadatas.
 
