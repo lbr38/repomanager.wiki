@@ -1,13 +1,17 @@
 ## Installation
 
-
-* First installation
-
 (WIP)
 
 ## Operations on repositories
 
 ### Create a repo mirror
+
+You must first have added one or more source repos to mirror from. Check "Manage sources repositories" section.
+
+Once you have added a source repository, you can create a mirror from it using the "Create a new repo" button:
+
+(insert gif)
+
 
 ### Create a local repo
 
