@@ -1,8 +1,5 @@
 ## Installation
 
-..  code-block:: shell
-    
-    test
 
 * First installation
 
