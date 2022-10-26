@@ -4,18 +4,42 @@
 
 ## Operations on repositories
 
-### Create a repo mirror
+### Create a mirror repo
 
-You must first have added one or more source repos to mirror from. Check "Manage sources repositories" section.
+From the REPOS tab:
 
-Once you have added a source repository, you can create a mirror from it using the "Create a new repo" button:
+1. You must first add one or more source repos to mirror from. Check "Manage sources repositories" section. (insert link)
+2. Use the **Create a new repo** button to show the **Create repo** panel.
+3. Select **mirror** as repo type then complete all required fields
+4. Execute
 
 (insert gif)
+
+Notes:
+
+- Custom repo name is optionnal, if none is specified then the mirror repo will have the same name as the source repo (e.g source repo is named 'nginx' then the mirror repo will be named 'nginx').
 
 
 ### Create a local repo
 
-### Update an existing repo mirror
+From the REPOS tab:
+
+1. Use the **Create a new repo** button to show the **Create repo** panel.
+2. Select **local** as repo type then complete all required fields
+3. Execute
+
+(insert gif)
+
+Notes:
+
+- Custom repo name is optionnal, if none is specified then the mirror repo will have the same name as the source repo (e.g source repo is named 'nginx' then the mirror repo will be named 'nginx').
+- Local repo are always empty when created, you must then add you own .rpm or .deb packages by uploading them from the **Browse** page. (insert link)
+
+### Update an existing mirror repo
+
+From the REPOS tab:
+
+
 
 ### Point an environment
 ### Duplicate a repo
