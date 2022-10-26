@@ -8,7 +8,7 @@
 
 From the REPOS tab:
 
-1. You must first add one or more source repos to mirror from. Check "Manage sources repositories" section. (insert link)
+1. You must first add one or more source repos to mirror from. Check the **Manage sources repositories** section. (insert link)
 2. Use the **Create a new repo** button to show the **Create repo** panel.
 3. Select **mirror** as repo type then complete all required fields
 4. Execute
@@ -18,7 +18,6 @@ From the REPOS tab:
 Notes:
 
 - Custom repo name is optionnal, if none is specified then the mirror repo will have the same name as the source repo (e.g source repo is named 'nginx' then the mirror repo will be named 'nginx').
-
 
 ### Create a local repo
 
@@ -38,6 +37,16 @@ Notes:
 ### Update an existing mirror repo
 
 From the REPOS tab:
+
+
+
+Notes:
+
+- Only mirror repo can be updated.
+
+
+
+
 
 
 
