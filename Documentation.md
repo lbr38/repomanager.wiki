@@ -14,7 +14,7 @@ From the REPOS tab:
 
 1. You must first add one or more source repos to mirror from. Check the [Manage sources repositories](https://github.com/lbr38/repomanager/wiki/Documentation#manage-sources-repositories) section.
 2. Use the **Create a new repo** button to show the **Create repo** panel.
-3. Select **mirror** as repo type then complete all required fields
+3. Select **mirror** as the repo type then complete all the required fields
 4. Confirm and execute
 
 (insert gif)
@@ -28,7 +28,7 @@ Notes:
 From the REPOS tab:
 
 1. Use the **Create a new repo** button to show the **Create repo** panel.
-2. Select **local** as repo type then complete all required fields
+2. Select **local** as the repo type then complete all the required fields
 3. Execute
 
 (insert gif)
