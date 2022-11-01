@@ -8,7 +8,7 @@ Installation
 git clone https://github.com/lbr38/repomanager.git /tmp/repomanager
 ```
 
-2. Execute installation wizard and follow instructions:
+2. Execute the installation wizard and follow the instructions:
 ```
 /tmp/repomanager/repomanager -i
 ```
@@ -19,6 +19,7 @@ git clone https://github.com/lbr38/repomanager.git /tmp/repomanager
 
 Operations on repositories
 ==========================
+
 
 Create a mirror repository
 --------------------------
@@ -36,6 +37,7 @@ From the **REPOS** tab:
 
 - Custom repo name is optionnal, if none is specified then the mirror repo will have the same name as the source repo (e.g source repo is named 'nginx' then the mirror repo will be named 'nginx').
 
+
 Create a local repo
 -------------------
 
@@ -51,6 +53,7 @@ From the **REPOS** tab:
 
 - Custom repo name is optionnal, if none is specified then the mirror repo will have the same name as the source repo (e.g source repo is named 'nginx' then the mirror repo will be named 'nginx').
 - Local repo are always empty when created, you must then add you own .rpm or .deb packages by uploading them from the **Browse** page. (insert link)
+
 
 Update an existing mirror repository
 ------------------------------------
@@ -69,29 +72,51 @@ Notes:
 - Only mirror type repository can be updated.
 
 
+Point an environment on a repository
+------------------------------------
+
+From the **REPOS** tab:
+
+1. Select one or more repository snapshot mirror by checking its checkbox.
+2. Choose **Point an env.**
+3. Specify the environment that will point to the snapshot
+4. Confirm and execute
+
+(insert gif)
 
 
-
-
-Point an environment
---------------------
-
-(needs writing)
-
-Duplicate a repo
-----------------
-
-(needs writing)
-
-Delete a repo snapshot
+Duplicate a repository
 ----------------------
 
-(needs writing)
+From the **REPOS** tab:
 
-Upload and delete package in a repo
------------------------------------
+1. Select one or more repository snapshot mirror by checking its checkbox.
+2. Choose **Duplicate**
+3. Specify the repo name that will be created from the selected repo
+4. Confirm and execute
 
-(needs writing)
+(insert gif)
+
+
+Delete a repository snapshot
+----------------------------
+
+From the **REPOS** tab:
+
+1. Select one or more repository snapshot mirror by checking its checkbox.
+2. Choose **Delete**
+3. Confirm and execute
+
+(insert gif)
+
+
+Upload or delete package in a repository
+----------------------------------------
+
+From the **REPOS** tab:
+
+
+
 
 Rebuild repository metadata
 ---------------------------
