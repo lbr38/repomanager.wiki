@@ -4,7 +4,19 @@
 
 ## Installation
 
+1. Clone the git project: 
+```
+git clone https://github.com/lbr38/repomanager.git /tmp/repomanager
+```
 
+2. Execute installation wizard and follow instructions:
+```
+/tmp/repomanager/repomanager -i
+```
+
+**Note**: it is highly recommended to generate a GPG key when asking as there is actually no way to do it later.
+
+3. Use a web browser to connect and complete the installation using the provided credentials.
 
 ## Operations on repositories
 
