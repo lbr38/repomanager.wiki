@@ -32,13 +32,14 @@ From the **REPOS** tab:
 
 (insert gif)
 
-Notes:
+**Notes**:
 
 - Custom repo name is optionnal, if none is specified then the mirror repo will have the same name as the source repo (e.g source repo is named 'nginx' then the mirror repo will be named 'nginx').
 
-### Create a local repo
+Create a local repo
+-------------------
 
-From the REPOS tab:
+From the **REPOS** tab:
 
 1. Use the **Create a new repo** button to show the **Create repo** panel.
 2. Select **local** as the repo type then complete all the required fields
@@ -46,15 +47,17 @@ From the REPOS tab:
 
 (insert gif)
 
-Notes:
+**Notes**:
 
 - Custom repo name is optionnal, if none is specified then the mirror repo will have the same name as the source repo (e.g source repo is named 'nginx' then the mirror repo will be named 'nginx').
 - Local repo are always empty when created, you must then add you own .rpm or .deb packages by uploading them from the **Browse** page. (insert link)
 
-### Update an existing mirror repo
+Update an existing mirror repo
+------------------------------
 
-From the REPOS tab:
+From the **REPOS** tab:
 
+1. Select 
 
 
 Notes:
