@@ -73,34 +73,92 @@ Notes:
 
 
 
+Point an environment
+--------------------
 
-### Point an environment
-### Duplicate a repo
-### Delete a repo snapshot
-### Upload and delete package in a repo
-### Rebuild a repo metadata
+(needs writing)
 
-## Planned tasks
+Duplicate a repo
+----------------
 
-### Enable planifications
-### Create a new planned task
-### Delete a planned task
+(needs writing)
 
-## Manage repositories environments
+Delete a repo snapshot
+----------------------
 
-### Understand environment concept
-### Create an environment
-### Delete an environnement
+(needs writing)
 
-## Manage sources repositories
+Upload and delete package in a repo
+-----------------------------------
 
-### Add a new source repo
-### Delete a source repo
+(needs writing)
 
-## Manage groups
+Rebuild repository metadata
+---------------------------
 
-### Create a group of repos
-### Delete a group
+(needs writing)
+
+Planned tasks
+=============
+
+Enable planifications
+---------------------
+
+(needs writing)
+
+Create a new planned task
+-------------------------
+
+(needs writing)
+
+Delete a planned task
+---------------------
+
+(needs writing)
+
+Manage repositories environments
+================================
+
+Understand the concept of environment
+-------------------------------------
+
+(needs writing)
+
+Define an environment
+---------------------
+
+(needs writing)
+
+Delete an environnement
+-----------------------
+
+(needs writing)
+
+Manage sources repositories
+===========================
+
+Add a new source repo
+---------------------
+
+(needs writing)
+
+Delete a source repo
+--------------------
+
+(needs writing)
+
+Manage groups
+=============
+
+Create a group of repos
+-----------------------
+
+(needs writing)
+
+Delete a group
+--------------
+
+(needs writing)
 
 ## Manage hosts and profiles
 
