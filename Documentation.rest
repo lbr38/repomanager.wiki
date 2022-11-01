@@ -1,8 +1,7 @@
 (WIP)
 
-
-
-## Installation
+Installation
+============
 
 1. Clone the git project: 
 ```
@@ -18,11 +17,13 @@ git clone https://github.com/lbr38/repomanager.git /tmp/repomanager
 
 3. Use a web browser to connect and complete the installation using the provided credentials.
 
-## Operations on repositories
+Operations on repositories
+==========================
 
-### Create a mirror repo
+Create a mirror repository
+--------------------------
 
-From the REPOS tab:
+From the **REPOS** tab:
 
 1. You must first add one or more source repos to mirror from. Check the [Manage sources repositories](https://github.com/lbr38/repomanager/wiki/Documentation#manage-sources-repositories) section.
 2. Use the **Create a new repo** button to show the **Create repo** panel.
