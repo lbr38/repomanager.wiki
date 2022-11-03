@@ -83,7 +83,8 @@ From the **REPOS** tab:
 3. Specify the environment that will point to the snapshot
 4. Confirm and execute
 
-(insert gif)
+.. image:: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/point-env/point-an-env.gif
+   :target: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/point-env/point-an-env.gif
 
 
 Duplicate a repository
@@ -108,7 +109,8 @@ From the **REPOS** tab:
 2. Choose **Delete**
 3. Confirm and execute
 
-(insert gif)
+.. image:: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/delete-snapshot/delete-snapshot.gif
+   :target: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/delete-snapshot/delete-snapshot.gif
 
 
 Upload or delete package in a repository
