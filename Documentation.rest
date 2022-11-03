@@ -32,7 +32,6 @@ From the **REPOS** tab:
 4. Confirm and execute
 
 .. image:: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/create-mirror/create-mirror.gif
-  :width: 200
 
 
 
