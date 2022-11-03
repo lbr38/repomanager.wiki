@@ -48,7 +48,8 @@ From the **REPOS** tab:
 2. Select **local** as the repo type then complete all the required fields
 3. Confirm and execute
 
-(insert gif)
+.. image:: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/create-local/create-local-repo.gif
+   :target: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/create-local/create-local-repo.gif
 
 **Notes**:
 
@@ -66,7 +67,8 @@ From the **REPOS** tab:
 3. Specify mirroring parameters
 4. Confirm and execute
 
-(insert gif)
+.. image:: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/update-repo/update-repo.gif
+   :target: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/update-repo/update-repo.gif
 
 Notes:
 
