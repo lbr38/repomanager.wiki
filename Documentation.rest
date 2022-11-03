@@ -34,9 +34,6 @@ From the **REPOS** tab:
 .. image:: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/create-mirror/create-mirror.gif
    :target: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/create-mirror/create-mirror.gif
 
-
-
-
 **Notes**:
 
 - Custom repo name is optionnal, if none is specified then the mirror repo will have the same name as the source repo (e.g source repo is named 'nginx' then the mirror repo will be named 'nginx').
