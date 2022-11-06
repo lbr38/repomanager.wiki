@@ -223,10 +223,18 @@ Create a new planned task
 
 From the **PLANIFICATIONS** tab:
 
+1. Use the **PLAN A TASK** right panel to define your plan action.
+2. The plan can either be a single unique task executed once at a defined date and time, or a recurrent task executed on a defined frequency (every hour, every day...).
+3. Select the action you wish the plan to execute (only **Update** is possible at this moment, there will maybe have new features in the future).
+4. Select either one repo or one group of repo to execute the action on.
+5. Specify environment, mirroring and notifications params.
+6. Click the **Plan** button to apply.
 
+(insert gif)
 
-
-
+.. raw:: html
+   
+   <hr>
 
 
 Delete a planned task
