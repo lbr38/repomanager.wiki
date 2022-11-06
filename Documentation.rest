@@ -98,12 +98,13 @@ Duplicate a repository
 
 From the **REPOS** tab:
 
-1. Select one or more repository snapshot mirror by checking its checkbox.
+1. Select the repository(ies) snapshot(s) mirror you want to duplicate by checking its checkbox.
 2. Choose **Duplicate**
-3. Specify the repo name that will be created from the selected repo
+3. Specify the new repo name that will be created from the selected repo(s)
 4. Confirm and execute
 
-(insert gif)
+.. image:: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/duplicate-repo/duplicate-repo.gif
+   :target: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/duplicate-repo/duplicate-repo.gif
 
 
 Delete a repository snapshot
