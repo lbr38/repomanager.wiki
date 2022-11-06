@@ -4,6 +4,11 @@
   :width: 13
   :alt: Browse icon
 
+.. |Delete icon| image:: https://raw.githubusercontent.com/lbr38/repomanager/stable/www/public/resources/icons/bin.svg
+  :width: 13
+  :alt: Delete icon
+
+
 Installation
 ============
 
@@ -240,7 +245,17 @@ From the **PLANIFICATIONS** tab:
 Delete a planned task
 ---------------------
 
-(needs writing)
+From the **PLANIFICATIONS** tab:
+
+1. Use the **PLAN A TASK** right panel to check planned tasks.
+2. Use the |Delete icon| icon to delete a plan.
+
+(insert gif)
+
+.. raw:: html
+   
+   <hr>
+
 
 Manage repositories environments
 ================================
@@ -255,7 +270,7 @@ Define an environment
 
 (needs writing)
 
-Delete an environnement
+Delete an environment
 -----------------------
 
 (needs writing)
