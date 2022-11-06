@@ -54,7 +54,7 @@ From the **REPOS** tab:
 
 1. Use the **Create a new repo** button to show the **Create repo** panel.
 2. Select **local** as the repo type then complete all the required fields
-3. Confirm and executebullseye
+3. Confirm and execute
 
 .. image:: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/create-local/create-local-repo.gif
    :target: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/create-local/create-local-repo.gif
@@ -82,7 +82,7 @@ From the **REPOS** tab:
 .. image:: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/update-repo/update-repo.gif
    :target: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/update-repo/update-repo.gif
 
-Notes:
+**Notes**:
 
 - Only mirror type repository can be updated.
 
@@ -183,20 +183,51 @@ From the **REPOS** tab:
 Rebuild repository metadata
 ---------------------------
 
-(needs writing)
+From the **REPOS** tab:
+
+1. Locate the repo snapshot date you wish to rebuild. It can be either a local or a mirror repository.
+2. Use the **Rebuild** button.
+3. Confirm and execute.
+
+(insert gif)
+
+.. raw:: html
+   
+   <hr>
+
 
 Planned tasks
 =============
 
+Planned tasks can be used to update repositories on specific date and time.
+
 Enable planifications
 ---------------------
 
-(needs writing)
+From the **SETTINGS** tab:
+
+1. Use the slider button to enable plans then save the configuration. A new **PLANIFICATIONS** tab will be available.
+2. Authorize plans to launch repositories updates by enabling **Allow automatic repos updates by plans**.
+3. You can also authorize plans to automaticaly delete old repository snapshots when update is completed. Specify a retention to define how many snapshots must be keeped from deletion.
+4. Enable plan reminders if you wish to receive mail notifications some days before the execution of you plans.
+
+(insert gif)
+
+.. raw:: html
+   
+   <hr>
+
 
 Create a new planned task
 -------------------------
 
-(needs writing)
+From the **PLANIFICATIONS** tab:
+
+
+
+
+
+
 
 Delete a planned task
 ---------------------
