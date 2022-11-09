@@ -389,7 +389,7 @@ From the **REPOS** tab:
 
 **Notes**:
 
-- Repositories that were in the deleted group will be moved in the **Default** group.
+- Repositories that were in the deleted group will be moved to the **Default** group.
 
 .. raw:: html
    
