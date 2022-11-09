@@ -8,6 +8,9 @@
   :width: 13
   :alt: Delete icon
 
+.. |Cog icon| image:: https://raw.githubusercontent.com/lbr38/repomanager/stable/www/public/resources/icons/cog.svg
+  :width: 13
+  :alt: Cog icon
 
 Installation
 ============
@@ -360,12 +363,37 @@ Manage groups
 Create a group of repos
 -----------------------
 
-(needs writing)
+From the **REPOS** tab:
+
+1. Use the **Manage groups** button to show the **REPOS GROUPS** panel.
+2. Specify the name of the group you want to create.
+3. Use the |Cog icon| icon to add or delete repositories from the group.
+
+.. image:: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/groups/create-repo-group.gif
+   :target: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/groups/create-repo-group.gif
+
+.. raw:: html
+   
+   <hr>
 
 Delete a group
 --------------
 
-(needs writing)
+From the **REPOS** tab:
+
+1. Use the **Manage groups** button to show the **REPOS GROUPS** panel.
+2. Use the |Delete icon| icon to delete a group. 
+
+.. image:: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/groups/delete-repo-group.gif
+   :target: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/groups/delete-repo-group.gif
+
+**Notes**:
+
+- Repositories that were in the deleted group will be moved in the **Default** group.
+
+.. raw:: html
+   
+   <hr>
 
 ## Manage hosts and profiles
 
