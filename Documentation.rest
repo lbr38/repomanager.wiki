@@ -36,7 +36,7 @@ Create a mirror repository
 From the **REPOS** tab:
 
 1. You must first add one or more source repos to mirror from. Check the `Manage sources repositories <https://github.com/lbr38/repomanager/wiki/Documentation#manage-sources-repositories>`_ section.
-2. Use the **Create a new repo** button to show the **Create repo** panel.
+2. Use the **Create a new repo** button to show the **CREATE A NEW REPO** panel.
 3. Select **mirror** as the repo type then complete all the required fields
 4. Confirm and execute
 
@@ -57,7 +57,7 @@ Create a local repo
 
 From the **REPOS** tab:
 
-1. Use the **Create a new repo** button to show the **Create repo** panel.
+1. Use the **Create a new repo** button to show the **CREATE A NEW REPO** panel.
 2. Select **local** as the repo type then complete all the required fields
 3. Confirm and execute
 
@@ -284,8 +284,9 @@ This is what the environments have been designed for. To test packages updates o
 
 - There is no limit in the number of environment you can define but you must define one at least. If you don't feel the need of using multiple environments, you can define only one called ** prod** or **latest** for example.
 
-
-
+.. raw:: html
+   
+   <hr>
 
 
 Define an environment
@@ -293,10 +294,20 @@ Define an environment
 
 (needs writing)
 
+.. raw:: html
+   
+   <hr>
+
+
 Delete an environment
 -----------------------
 
 (needs writing)
+
+.. raw:: html
+   
+   <hr>
+
 
 Manage sources repositories
 ===========================
@@ -326,7 +337,22 @@ From the **REPOS** tab:
 Delete a source repo
 --------------------
 
-(needs writing)
+From the **REPOS** tab:
+
+1. Use the **Manage source repos** button to show the **SOURCE REPOSITORIES** panel.
+2. Use the |Delete icon| icon to delete a source repository.
+
+.. image:: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/source-repo/delete-source-repo.gif
+   :target: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/source-repo/delete-source-repo.gif
+
+**Notes**:
+
+- Imported GPG signing key from the source repository will not be deleted.
+
+.. raw:: html
+   
+   <hr>
+
 
 Manage groups
 =============
