@@ -304,7 +304,24 @@ Manage sources repositories
 Add a new source repo
 ---------------------
 
-(needs writing)
+From the **REPOS** tab:
+
+1. Use the **Manage source repos** button to show the **SOURCE REPOSITORIES** panel.
+2. Select the source repository type to add, then define a name for the new source repository, specify its URL and import the public GPG signing key of the repository provided by the editor (optionnal). 
+3. Use the **Add source** button to add the new source repository.
+
+.. image:: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/source-repo/add-source-repo.gif
+   :target: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/source-repo/add-source-repo.gif
+
+**Notes**:
+
+- When adding a **RPM** source repository, the URL can contain following yum variables: $releasever, $basearch. They will be automatically replaced during the repo mirroring process by the value you have defined for **Release version** (SETTINGS tab) and **Arch** (when creating or updating a repo).
+- If you don't import any GPG signing key from the editor, you will not be able to check for GPG signatures when mirroring a repository.
+
+.. raw:: html
+   
+   <hr>
+
 
 Delete a source repo
 --------------------
