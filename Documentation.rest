@@ -284,7 +284,8 @@ Tipically:
 
 This is what the environments have been designed for. To test packages updates on testing environment before updating them on production environment hosts.
 
-(insert captures)
+.. image:: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/environments/environments.png
+   :target: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/environments/environments.png
 
 **Notes**:
 
@@ -298,7 +299,18 @@ This is what the environments have been designed for. To test packages updates o
 Define an environment
 ---------------------
 
-(needs writing)
+From the **SETTINGS** tab:
+
+1. Use the **ENVIRONMENTS** right panel to create a new environment.
+
+.. image:: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/environments/create-env.gif
+   :target: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/environments/create-env.gif
+
+**Notes**:
+
+- The first created environment will be the default env for all operations. It will be displayed with a white label.
+- The last created environment will always be considered as a production environment. It will be displayed with a red label.
+- Environments between first and last envs will be displayed with a white label.
 
 .. raw:: html
    
@@ -306,9 +318,18 @@ Define an environment
 
 
 Delete an environment
------------------------
+---------------------
 
-(needs writing)
+From the **SETTINGS** tab:
+
+1. Use the **ENVIRONMENTS** right panel to delete an environment.
+
+.. image:: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/environments/delete-env.gif
+   :target: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/environments/delete-env.gif
+
+**Notes**:
+
+- Deleting an environment will not delete it from repositories snapshots it was pointing to, to avoid breaking client hosts access.
 
 .. raw:: html
    
@@ -398,6 +419,47 @@ From the **REPOS** tab:
    
    <hr>
 
+
+
+Statistics & metrics
+====================
+
+Enable and configure statistics
+-------------------------------
+
+Visualize repo statistics
+-------------------------
+
+
+Operations log and history
+==========================
+
+Visualize operations and planifications log
+-------------------------------------------
+
+
+Settings
+========
+
+Main configuration
+------------------
+
+Repositories configuration
+--------------------------
+
+Web configuration
+-----------------
+
+Hosts management
+----------------
+
+Manage users
+------------
+
+Update repomanager
+------------------
+
+
 ## Manage hosts and profiles
 
 ### Enable hosts management
@@ -405,27 +467,20 @@ From the **REPOS** tab:
 ### Register a new host
 ### Delete a host
 
-## Statistics & metrics
 
-### Enable statistics
-### Visualize repo statistics
+Debug / troubleshooting
+=======================
 
-## Operations log and history
+Set back permissions on repomanager directories and files
+---------------------------------------------------------
 
-### Visualize operations and planifications log
+If for any reason permissions on repomanager main directories and files are broken, you can use the **repomanager** script to set them back.
 
-## Settings
+```
+/var/lib/repomanager/repomanager -p
+```
 
-### Main configuration
-### Repositories configuration
-### Web configuration
-### Manage users
-### Update repomanager
+Error logs
+----------
 
-## Tips
 
-### Set permissions on repomanager directories and files
-
-## Errors
-
-### Error logs
