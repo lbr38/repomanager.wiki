@@ -219,7 +219,8 @@ From the **SETTINGS** tab:
 3. You can also authorize plans to automaticaly delete old repository snapshots when update is completed. Specify a retention to define how many snapshots must be keeped from deletion.
 4. Enable plan reminders if you wish to receive mail notifications some days before the execution of you plans.
 
-(insert gif)
+.. image:: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/plans/enable-plans.png
+   :target: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/plans/enable-plans.png
 
 .. raw:: html
    
@@ -238,7 +239,8 @@ From the **PLANIFICATIONS** tab:
 5. Specify environment, mirroring and notifications params.
 6. Click the **Plan** button to apply.
 
-(insert gif)
+.. image:: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/plans/create-plan.gif
+   :target: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/plans/create-plan.gif
 
 .. raw:: html
    
@@ -253,7 +255,8 @@ From the **PLANIFICATIONS** tab:
 1. Use the **PLAN A TASK** right panel to check planned tasks.
 2. Use the |Delete icon| icon to delete a plan.
 
-(insert gif)
+.. image:: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/plans/delete-plan.gif
+   :target: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/plans/delete-plan.gif
 
 .. raw:: html
    
