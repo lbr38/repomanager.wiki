@@ -514,18 +514,24 @@ Importing client hosts into Repomanager is possible by using a client side tool 
 
 Hosts that are registered to Repomanager can regulary send their system and packages informations to the server. Repomanager then provides a way to monitor hosts packages and update status through the **MANAGE HOSTS** tab's dashboard. 
 
-.. image:: https://github.com/lbr38/resources/raw/main/screenshots/repomanager/repomanager-5.png?raw=true
-   :target: https://github.com/lbr38/resources/raw/main/screenshots/repomanager/repomanager-5.png?raw=true
-   :width: 400px
+.. raw:: html
 
-.. image:: https://github.com/lbr38/resources/raw/main/screenshots/repomanager/repomanager-3.png?raw=true
-   :target: https://github.com/lbr38/resources/raw/main/screenshots/repomanager/repomanager-3.png?raw=true
-   :width: 400px
+   <div align="center">
+   <a href="https://github.com/lbr38/resources/raw/main/screenshots/repomanager/repomanager-5.png?raw=true">
+   <img src="https://github.com/lbr38/resources/raw/main/screenshots/repomanager/repomanager-5.png?raw=true" width="60%" />
+   </a>
+   </div>
+   
+   <br>
+   
+   <div align="center">
+   <a href="https://github.com/lbr38/resources/raw/main/screenshots/repomanager/repomanager-3.png?raw=true">
+   <img src="https://github.com/lbr38/resources/raw/main/screenshots/repomanager/repomanager-3.png?raw=true" width="60%" />
+   </a>
+   </div>
 
 
-The **MANAGE PROFILES** tab provides a way to configure configuration profiles for hosts, including what repositories they can have access to and packages update exclusions.
-
-
+The **MANAGE PROFILES** tab provides a way to configure configuration profiles for hosts, including what repositories they should have access to update their packages, and what packages they should exclude from update (e.g. critical packages).
 
 
 Enable hosts management
