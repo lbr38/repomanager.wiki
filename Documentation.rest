@@ -491,20 +491,50 @@ Settings
 Main configuration
 ------------------
 
+(needs writing)
+
 Repositories configuration
 --------------------------
+
+(needs writing)
 
 Web configuration
 -----------------
 
+(needs writing)
+
 Hosts management
 ----------------
+
+(needs writing)
 
 Manage users
 ------------
 
+(needs writing)
+
+
 Update repomanager
 ------------------
+
+Check the footer for a new release version available.
+
+From the **SETTINGS** tab:
+
+1. Use the ↻ button to update **Repomanager** to the latest release version available.
+2. Wait until the update process has completed. A window will confirm if the update was successful or print errors if there was.
+3. Use the **Continue** button to acquit and get back to Repomanager.
+
+.. image:: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/update-repomanager/update-repomanager.gif
+   :target: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/update-repomanager/update-repomanager.gif
+
+**Notes**:
+
+- Always use the target **stable** branch to update Repomanager. Any other branch are used for development or testing and could break the application. 
+
+.. raw:: html
+   
+   <hr>
 
 
 Manage hosts and profiles
@@ -567,13 +597,54 @@ From the **SETTINGS** tab:
 Register a new host
 -------------------
 
-Check linupdate documentation
+The host must execute linupdate command line to register to Repomanager. Check linupdate documentation. (insert link)
 
-(insert link)
+.. raw:: html
+   
+   <hr>
+
 
 Delete a host
 -------------
 
+There is two ways to remove a host that was registered to **Repomanager**.
+
+- From the host by using linupdate command line. (insert link)
+
+- From Repomanager **MANAGE HOSTS** tab:
+
+1. Select the host(s) you want to delete.
+2. Use the **Delete** button.
+
+.. image:: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/hosts/delete-host.gif
+   :target: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/hosts/delete-host.gif
+
+**Notes**:
+
+- A deleted host is marked as deleted in database and is not visible anymore in Repomanager but its data remains.
+- To make a host visible again in Repomanager, it has to register again to Repomanager using linupdate. (insert link).
+
+.. raw:: html
+   
+   <hr>
+
+
+Reset a host
+------------
+
+Reseting a host deletes all known data about it.
+
+- From Repomanager **MANAGE HOSTS** tab:
+
+1. Select the host(s) you want to reset.
+2. Use the **Reset** button.
+
+.. image:: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/hosts/reset-host.gif
+   :target: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/hosts/reset-host.gif
+
+.. raw:: html
+   
+   <hr>
 
 
 Debug / troubleshooting
@@ -601,7 +672,7 @@ Uncatched fatal errors are in the vhost error log:
 /var/log/nginx/SERVERNAME.MYDOMAIN.COM_error.log
 ```
 
-Database error are catched and written into:
+Database errors are catched and written into:
 
 ```
 /var/lib/repomanager/logs/exceptions
