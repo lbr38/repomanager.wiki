@@ -510,9 +510,9 @@ Update repomanager
 Manage hosts and profiles
 =========================
 
-Importing client hosts into Repomanager is possible by using a client side tool like `linupdate <https://github.com/lbr38/linupdate>`_
+Importing client hosts into **Repomanager** is possible by using a client side tool like `linupdate <https://github.com/lbr38/linupdate>`_
 
-Hosts that are registered to Repomanager can regulary send their system and packages informations to the server. Repomanager then provides a way to monitor hosts packages and update status through the **MANAGE HOSTS** tab's dashboard. 
+Hosts that are registered to **Repomanager** can regulary send their system and packages informations to the server. The **MANAGE HOSTS** tab's dashboard then provides an easy way to monitor hosts packages and update status. 
 
 .. raw:: html
 
@@ -537,16 +537,43 @@ The **MANAGE PROFILES** tab provides a way to configure configuration profiles f
 Enable hosts management
 -----------------------
 
+From the **SETTINGS** tab:
+
+1. Use the slider button to enable **Manage hosts** then save the configuration. A new **MANAGE HOSTS** tab will be available.
+
+.. image:: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/hosts/enable-host-management.png
+   :target: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/hosts/enable-host-management.png
+
+.. raw:: html
+   
+   <hr>
+
+
 Enable profiles management
 --------------------------
+
+From the **SETTINGS** tab:
+
+1. Use the slider button to enable **Manage profiles** then save the configuration. A new **MANAGE PROFILES** tab will be available.
+
+.. image:: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/profiles/enable-profile-management.png
+   :target: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/profiles/enable-profile-management.png
+
+.. raw:: html
+   
+   <hr>
+
 
 Register a new host
 -------------------
 
 Check linupdate documentation
 
+(insert link)
+
 Delete a host
 -------------
+
 
 
 Debug / troubleshooting
@@ -564,4 +591,24 @@ If for any reason the permissions on repomanager's directories and files are bro
 Error logs
 ----------
 
+Most of Repomanager errors are catched and displayed through explicit error messages in the web interface.
 
+Otherwise here are the locations of log file that could help for debugging or opening an issue:
+
+Uncatched fatal errors are in the vhost error log:
+
+```
+/var/log/nginx/SERVERNAME.MYDOMAIN.COM_error.log
+```
+
+Database error are catched and written into:
+
+```
+/var/lib/repomanager/logs/exceptions
+```
+
+Repomanager systemd service error are written into:
+
+```
+/var/lib/repomanager/logs/service/repomanager-service.log
+```
