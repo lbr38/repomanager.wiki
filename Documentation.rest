@@ -165,8 +165,8 @@ From the **REPOS** tab:
 1. Locate the repo snapshot date in which you want to upload package(s). It can be either a local or a mirror repository.
 2. Click the |Browse icon| icon under the date to explore repository's content.
 3. Use the **UPLOAD PACKAGES** right panel to select and upload packages from your local PC.
-   Valid packages MIME types are: 'application/x-rpm' (.rpm file) and 'application/vnd.debian.binary-package' (.deb file). The server will do a strict check to make sure packages are valid and are not corrupted. If so, an error message will display packages that have not been included to the repository.
-5. To take the new package(s) into account and make them visible from clients, use the **REBUILD REPO** right panel to rebuild the repository's metadata.
+   Valid packages MIME types are: '**application/x-rpm**' (.rpm file) and '**application/vnd.debian.binary-package**' (.deb file). The server will do a strict check to make sure packages are valid and are not corrupted. If so, an error message will display packages that have not been included to the repository.
+4. To take the new package(s) into account and make them visible from clients, use the **REBUILD REPO** right panel to rebuild the repository's metadata.
 
 (insert gif)
 
