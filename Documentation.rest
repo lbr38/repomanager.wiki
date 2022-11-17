@@ -170,6 +170,13 @@ From the **REPOS** tab:
 
 (insert gif)
 
+**Notes**:
+
+- If you encounter errors while uploading files to a repository, it might be caused by upload limitations from PHP or your webserver. Please consider increasing the following values: 
+ - php.ini => upload_max_filesize (must be equal or higher than the file's size you're attempting to upload)
+ - nginx vhost => client_max_body_size (must be higher than the file's size you're attempting to upload)
+- Be sure that the file MIME type is valid.
+
 .. raw:: html
    
    <hr>
