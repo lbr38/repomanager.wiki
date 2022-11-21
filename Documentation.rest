@@ -1,5 +1,3 @@
-(WIP)
-
 .. |Browse icon| image:: https://raw.githubusercontent.com/lbr38/repomanager/stable/www/public/resources/icons/search.svg
   :width: 13
   :alt: Browse icon
@@ -328,7 +326,7 @@ This is what the environments have been designed for. To test packages updates o
 
 **Notes**:
 
-- There is no limit in the number of environment you can define but you must define one at least. If you don't feel the need of using multiple environments, you can define only one called ** prod** or **latest** for example.
+- There is no limit in the number of environment you can define but you must define one at least. If you don't feel the need of using multiple environments, you can define only one called **prod** or **latest** for example.
 
 .. raw:: html
    
