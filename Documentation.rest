@@ -39,7 +39,6 @@ git clone https://github.com/lbr38/repomanager.git /tmp/repomanager
 .. image:: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/installation/install-script.gif
    :target: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/installation/install-script.gif
 
-
 .. raw:: html
    
    <hr>
@@ -178,8 +177,8 @@ From the **REPOS** tab:
    Valid packages MIME types are: '**application/x-rpm**' (.rpm file) and '**application/vnd.debian.binary-package**' (.deb file). The server will do a strict check to make sure packages are valid and are not corrupted. If so, an error message will display packages that have not been included to the repository.
 4. To take the new package(s) into account and make them visible from clients, use the **REBUILD REPO** right panel to rebuild the repository's metadata.
 
-(insert gif)
-
+.. image:: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/upload-package/upload-package.gif
+   :target: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/upload-package/upload-package.gif
 **Notes**:
 
 - If you encounter errors while uploading files to a repository, it might be caused by upload limitations from PHP or your webserver. Please consider increasing the following values: 
@@ -203,7 +202,8 @@ From the **REPOS** tab:
 4. Use the **Delete** button to delete packages.
 5. To take the changes into account, use the **REBUILD REPO** right panel to rebuild the repository's metadata.
 
-(insert gif)
+.. image:: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/delete-package/delete-package.gif
+   :target: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/delete-package/delete-package.gif
 
 .. raw:: html
    
@@ -219,7 +219,8 @@ From the **REPOS** tab:
 2. Use the **Rebuild** button.
 3. Confirm and execute.
 
-(insert gif)
+.. image:: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/rebuild-repo/rebuild-repo.gif
+   :target: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/rebuild-repo/rebuild-repo.gif
 
 .. raw:: html
    
