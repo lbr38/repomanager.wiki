@@ -534,12 +534,12 @@ Manage hosts and profiles
 =========================
 
 
-**Manage hosts**
+Managing hosts
+--------------
 
 - The **MANAGE HOSTS** tab's dashboard then provides an easy way to monitor hosts packages and update status. Hosts that are registered to **Repomanager** regulary send their system and packages informations to the server.
 
    Importing client hosts into **Repomanager** is possible by using a client side tool like `linupdate <https://github.com/lbr38/linupdate>`_
-
 
 .. image:: https://github.com/lbr38/resources/raw/main/screenshots/repomanager/repomanager-5.png?raw=true
    :target: https://github.com/lbr38/resources/raw/main/screenshots/repomanager/repomanager-5.png?raw=true
@@ -548,22 +548,8 @@ Manage hosts and profiles
    :target: https://github.com/lbr38/resources/raw/main/screenshots/repomanager/repomanager-3.png?raw=true
 
 
-**Manage profiles**
-
-- The **MANAGE PROFILES** tab provides a way to create and manage configuration profiles for client hosts, including what repositories they should have access to, to update their packages, and what packages they should exclude from their packages updates (e.g. critical packages).
-
-   Deploying profile configuration on client hosts is possible by using a client side tool like `linupdate <https://github.com/lbr38/linupdate>`_
-
-
-.. image:: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/profiles/manage-profiles.png
-   :target: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/profiles/manage-profiles.png
-
-
-#############################################################
-
-
 Enable hosts management
------------------------
+~~~~~~~~~~~~~~~~~~~~~~~
 
 From the **SETTINGS** tab:
 
@@ -576,22 +562,8 @@ From the **SETTINGS** tab:
 #############################################################
 
 
-Enable profiles management
---------------------------
-
-From the **SETTINGS** tab:
-
-1. Use the slider button to enable **Manage profiles** then save the configuration. A new **MANAGE PROFILES** tab will be available.
-
-.. image:: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/profiles/enable-profile-management.png
-   :target: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/profiles/enable-profile-management.png
-
-
-#############################################################
-
-
 Register a new host
--------------------
+~~~~~~~~~~~~~~~~~~~
 
 The host must execute linupdate command line to register to Repomanager. Check linupdate documentation:
 
@@ -603,7 +575,7 @@ The host must execute linupdate command line to register to Repomanager. Check l
 
 
 Remove a host
--------------
+~~~~~~~~~~~~~
 
 There is two ways to remove a host that was registered to **Repomanager**.
 
@@ -626,7 +598,7 @@ There is two ways to remove a host that was registered to **Repomanager**.
 
 
 Reset a host
-------------
+~~~~~~~~~~~~
 
 Reseting a host deletes all known data about it.
 
@@ -637,6 +609,75 @@ Reseting a host deletes all known data about it.
 
 .. image:: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/hosts/reset-host.gif
    :target: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/hosts/reset-host.gif
+
+
+#############################################################
+
+
+Request a host to execute a packages update
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+(needs writing)
+
+
+#############################################################
+
+
+Request a host to send general packages informations
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+(needs writing)
+
+
+#############################################################
+
+
+Request a host to send packages informations
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+(needs writing)
+
+
+#############################################################
+
+
+Managing profiles
+-----------------
+
+- The **MANAGE PROFILES** tab provides a way to create and manage configuration profiles for client hosts, including what repositories they should have access to, to update their packages, and what packages they should exclude from their packages updates (e.g. critical packages).
+
+   Deploying profile configuration on client hosts is possible by using a client side tool like `linupdate <https://github.com/lbr38/linupdate>`_
+
+.. image:: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/profiles/manage-profiles.png
+   :target: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/profiles/manage-profiles.png
+
+
+#############################################################
+
+
+Enable profiles management
+~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+From the **SETTINGS** tab:
+
+1. Use the slider button to enable **Manage profiles** then save the configuration. A new **MANAGE PROFILES** tab will be available.
+
+.. image:: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/profiles/enable-profile-management.png
+   :target: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/profiles/enable-profile-management.png
+
+
+#############################################################
+
+
+Create a new profile
+~~~~~~~~~~~~~~~~~~~~
+
+(needs writing)
+
+Delete a profile
+~~~~~~~~~~~~~~~~
+
+(needs writing)
 
 
 #############################################################
