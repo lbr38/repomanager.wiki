@@ -557,8 +557,7 @@ Manage hosts and profiles
 =========================
 
 
-Manage hosts
-~~~~~~~~~~~~
+**Manage hosts**
 
 - The **MANAGE HOSTS** tab's dashboard then provides an easy way to monitor hosts packages and update status. Hosts that are registered to **Repomanager** regulary send their system and packages informations to the server.
 
@@ -572,8 +571,7 @@ Manage hosts
    :target: https://github.com/lbr38/resources/raw/main/screenshots/repomanager/repomanager-3.png?raw=true
 
 
-Manage profiles
-~~~~~~~~~~~~~~~
+**Manage profiles**
 
 - The **MANAGE PROFILES** tab provides a way to create and manage configuration profiles for client hosts, including what repositories they should have access to, to update their packages, and what packages they should exclude from their packages updates (e.g. critical packages).
 
@@ -584,7 +582,9 @@ Manage profiles
    :target: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/profiles/manage-profiles.png
 
 
-#################################################################
+.. raw:: html
+   
+   <hr>
 
 
 Enable hosts management
