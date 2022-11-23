@@ -37,9 +37,8 @@ git clone https://github.com/lbr38/repomanager.git /tmp/repomanager
 .. image:: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/installation/install-script.gif
    :target: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/installation/install-script.gif
 
-.. raw:: html
-   
-   <hr>
+
+#################################################################
 
 
 Operations on repositories
@@ -62,9 +61,8 @@ From the **REPOS** tab:
 
 - Custom repo name is optionnal, if none is specified then the mirror repo will have the same name as the source repo (e.g source repo is named 'nginx' then the mirror repo will be named 'nginx').
 
-.. raw:: html
-   
-   <hr>
+
+#################################################################
 
 
 Create a local repo
@@ -84,9 +82,8 @@ From the **REPOS** tab:
 - Custom repo name is optionnal, if none is specified then the mirror repo will have the same name as the source repo (e.g source repo is named 'nginx' then the mirror repo will be named 'nginx').
 - Local repo are always empty when created, you must then add you own .rpm or .deb packages by uploading them. Check the `Upload package(s) in a repository <https://github.com/lbr38/repomanager/wiki/Documentation#upload-packages-in-a-repository>`_ section.
 
-.. raw:: html
-   
-   <hr>
+
+#################################################################
 
 
 Update an existing mirror repository
@@ -106,9 +103,8 @@ From the **REPOS** tab:
 
 - Only mirror type repository can be updated.
 
-.. raw:: html
-   
-   <hr>
+
+#################################################################
 
 
 Point an environment on a repository
@@ -124,9 +120,8 @@ From the **REPOS** tab:
 .. image:: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/point-env/point-an-env.gif
    :target: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/point-env/point-an-env.gif
 
-.. raw:: html
-   
-   <hr>
+
+#################################################################
 
 
 Duplicate a repository
@@ -142,9 +137,8 @@ From the **REPOS** tab:
 .. image:: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/duplicate-repo/duplicate-repo.gif
    :target: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/duplicate-repo/duplicate-repo.gif
 
-.. raw:: html
-   
-   <hr>
+
+#################################################################
 
 
 Delete a repository snapshot
@@ -159,9 +153,8 @@ From the **REPOS** tab:
 .. image:: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/delete-snapshot/delete-snapshot.gif
    :target: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/delete-snapshot/delete-snapshot.gif
 
-.. raw:: html
-   
-   <hr>
+
+#################################################################
 
 
 Upload package(s) in a repository
@@ -184,9 +177,8 @@ From the **REPOS** tab:
  - nginx vhost => client_max_body_size (must be higher than the file's size you're attempting to upload)
 - Be sure that the file MIME type is valid.
 
-.. raw:: html
-   
-   <hr>
+
+#################################################################
 
 
 Delete package(s) from a repository
@@ -203,9 +195,8 @@ From the **REPOS** tab:
 .. image:: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/delete-package/delete-package.gif
    :target: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/delete-package/delete-package.gif
 
-.. raw:: html
-   
-   <hr>
+
+#################################################################
 
 
 Rebuild repository metadata
@@ -220,9 +211,8 @@ From the **REPOS** tab:
 .. image:: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/rebuild-repo/rebuild-repo.gif
    :target: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/rebuild-repo/rebuild-repo.gif
 
-.. raw:: html
-   
-   <hr>
+
+#################################################################
 
 
 Planned tasks
@@ -243,9 +233,8 @@ From the **SETTINGS** tab:
 .. image:: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/plans/enable-plans.png
    :target: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/plans/enable-plans.png
 
-.. raw:: html
-   
-   <hr>
+
+#################################################################
 
 
 Create a new planned task
@@ -263,9 +252,8 @@ From the **PLANIFICATIONS** tab:
 .. image:: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/plans/create-plan.gif
    :target: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/plans/create-plan.gif
 
-.. raw:: html
-   
-   <hr>
+
+#################################################################
 
 
 Delete a planned task
@@ -279,9 +267,8 @@ From the **PLANIFICATIONS** tab:
 .. image:: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/plans/delete-plan.gif
    :target: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/plans/delete-plan.gif
 
-.. raw:: html
-   
-   <hr>
+
+#################################################################
 
 
 Planned task history and log
@@ -295,9 +282,8 @@ From the **PLANIFICATIONS** tab:
 
 (insert gif)
 
-.. raw:: html
-   
-   <hr>
+
+#################################################################
 
 
 Manage repositories environments
@@ -328,9 +314,8 @@ This is what the environments have been designed for. To test packages updates o
 
 - There is no limit in the number of environment you can define but you must define one at least. If you don't feel the need of using multiple environments, you can define only one called **prod** or **latest** for example.
 
-.. raw:: html
-   
-   <hr>
+
+#################################################################
 
 
 Define an environment
@@ -349,9 +334,8 @@ From the **SETTINGS** tab:
 - The last created environment will always be considered as a production environment. It will be displayed with a red label.
 - Environments between first and last envs will be displayed with a white label.
 
-.. raw:: html
-   
-   <hr>
+
+#################################################################
 
 
 Delete an environment
@@ -368,9 +352,8 @@ From the **SETTINGS** tab:
 
 - Deleting an environment will not delete it from repositories snapshots it was pointing to, to avoid breaking client hosts access.
 
-.. raw:: html
-   
-   <hr>
+
+#################################################################
 
 
 Manage sources repositories
@@ -393,9 +376,8 @@ From the **REPOS** tab:
 - When adding a **RPM** source repository, the URL can contain following yum variables: $releasever, $basearch. They will be automatically replaced during the repo mirroring process by the value you have defined for **Release version** (SETTINGS tab) and **Arch** (when creating or updating a repo).
 - If you don't import any GPG signing key from the editor, you will not be able to check for GPG signatures when mirroring a repository.
 
-.. raw:: html
-   
-   <hr>
+
+#################################################################
 
 
 Delete a source repo
@@ -413,9 +395,8 @@ From the **REPOS** tab:
 
 - Imported GPG signing key from the source repository will not be deleted.
 
-.. raw:: html
-   
-   <hr>
+
+#################################################################
 
 
 Manage groups
@@ -433,9 +414,9 @@ From the **REPOS** tab:
 .. image:: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/groups/create-repo-group.gif
    :target: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/groups/create-repo-group.gif
 
-.. raw:: html
-   
-   <hr>
+
+#################################################################
+
 
 Delete a group
 --------------
@@ -452,9 +433,8 @@ From the **REPOS** tab:
 
 - Repositories that were in the deleted group will be moved to the **Default** group.
 
-.. raw:: html
-   
-   <hr>
+
+#################################################################
 
 
 Statistics & metrics
@@ -476,9 +456,8 @@ From the **SETTINGS** tab:
 
 - Only nginx access log format is supported and can be parsed at the moment.
 
-.. raw:: html
-   
-   <hr>
+
+#################################################################
 
 
 Visualize repository statistics
@@ -496,9 +475,8 @@ From the **REPOS** tab:
 
 - You may have multiple environments pointing to the same repository snapshot, but they will have different stats values.
 
-.. raw:: html
-   
-   <hr>
+
+#################################################################
 
 
 Settings
@@ -548,36 +526,39 @@ From the **SETTINGS** tab:
 
 - Always use the target **stable** branch to update Repomanager. Any other branch are used for development or testing and could break the application. 
 
-.. raw:: html
-   
-   <hr>
+
+#################################################################
 
 
 Manage hosts and profiles
 =========================
 
-Importing client hosts into **Repomanager** is possible by using a client side tool like `linupdate <https://github.com/lbr38/linupdate>`_
+Manage hosts
+~~~~~~~~~~~~
 
-Hosts that are registered to **Repomanager** can regulary send their system and packages informations to the server. The **MANAGE HOSTS** tab's dashboard then provides an easy way to monitor hosts packages and update status. 
+- The **MANAGE HOSTS** tab's dashboard then provides an easy way to monitor hosts packages and update status. Hosts that are registered to **Repomanager** regulary send their system and packages informations to the server.
 
-.. raw:: html
+   Importing client hosts into **Repomanager** is possible by using a client side tool like `linupdate <https://github.com/lbr38/linupdate>`_
 
-   <div align="center">
-   <a href="https://github.com/lbr38/resources/raw/main/screenshots/repomanager/repomanager-5.png?raw=true">
-   <img src="https://github.com/lbr38/resources/raw/main/screenshots/repomanager/repomanager-5.png?raw=true" width="60%" />
-   </a>
-   </div>
-   
-   <br>
-   
-   <div align="center">
-   <a href="https://github.com/lbr38/resources/raw/main/screenshots/repomanager/repomanager-3.png?raw=true">
-   <img src="https://github.com/lbr38/resources/raw/main/screenshots/repomanager/repomanager-3.png?raw=true" width="60%" />
-   </a>
-   </div>
+.. image:: https://github.com/lbr38/resources/raw/main/screenshots/repomanager/repomanager-5.png?raw=true
+   :target: https://github.com/lbr38/resources/raw/main/screenshots/repomanager/repomanager-5.png?raw=true
 
 
-The **MANAGE PROFILES** tab provides a way to configure configuration profiles for hosts, including what repositories they should have access to update their packages, and what packages they should exclude from update (e.g. critical packages).
+.. image:: https://github.com/lbr38/resources/raw/main/screenshots/repomanager/repomanager-3.png?raw=true
+   :target: https://github.com/lbr38/resources/raw/main/screenshots/repomanager/repomanager-3.png?raw=true
+
+Manage profiles
+~~~~~~~~~~~~~~~
+
+- The **MANAGE PROFILES** tab provides a way to create and manage configuration profiles for client hosts, including what repositories they should have access to, to update their packages, and what packages they should exclude from their packages updates (e.g. critical packages).
+
+   Deploying profile configuration on client hosts is possible by using a client side tool like `linupdate <https://github.com/lbr38/linupdate>`_
+
+.. image:: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/profiles/manage-profiles.png
+   :target: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/profiles/manage-profiles.png
+
+
+#################################################################
 
 
 Enable hosts management
@@ -590,9 +571,8 @@ From the **SETTINGS** tab:
 .. image:: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/hosts/enable-host-management.png
    :target: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/hosts/enable-host-management.png
 
-.. raw:: html
-   
-   <hr>
+
+#################################################################
 
 
 Enable profiles management
@@ -605,9 +585,8 @@ From the **SETTINGS** tab:
 .. image:: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/profiles/enable-profile-management.png
    :target: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/profiles/enable-profile-management.png
 
-.. raw:: html
-   
-   <hr>
+
+#################################################################
 
 
 Register a new host
@@ -618,9 +597,8 @@ The host must execute linupdate command line to register to Repomanager. Check l
 - Install and start using linupdate `here <https://github.com/lbr38/linupdate/wiki/Documentation>`_
 - Enable reposerver module and register a host using linupdate `here <https://github.com/lbr38/linupdate/wiki/Module:-reposerver>`_
 
-.. raw:: html
-   
-   <hr>
+
+#################################################################
 
 
 Remove a host
@@ -642,9 +620,8 @@ There is two ways to remove a host that was registered to **Repomanager**.
 - A deleted host is marked as deleted in database and is not visible anymore in Repomanager but its data remains.
 - To make a host visible again in Repomanager, it has to register again to Repomanager using linupdate. Check linupdate documentation `here <https://github.com/lbr38/linupdate/wiki/Module:-reposerver#register-a-host-to-a-repomanager-server>`_
 
-.. raw:: html
-   
-   <hr>
+
+#################################################################
 
 
 Reset a host
@@ -660,9 +637,8 @@ Reseting a host deletes all known data about it.
 .. image:: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/hosts/reset-host.gif
    :target: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/hosts/reset-host.gif
 
-.. raw:: html
-   
-   <hr>
+
+#################################################################
 
 
 Debug / troubleshooting
