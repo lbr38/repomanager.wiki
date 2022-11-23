@@ -556,6 +556,7 @@ From the **SETTINGS** tab:
 Manage hosts and profiles
 =========================
 
+
 Manage hosts
 ~~~~~~~~~~~~
 
@@ -563,12 +564,13 @@ Manage hosts
 
    Importing client hosts into **Repomanager** is possible by using a client side tool like `linupdate <https://github.com/lbr38/linupdate>`_
 
+
 .. image:: https://github.com/lbr38/resources/raw/main/screenshots/repomanager/repomanager-5.png?raw=true
    :target: https://github.com/lbr38/resources/raw/main/screenshots/repomanager/repomanager-5.png?raw=true
 
-
 .. image:: https://github.com/lbr38/resources/raw/main/screenshots/repomanager/repomanager-3.png?raw=true
    :target: https://github.com/lbr38/resources/raw/main/screenshots/repomanager/repomanager-3.png?raw=true
+
 
 Manage profiles
 ~~~~~~~~~~~~~~~
@@ -576,6 +578,7 @@ Manage profiles
 - The **MANAGE PROFILES** tab provides a way to create and manage configuration profiles for client hosts, including what repositories they should have access to, to update their packages, and what packages they should exclude from their packages updates (e.g. critical packages).
 
    Deploying profile configuration on client hosts is possible by using a client side tool like `linupdate <https://github.com/lbr38/linupdate>`_
+
 
 .. image:: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/profiles/manage-profiles.png
    :target: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/profiles/manage-profiles.png
