@@ -613,20 +613,22 @@ From the **SETTINGS** tab:
 Register a new host
 -------------------
 
-The host must execute linupdate command line to register to Repomanager. Check linupdate documentation. (insert link)
+The host must execute linupdate command line to register to Repomanager. Check linupdate documentation:
+
+- Install and start using linupdate `here <https://github.com/lbr38/linupdate/wiki/Documentation>`_
+- Enable reposerver module and register a host using linupdate `here <https://github.com/lbr38/linupdate/wiki/Module:-reposerver>`_
 
 .. raw:: html
    
    <hr>
 
 
-Delete a host
+Remove a host
 -------------
 
 There is two ways to remove a host that was registered to **Repomanager**.
 
-- From the host by using linupdate command line. (insert link)
-
+- From the host by using linupdate command line. Check linupdate documentation `here <https://github.com/lbr38/linupdate/wiki/Module:-reposerver#unregister-a-host-from-a-repomanager-server>`_
 - From Repomanager **MANAGE HOSTS** tab:
 
 1. Select the host(s) you want to delete.
@@ -638,7 +640,7 @@ There is two ways to remove a host that was registered to **Repomanager**.
 **Notes**:
 
 - A deleted host is marked as deleted in database and is not visible anymore in Repomanager but its data remains.
-- To make a host visible again in Repomanager, it has to register again to Repomanager using linupdate. (insert link).
+- To make a host visible again in Repomanager, it has to register again to Repomanager using linupdate. Check linupdate documentation `here <https://github.com/lbr38/linupdate/wiki/Module:-reposerver#register-a-host-to-a-repomanager-server>`_
 
 .. raw:: html
    
