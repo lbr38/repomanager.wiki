@@ -521,10 +521,62 @@ Hosts management
 
 (needs writing)
 
+
+#############################################################
+
+
 Manage users
 ------------
 
-(needs writing)
+Create an user
+~~~~~~~~~~~~~~
+
+From the **SETTINGS** tab:
+
+1. Use the **USERS** right panel to create a new user.
+2. Specify its username and its role.
+3. A new random password is generated and the user is ready to use.
+
+(insert gif)
+
+**Notes**:
+
+- Usage role has read-only permissions on Repomanager. It can visualize but cannot create or delete any data.
+- Administrator role has full permissions. It can create or delete any data.
+- Only local accounts are supported. There is not LDAP nor SAML support at the moment.
+
+
+#############################################################
+
+
+Delete an user
+~~~~~~~~~~~~~~
+
+From the **SETTINGS** tab:
+
+1. Use the **USERS** right panel to create a new user.
+2. Use the |Delete icon| button to delete an user.
+
+(insert gif)
+
+
+#############################################################
+
+
+Reset user password
+~~~~~~~~~~~~~~~~~~~
+
+You must be logged in as an administrator account to reset another user password.
+
+From the **SETTINGS** tab:
+
+1. Use the |Update ucon| button to reset user password.
+2. A new random password will be generated.
+
+(insert gif)
+
+
+#############################################################
 
 
 Update repomanager
