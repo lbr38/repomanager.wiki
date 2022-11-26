@@ -574,7 +574,7 @@ You must be logged in as an administrator account to reset another user password
 
 From the **SETTINGS** tab:
 
-1. Use the |Update ucon| button to reset user password.
+1. Use the |Update icon| button to reset user password.
 2. A new random password will be generated.
 
 (insert gif)
