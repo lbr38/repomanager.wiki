@@ -745,8 +745,8 @@ Managing profiles
 #############################################################
 
 
-Enable profiles management
-~~~~~~~~~~~~~~~~~~~~~~~~~~
+Enable profile management
+~~~~~~~~~~~~~~~~~~~~~~~~~
 
 From the **SETTINGS** tab:
 
@@ -754,6 +754,15 @@ From the **SETTINGS** tab:
 
 .. image:: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/profiles/enable-profile-management.png
    :target: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/profiles/enable-profile-management.png
+
+
+#############################################################
+
+
+Set server profile settings
+~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+(needs writing)
 
 
 #############################################################
