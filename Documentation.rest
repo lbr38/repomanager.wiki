@@ -437,6 +437,21 @@ From the **REPOS** tab:
 #############################################################
 
 
+Rename a group
+--------------
+
+From the **REPOS** tab:
+
+1. Use the **Manage groups** button to show the **REPOS GROUPS** panel.
+2. Click on the group name you wish to rename and specify a new name.
+3. Press **Enter** to save.
+
+(insert gif)
+
+
+#############################################################
+
+
 Statistics & metrics
 ====================
 
@@ -672,12 +687,55 @@ From the **SETTINGS** tab:
 Create a new profile
 ~~~~~~~~~~~~~~~~~~~~
 
-(needs writing)
+From the **MANAGE PROFILES** tab:
+
+1. Use the **Create a new profile** field to specify a new profile to create.
+2. Once the profile has been created, you can edit its configuration using the |Cog icon| button.
+3. Define what repositories this profile will have access to, and what packages must be excluded from updates. 
+4. Save.
+5. Any client host can now use this profile and retrieve its configuration from it.
+
+(insert gif)
+
+
+#############################################################
+
 
 Delete a profile
 ~~~~~~~~~~~~~~~~
 
-(needs writing)
+From the **MANAGE PROFILES** tab:
+
+1. Use the |Delete icon| button to delete a profile. Client hosts that were using this profile will no longer be able to retrieve any configuration from it.
+
+(insert gif)
+
+
+#############################################################
+
+
+Duplicate a profile and its configuration
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+From the **MANAGE PROFILES** tab:
+
+1. Use the |Duplicate icon| button to duplicate a profile and its configuration.
+
+(insert gif)
+
+
+#############################################################
+
+
+Rename a profile
+~~~~~~~~~~~~~~~~
+
+From the **MANAGE PROFILES** tab:
+
+1. Click on the profile name you wish to rename and specify a new name.
+2. Press **Enter** to save.
+
+(insert gif)
 
 
 #############################################################
