@@ -285,10 +285,11 @@ Planned task history and log
 From the **PLANIFICATIONS** tab:
 
 1. Use the **PLAN HISTORY** right panel to check for completed planned tasks.
-2. Use the |Browse icon| icon to check the plan settings.
+2. Use the |Browse icon| icon to see the plan settings.
 3. Use the **Check log** button to visualize plan operation log.
 
-(insert gif)
+.. image:: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/plans/plan-history.gif
+   :target: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/plans/plan-history.gif
 
 
 #############################################################
@@ -454,7 +455,8 @@ From the **REPOS** tab:
 2. Click on the group name you wish to rename and specify a new name.
 3. Press **Enter** to save.
 
-(insert gif)
+.. image:: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/groups/rename-group.gif
+   :target: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/groups/rename-group.gif
 
 
 #############################################################
@@ -779,20 +781,8 @@ From the **MANAGE PROFILES** tab:
 4. Save.
 5. Any client host can now use this profile and retrieve its configuration from it.
 
-(insert gif)
-
-
-#############################################################
-
-
-Delete a profile
-~~~~~~~~~~~~~~~~
-
-From the **MANAGE PROFILES** tab:
-
-1. Use the |Delete icon| button to delete a profile. Client hosts that were using this profile will no longer be able to retrieve any configuration from it.
-
-(insert gif)
+.. image:: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/profiles/create.gif
+   :target: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/profiles/create.gif
 
 
 #############################################################
@@ -805,7 +795,8 @@ From the **MANAGE PROFILES** tab:
 
 1. Use the |Duplicate icon| button to duplicate a profile and its configuration.
 
-(insert gif)
+.. image:: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/profiles/duplicate.gif
+   :target: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/profiles/duplicate.gif
 
 
 #############################################################
@@ -819,7 +810,22 @@ From the **MANAGE PROFILES** tab:
 1. Click on the profile name you wish to rename and specify a new name.
 2. Press **Enter** to save.
 
-(insert gif)
+.. image:: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/profiles/rename.gif
+   :target: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/profiles/rename.gif
+
+
+#############################################################
+
+
+Delete a profile
+~~~~~~~~~~~~~~~~
+
+From the **MANAGE PROFILES** tab:
+
+1. Use the |Delete icon| button to delete a profile. Client hosts that were using this profile will no longer be able to retrieve any configuration from it.
+
+.. image:: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/profiles/delete.gif
+   :target: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/profiles/delete.gif
 
 
 #############################################################
