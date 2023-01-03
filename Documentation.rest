@@ -382,6 +382,15 @@ From the **REPOS** tab:
 
 **Notes**:
 
+- **Supported RPM repo URL format**:
+
+  - Please only provide direct URL to the source repository. **Mirrorlist** URLs are **not supported**.
+  - Standard yum metadata variables inside URL **are supported** ($releasever, $basearch...).
+  - E.g of supported URLs:
+  
+    - https://mirror.in2p3.fr/pub/epel/$releasever/$basearch
+    - http://repo.mysql.com/yum/mysql-5.7-community/el/7/$basearch/
+
 - When adding a **RPM** source repository, the URL can contain following yum variables: $releasever, $basearch. They will be automatically replaced during the repo mirroring process by the value you have defined for **Release version** (SETTINGS tab) and **Arch** (when creating or updating a repo).
 - If you don't import any GPG signing key from the editor, you will not be able to check for GPG signatures when mirroring a repository.
 
