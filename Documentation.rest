@@ -22,6 +22,10 @@
   :width: 13
   :alt: Update icon
 
+Contact
+=======
+
+repomanager@protonmail.com
 
 Installation
 ============
