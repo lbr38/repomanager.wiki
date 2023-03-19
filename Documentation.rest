@@ -24,11 +24,14 @@
 
 
 
+Repomanager installation
+========================
+
 Prepare installation
-====================
+--------------------
 
 Nginx + PHP
------------
+~~~~~~~~~~~
 
 You must install a web service + PHP and then configure a dedicated vhost.
 
@@ -47,7 +50,7 @@ apt update && apt install nginx php8.1-fpm php8.1-cli php8.1-sqlite3 php8.1-xml 
 ```
 
 SQLite
-------
+~~~~~~
 
 Be sure that sqlite module for php is enabled.
 
@@ -68,7 +71,7 @@ extension=sqlite3.so
 ```
 
 Vhost
------
+~~~~~
 
 Set up a new **dedicated vhost** for repomanager.
 
@@ -232,7 +235,7 @@ systemctl reload nginx
 ```
 
 Installation
-============
+------------
 
 The **installation wizard** will need **two** paths to be specified by the user during installation:
 
