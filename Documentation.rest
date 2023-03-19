@@ -256,10 +256,10 @@ git clone https://github.com/lbr38/repomanager.git /tmp/repomanager
 /tmp/repomanager/repomanager --install
 ```
 
-3. Use a web browser to connect and complete the installation using the provided credentials.
-
 .. image:: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/installation/install-script.gif
    :target: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/installation/install-script.gif
+
+3. Use a web browser to connect and complete the installation using the provided credentials.
 
 
 #############################################################
