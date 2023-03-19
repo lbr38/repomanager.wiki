@@ -253,7 +253,7 @@ git clone https://github.com/lbr38/repomanager.git /tmp/repomanager
 2. Execute the installation wizard and follow the instructions:
 
 ```
-/tmp/repomanager/repomanager -i
+/tmp/repomanager/repomanager --install
 ```
 
 3. Use a web browser to connect and complete the installation using the provided credentials.
