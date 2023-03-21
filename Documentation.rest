@@ -768,7 +768,8 @@ From the **SETTINGS** tab:
 2. Specify its username and its role.
 3. A new random password is generated and the user is ready to use.
 
-(insert gif)
+.. image:: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/settings/create-user.gif
+   :target: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/settings/create-user.gif
 
 **Notes**:
 
@@ -788,7 +789,8 @@ From the **SETTINGS** tab:
 1. Use the **USERS** right panel to create a new user.
 2. Use the |Delete icon| button to delete an user.
 
-(insert gif)
+.. image:: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/settings/delete-user.gif
+   :target: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/settings/delete-user.gif
 
 
 #############################################################
@@ -804,7 +806,8 @@ From the **SETTINGS** tab:
 1. Use the |Update icon| button to reset user password.
 2. A new random password will be generated.
 
-(insert gif)
+.. image:: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/settings/reset-user-passwd.gif
+   :target: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/settings/reset-user-passwd.gif
 
 
 #############################################################
