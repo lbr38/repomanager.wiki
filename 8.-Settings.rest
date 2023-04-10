@@ -22,25 +22,108 @@
   :width: 13
   :alt: Update icon
 
-Settings
-========
-
 Main configuration
 ------------------
 
 (needs writing)
+
+#############################################################
+
 
 Repositories configuration
 --------------------------
 
 (needs writing)
 
+#############################################################
+
+
 Web configuration
 -----------------
 
 (needs writing)
 
+#############################################################
+
+
 Hosts management
 ----------------
 
 (needs writing)
+
+#############################################################
+
+
+Manage users
+------------
+
+Create an user
+~~~~~~~~~~~~~~
+
+From the **SETTINGS** tab:
+
+1. Use the **USERS** right panel to create a new user.
+2. Specify its username and its role.
+3. A new random password is generated and the user is ready to use.
+
+.. image:: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/settings/create-user.gif
+   :target: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/settings/create-user.gif
+
+**Notes**:
+
+- Usage role has read-only permissions on Repomanager. It can visualize but cannot create or delete any data.
+- Administrator role has full permissions. It can create or delete any data.
+- Only local accounts are supported. There is not LDAP nor SAML support at the moment.
+
+
+#############################################################
+
+
+Delete an user
+~~~~~~~~~~~~~~
+
+From the **SETTINGS** tab:
+
+1. Use the **USERS** right panel to create a new user.
+2. Use the |Delete icon| button to delete an user.
+
+.. image:: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/settings/delete-user.gif
+   :target: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/settings/delete-user.gif
+
+
+#############################################################
+
+
+Reset user password
+~~~~~~~~~~~~~~~~~~~
+
+You must be logged in as an administrator account to reset another user password.
+
+From the **SETTINGS** tab:
+
+1. Use the |Update icon| button to reset user password.
+2. A new random password will be generated.
+
+.. image:: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/settings/reset-user-passwd.gif
+   :target: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/settings/reset-user-passwd.gif
+
+#############################################################
+
+
+Update repomanager
+------------------
+
+Check the footer for a new release version available.
+
+From the **SETTINGS** tab:
+
+1. Use the ↻ button to update **Repomanager** to the latest release version available.
+2. Wait until the update process has completed. A window will confirm if the update was successful or print errors if there was.
+3. Use the **Continue** button to acquit and get back to Repomanager.
+
+.. image:: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/update-repomanager/update-repomanager.gif
+   :target: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/update-repomanager/update-repomanager.gif
+
+**Notes**:
+
+- Always use the target **stable** branch to update Repomanager. Any other branch are used for development or testing and could break the application. 
