@@ -58,7 +58,7 @@ From the **REPOS** tab:
 **Notes**:
 
 - Custom repo name is optionnal, if none is specified then the mirror repo will have the same name as the source repo (e.g source repo is named 'nginx' then the mirror repo will be named 'nginx').
-- Local repo are always empty when created, you must then add you own .rpm or .deb packages by uploading them. Check the `Upload package(s) in a repository <https://github.com/lbr38/repomanager/wiki/Documentation#upload-packages-in-a-repository>`_ section.
+- Local repo are always empty when created, you must then add you own .rpm or .deb packages by uploading them. Check the `Upload package(s) in a repository <https://github.com/lbr38/repomanager/wiki/02.-Operations-on-repositories#upload-packages-in-a-repository>`_ section.
 
 
 #############################################################
