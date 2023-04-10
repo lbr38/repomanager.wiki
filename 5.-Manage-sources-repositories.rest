@@ -1,0 +1,73 @@
+.. |Browse icon| image:: https://raw.githubusercontent.com/lbr38/repomanager/stable/www/public/resources/icons/search.svg
+  :width: 13
+  :alt: Browse icon
+
+.. |Delete icon| image:: https://raw.githubusercontent.com/lbr38/repomanager/stable/www/public/resources/icons/bin.svg
+  :width: 13
+  :alt: Delete icon
+
+.. |Duplicate icon| image:: https://raw.githubusercontent.com/lbr38/repomanager/stable/www/public/resources/icons/duplicate.svg
+  :width: 13
+  :alt: Duplicate icon
+
+.. |Cog icon| image:: https://raw.githubusercontent.com/lbr38/repomanager/stable/www/public/resources/icons/cog.svg
+  :width: 13
+  :alt: Cog icon
+
+.. |Stats icon| image:: https://raw.githubusercontent.com/lbr38/repomanager/stable/www/public/resources/icons/stats.svg
+  :width: 13
+  :alt: Stats icon
+
+.. |Update icon| image:: https://raw.githubusercontent.com/lbr38/repomanager/stable/www/public/resources/icons/update.svg
+  :width: 13
+  :alt: Update icon
+
+
+
+Manage sources repositories
+===========================
+
+Add a new source repo
+---------------------
+
+From the **REPOS** tab:
+
+1. Use the **Manage source repos** button to show the **SOURCE REPOSITORIES** panel.
+2. Select the source repository type to add, then define a name for the new source repository, specify its URL and import the public GPG signing key of the repository provided by the editor (optionnal). 
+3. Use the **Add source** button to add the new source repository.
+
+.. image:: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/source-repo/add-source-repo.gif
+   :target: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/source-repo/add-source-repo.gif
+
+**Notes**:
+
+- **Supported RPM repo URL format**:
+
+  - Please only provide direct URL to the source repository. **Mirrorlist** URLs are **not supported**.
+  - Standard yum metadata variables inside URL **are supported** ($releasever, $basearch...).
+  - E.g of supported URLs:
+  
+    - https://mirror.in2p3.fr/pub/epel/$releasever/$basearch
+    - http://repo.mysql.com/yum/mysql-5.7-community/el/7/$basearch/
+
+- When adding a **RPM** source repository, the URL can contain following yum variables: $releasever, $basearch. They will be automatically replaced during the repo mirroring process by the value you have defined for **Release version** (SETTINGS tab) and **Arch** (when creating or updating a repo).
+- If you don't import any GPG signing key from the editor, you will not be able to check for GPG signatures when mirroring a repository.
+
+
+#############################################################
+
+
+Delete a source repo
+--------------------
+
+From the **REPOS** tab:
+
+1. Use the **Manage source repos** button to show the **SOURCE REPOSITORIES** panel.
+2. Use the |Delete icon| icon to delete a source repository.
+
+.. image:: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/source-repo/delete-source-repo.gif
+   :target: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/source-repo/delete-source-repo.gif
+
+**Notes**:
+
+- Imported GPG signing key from the source repository will not be deleted.
