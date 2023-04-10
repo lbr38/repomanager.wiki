@@ -23,9 +23,6 @@
   :alt: Update icon
 
 
-Manage repositories environments
-================================
-
 Understand the concept of environment
 -------------------------------------
 
