@@ -1,0 +1,63 @@
+.. |Browse icon| image:: https://raw.githubusercontent.com/lbr38/repomanager/stable/www/public/resources/icons/search.svg
+  :width: 13
+  :alt: Browse icon
+
+.. |Delete icon| image:: https://raw.githubusercontent.com/lbr38/repomanager/stable/www/public/resources/icons/bin.svg
+  :width: 13
+  :alt: Delete icon
+
+.. |Duplicate icon| image:: https://raw.githubusercontent.com/lbr38/repomanager/stable/www/public/resources/icons/duplicate.svg
+  :width: 13
+  :alt: Duplicate icon
+
+.. |Cog icon| image:: https://raw.githubusercontent.com/lbr38/repomanager/stable/www/public/resources/icons/cog.svg
+  :width: 13
+  :alt: Cog icon
+
+.. |Stats icon| image:: https://raw.githubusercontent.com/lbr38/repomanager/stable/www/public/resources/icons/stats.svg
+  :width: 13
+  :alt: Stats icon
+
+.. |Update icon| image:: https://raw.githubusercontent.com/lbr38/repomanager/stable/www/public/resources/icons/update.svg
+  :width: 13
+  :alt: Update icon
+
+
+Statistics & metrics
+====================
+
+Enable and configure statistics
+-------------------------------
+
+From the **SETTINGS** tab:
+
+1. Use the slider button to enable statistics on repositories then save the configuration.
+2. Specify the path to the repomanager access log file (the one that is configured in the repomanager vhost). This file must be readable for the web user (www-data or nginx). Then save configuration.
+3. Be sure that repomanager systemd service is running.
+
+.. image:: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/stats/enable-stats.png
+   :target: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/stats/enable-stats.png
+
+**Notes**:
+
+- Only nginx access log format is supported and can be parsed at the moment.
+
+
+#############################################################
+
+
+Visualize repository statistics
+-------------------------------
+
+From the **REPOS** tab:
+
+1. Locate the repository snapshot's environment you want to visualize stats.
+2. Use the |Stats icon| icon to check for statistics.
+
+.. image:: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/stats/visualize-stats.gif
+   :target: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/stats/visualize-stats.gif
+
+**Notes**:
+
+- You may have multiple environments pointing to the same repository snapshot, but they will have different stats values.
+
