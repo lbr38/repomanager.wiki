@@ -23,9 +23,6 @@
   :alt: Update icon
 
 
-Operations on repositories
-==========================
-
 Create a mirror repository
 --------------------------
 
