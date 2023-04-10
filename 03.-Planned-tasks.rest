@@ -23,10 +23,6 @@
   :alt: Update icon
 
 
-
-Planned tasks
-=============
-
 Planned tasks can be used to update repositories on specific date and time.
 
 Enable planifications
