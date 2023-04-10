@@ -1,0 +1,194 @@
+.. |Browse icon| image:: https://raw.githubusercontent.com/lbr38/repomanager/stable/www/public/resources/icons/search.svg
+  :width: 13
+  :alt: Browse icon
+
+.. |Delete icon| image:: https://raw.githubusercontent.com/lbr38/repomanager/stable/www/public/resources/icons/bin.svg
+  :width: 13
+  :alt: Delete icon
+
+.. |Duplicate icon| image:: https://raw.githubusercontent.com/lbr38/repomanager/stable/www/public/resources/icons/duplicate.svg
+  :width: 13
+  :alt: Duplicate icon
+
+.. |Cog icon| image:: https://raw.githubusercontent.com/lbr38/repomanager/stable/www/public/resources/icons/cog.svg
+  :width: 13
+  :alt: Cog icon
+
+.. |Stats icon| image:: https://raw.githubusercontent.com/lbr38/repomanager/stable/www/public/resources/icons/stats.svg
+  :width: 13
+  :alt: Stats icon
+
+.. |Update icon| image:: https://raw.githubusercontent.com/lbr38/repomanager/stable/www/public/resources/icons/update.svg
+  :width: 13
+  :alt: Update icon
+
+
+Operations on repositories
+==========================
+
+Create a mirror repository
+--------------------------
+
+From the **REPOS** tab:
+
+1. You must first add one or more source repos to mirror from. Check the `Manage sources repositories <https://github.com/lbr38/repomanager/wiki/Documentation#manage-sources-repositories>`_ section.
+2. Use the **Create a new repo** button to show the **CREATE A NEW REPO** panel.
+3. Select **mirror** as the repo type then complete all the required fields
+4. Confirm and execute
+
+.. image:: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/create-mirror/create-mirror.gif
+   :target: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/create-mirror/create-mirror.gif
+
+**Notes**:
+
+- Custom repo name is optionnal, if none is specified then the mirror repo will have the same name as the source repo (e.g source repo is named 'nginx' then the mirror repo will be named 'nginx').
+
+
+#############################################################
+
+
+Create a local repo
+-------------------
+
+From the **REPOS** tab:
+
+1. Use the **Create a new repo** button to show the **CREATE A NEW REPO** panel.
+2. Select **local** as the repo type then complete all the required fields
+3. Confirm and execute
+
+.. image:: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/create-local/create-local-repo.gif
+   :target: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/create-local/create-local-repo.gif
+
+**Notes**:
+
+- Custom repo name is optionnal, if none is specified then the mirror repo will have the same name as the source repo (e.g source repo is named 'nginx' then the mirror repo will be named 'nginx').
+- Local repo are always empty when created, you must then add you own .rpm or .deb packages by uploading them. Check the `Upload package(s) in a repository <https://github.com/lbr38/repomanager/wiki/Documentation#upload-packages-in-a-repository>`_ section.
+
+
+#############################################################
+
+
+Update an existing mirror repository
+------------------------------------
+
+From the **REPOS** tab:
+
+1. Select one or more repository snapshot mirror by checking its checkbox.
+2. Choose **Update**
+3. Specify mirroring parameters
+4. Confirm and execute
+
+.. image:: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/update-repo/update-repo.gif
+   :target: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/update-repo/update-repo.gif
+
+**Notes**:
+
+- Only mirror type repository can be updated.
+
+
+#############################################################
+
+
+Point an environment on a repository
+------------------------------------
+
+From the **REPOS** tab:
+
+1. Select one or more repository snapshot mirror by checking its checkbox.
+2. Choose **Point an env.**
+3. Specify the environment that will point to the snapshot
+4. Confirm and execute
+
+.. image:: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/point-env/point-an-env.gif
+   :target: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/point-env/point-an-env.gif
+
+
+#############################################################
+
+
+Duplicate a repository
+----------------------
+
+From the **REPOS** tab:
+
+1. Select the repository(ies) snapshot(s) mirror you want to duplicate by checking its checkbox.
+2. Choose **Duplicate**
+3. Specify the new repo name that will be created from the selected repo(s)
+4. Confirm and execute
+
+.. image:: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/duplicate-repo/duplicate-repo.gif
+   :target: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/duplicate-repo/duplicate-repo.gif
+
+
+#############################################################
+
+
+Delete a repository snapshot
+----------------------------
+
+From the **REPOS** tab:
+
+1. Select one or more repository snapshot mirror by checking its checkbox.
+2. Choose **Delete**
+3. Confirm and execute
+
+.. image:: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/delete-snapshot/delete-snapshot.gif
+   :target: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/delete-snapshot/delete-snapshot.gif
+
+
+#############################################################
+
+
+Upload package(s) in a repository
+---------------------------------
+
+From the **REPOS** tab:
+
+1. Locate the repo snapshot date in which you want to upload package(s). It can be either a local or a mirror repository.
+2. Click the |Browse icon| icon under the date to explore repository's content.
+3. Use the **UPLOAD PACKAGES** right panel to select and upload packages from your local PC.
+   Valid packages MIME types are: '**application/x-rpm**' (.rpm file) and '**application/vnd.debian.binary-package**' (.deb file). The server will do a strict check to make sure packages are valid and are not corrupted. If so, an error message will display packages that have not been included to the repository.
+4. To take the new package(s) into account and make them visible from clients, use the **REBUILD REPO** right panel to rebuild the repository's metadata.
+
+.. image:: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/upload-package/upload-package.gif
+   :target: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/upload-package/upload-package.gif
+**Notes**:
+
+- If you encounter errors while uploading files to a repository, it might be caused by upload limitations from PHP or your webserver. Please consider increasing the following values: 
+ - php.ini => upload_max_filesize (must be equal or higher than the file's size you're attempting to upload)
+ - nginx vhost => client_max_body_size (must be higher than the file's size you're attempting to upload)
+- Be sure that the file MIME type is valid.
+
+
+#############################################################
+
+
+Delete package(s) from a repository
+---------------------------------
+
+From the **REPOS** tab:
+
+1. Locate the repo snapshot date in which you want to delete package(s). It can be either a local or a mirror repository.
+2. Click the |Browse icon| icon under the date to explore repository's content.
+3. Use the package dropdown list to search for the package(s) you need to delete, then use the checkbox to select them.
+4. Use the **Delete** button to delete packages.
+5. To take the changes into account, use the **REBUILD REPO** right panel to rebuild the repository's metadata.
+
+.. image:: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/delete-package/delete-package.gif
+   :target: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/delete-package/delete-package.gif
+
+
+#############################################################
+
+
+Rebuild repository metadata
+---------------------------
+
+From the **REPOS** tab:
+
+1. Locate the repo snapshot date you wish to rebuild. It can be either a local or a mirror repository.
+2. Use the **Rebuild** button.
+3. Confirm and execute.
+
+.. image:: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/rebuild-repo/rebuild-repo.gif
+   :target: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/rebuild-repo/rebuild-repo.gif
