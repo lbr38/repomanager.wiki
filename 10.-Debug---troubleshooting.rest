@@ -1,0 +1,58 @@
+.. |Browse icon| image:: https://raw.githubusercontent.com/lbr38/repomanager/stable/www/public/resources/icons/search.svg
+  :width: 13
+  :alt: Browse icon
+
+.. |Delete icon| image:: https://raw.githubusercontent.com/lbr38/repomanager/stable/www/public/resources/icons/bin.svg
+  :width: 13
+  :alt: Delete icon
+
+.. |Duplicate icon| image:: https://raw.githubusercontent.com/lbr38/repomanager/stable/www/public/resources/icons/duplicate.svg
+  :width: 13
+  :alt: Duplicate icon
+
+.. |Cog icon| image:: https://raw.githubusercontent.com/lbr38/repomanager/stable/www/public/resources/icons/cog.svg
+  :width: 13
+  :alt: Cog icon
+
+.. |Stats icon| image:: https://raw.githubusercontent.com/lbr38/repomanager/stable/www/public/resources/icons/stats.svg
+  :width: 13
+  :alt: Stats icon
+
+.. |Update icon| image:: https://raw.githubusercontent.com/lbr38/repomanager/stable/www/public/resources/icons/update.svg
+  :width: 13
+  :alt: Update icon
+
+
+Set back permissions on repomanager directories and files
+---------------------------------------------------------
+
+If for any reason the permissions on repomanager's directories and files are broken, you can use the **repomanager** script to set them back.
+
+```
+/var/lib/repomanager/repomanager -p
+```
+
+Error logs
+----------
+
+Most of Repomanager errors are catched and displayed through explicit error messages in the web interface.
+
+Otherwise here are the locations of log file that could help for debugging or opening an issue:
+
+Uncatched fatal errors are in the vhost error log:
+
+```
+/var/log/nginx/SERVERNAME.MYDOMAIN.COM_error.log
+```
+
+Database errors are catched and written into:
+
+```
+/var/lib/repomanager/logs/exceptions
+```
+
+Repomanager systemd service errors are written into:
+
+```
+/var/lib/repomanager/logs/service/repomanager-service.log
+```
