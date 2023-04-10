@@ -1,26 +1,27 @@
-.. |Browse icon| image:: https://raw.githubusercontent.com/lbr38/repomanager/stable/www/public/resources/icons/search.svg
+.. |Browse icon| image:: https://raw.githubusercontent.com/lbr38/repomanager/stable/www/public/assets/icons/search.svg
   :width: 13
   :alt: Browse icon
 
-.. |Delete icon| image:: https://raw.githubusercontent.com/lbr38/repomanager/stable/www/public/resources/icons/bin.svg
+.. |Delete icon| image:: https://raw.githubusercontent.com/lbr38/repomanager/stable/www/public/assets/icons/bin.svg
   :width: 13
   :alt: Delete icon
 
-.. |Duplicate icon| image:: https://raw.githubusercontent.com/lbr38/repomanager/stable/www/public/resources/icons/duplicate.svg
+.. |Duplicate icon| image:: https://raw.githubusercontent.com/lbr38/repomanager/stable/www/public/assets/icons/duplicate.svg
   :width: 13
   :alt: Duplicate icon
 
-.. |Cog icon| image:: https://raw.githubusercontent.com/lbr38/repomanager/stable/www/public/resources/icons/cog.svg
+.. |Cog icon| image:: https://raw.githubusercontent.com/lbr38/repomanager/stable/www/public/assets/icons/cog.svg
   :width: 13
   :alt: Cog icon
 
-.. |Stats icon| image:: https://raw.githubusercontent.com/lbr38/repomanager/stable/www/public/resources/icons/stats.svg
+.. |Stats icon| image:: https://raw.githubusercontent.com/lbr38/repomanager/stable/www/public/assets/icons/stats.svg
   :width: 13
   :alt: Stats icon
 
-.. |Update icon| image:: https://raw.githubusercontent.com/lbr38/repomanager/stable/www/public/resources/icons/update.svg
+.. |Update icon| image:: https://raw.githubusercontent.com/lbr38/repomanager/stable/www/public/assets/icons/update.svg
   :width: 13
   :alt: Update icon
+
 
 
 Create a group of repos
