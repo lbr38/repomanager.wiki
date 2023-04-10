@@ -22,11 +22,6 @@
   :width: 13
   :alt: Update icon
 
-
-
-Manage sources repositories
-===========================
-
 Add a new source repo
 ---------------------
 
