@@ -86,8 +86,9 @@ Once the container is up and running, Repomanager will be accessible through a w
 
 It is recommended to configure a reverse proxy to access the web interface through a dedicated FQDN and port 443 (you will need to have a valid SSL certificate).
 
-Here is an example of a nginx reverse proxy. Specify the following values:
+Here is an example of a nginx reverse proxy. Replace the following values:
 
+- <SERVER-IP>
 - <FQDN>
 - <PATH_TO_CERTIFICATE>
 - <PATH_TO_PRIVATE_KEY>
@@ -99,12 +100,12 @@ upstream repomanager_docker {
 }
 
 server {
-    listen 80;
+    listen <SERVER-IP>:80;
     return 301 https://$server_name$request_uri;
 }
  
 server {
-    listen 443 ssl;
+    listen <SERVER-IP>:443 ssl;
     server_name <FQDN>;
 
     # Path to SSL certificate/key files
