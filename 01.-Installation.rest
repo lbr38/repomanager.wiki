@@ -51,8 +51,11 @@ Edit **docker-compose.yml** file and specify the FQDN for Repomanager:
 ```
 cd repomanager/docker
 vim docker-compose.yml
+```
 
-# Edit the following line:
+Edit the following line:
+
+```
   fqdn: repomanager.example.com
 ```
 
