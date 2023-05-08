@@ -112,7 +112,7 @@ server {
     ssl_certificate_key <PATH_TO_PRIVATE_KEY>;
 
     # Path to log files
-    access_log /var/log/nginx/<FQDN>_ssl_access.log combined if=$loggable;
+    access_log /var/log/nginx/<FQDN>_ssl_access.log combined;
     error_log /var/log/nginx/<FQDN>_ssl_error.log;
  
     # Security headers
