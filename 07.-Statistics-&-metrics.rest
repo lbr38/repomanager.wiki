@@ -30,16 +30,9 @@ Enable and configure statistics
 From the **SETTINGS** tab:
 
 1. Use the slider button to enable statistics on repositories then save the configuration.
-2. Specify the path to the repomanager access log file (the one that is configured in the repomanager vhost). This file must be readable for the web user (www-data or nginx). Then save configuration.
-3. Be sure that repomanager systemd service is running.
 
 .. image:: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/stats/enable-stats.png
    :target: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/stats/enable-stats.png
-
-**Notes**:
-
-- Only nginx access log format is supported and can be parsed at the moment.
-
 
 #############################################################
 
