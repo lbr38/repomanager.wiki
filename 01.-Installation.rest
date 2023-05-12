@@ -22,10 +22,6 @@
   :width: 13
   :alt: Update icon
 
-
-Installation
-============
-
 Docker installation is now the recommanded way to install Repomanager as it is the easiest way to get a functional Repomanager instance up and running.
 
 Requirements
