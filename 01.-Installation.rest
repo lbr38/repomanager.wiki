@@ -36,13 +36,13 @@ Requirements
 Build image
 -----------
 
-Clone the repository:
+1. Clone the repository:
 
 ```
 git clone https://github.com/lbr38/repomanager.git
 ```
 
-Edit **docker-compose.yml** file and specify the FQDN for Repomanager:
+2. Edit **docker-compose.yml** file and specify the FQDN for Repomanager:
 
 ```
 cd repomanager/docker
@@ -52,10 +52,10 @@ vim docker-compose.yml
 Edit the following line:
 
 ```
-  fqdn: repomanager.example.com
+fqdn: repomanager.example.com
 ```
 
-Build the image:
+3. Build the image:
 
 ```
 docker-compose up -d
@@ -66,7 +66,7 @@ Two volumes will be created on the local host:
 - **repomanager-data** (default path: /var/lib/docker/volumes/repomanager-data/): contains database and log files
 - **repomanager-repo** (default path: /var/lib/docker/volumes/repomanager-repo/): contains repositories packages (deb/rpm), this directory might grow large depending on your usage
 
-Check that the container is running:
+4. Check that the container is running:
 
 ```
 docker ps
@@ -161,7 +161,7 @@ Open your web browser and connect to https://<FQDN> using the default credential
 
 
 Migrate from a local installation to a docker installation
-==========================================================
+----------------------------------------------------------
 
 If you already have a local installation of Repomanager and want to migrate to a docker installation, you can follow the steps below:
 
@@ -219,4 +219,46 @@ systemctl daemon-reload
 # Remove files:
 sudo rm /var/www/repomanager -rf
 sudo rm /var/lib/repomanager -rf
+```
+
+Update repomanager
+------------------
+
+When a new version of Repomanager is released, you can update your installation by following these steps:
+
+1. Delete the current container:
+
+```
+docker rm -f repomanager
+```
+
+2. Clean up:
+
+```
+docker system prune -a -f
+```
+
+3. Clone the repository:
+
+```
+git clone https://github.com/lbr38/repomanager.git
+```
+
+4. Edit **docker-compose.yml** file and specify the FQDN for Repomanager:
+
+```
+cd repomanager/docker
+vim docker-compose.yml
+```
+
+Edit the following line:
+
+```
+fqdn: repomanager.example.com
+```
+
+5. Build the image:
+
+```
+docker-compose up -d
 ```
