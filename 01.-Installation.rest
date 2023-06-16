@@ -226,9 +226,10 @@ Update repomanager
 
 When a new version of Repomanager is released, you can update your installation by following these steps:
 
-1. Delete the current container:
+1. Stop and delete the current container:
 
 ```
+docker stop repomanager
 docker rm -f repomanager
 ```
 
