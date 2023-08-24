@@ -26,9 +26,9 @@
 Error logs
 ----------
 
-Most of Repomanager errors are catched and displayed through explicit error messages in the web interface.
+Most of Repomanager errors are catched and displayed through the web interface.
 
-Otherwise here are the locations of log file that could help for debugging or opening an issue:
+Otherwise here are the locations of log files that could help for debugging or opening an issue:
 
 ```
 # Enter the container
