@@ -47,3 +47,21 @@ Repomanager exposes an API that allows performing certain actions from a client 
        | **linupdate_version** (optional)
        | **reboot_required** (optional)
      - Send host general informations to Repomanager
+
+   * - /host/packages/installed
+     - PUT
+     - Host Id + token
+     - **installed_packages** (required)
+     - Send list of installed packages to Repomanager
+
+   * - /host/packages/available
+     - PUT
+     - Host Id + token
+     - **available_packages** (required)
+     - Send list of available packages updates to Repomanager
+
+   * - /host/packages/event
+     - PUT
+     - Host Id + token
+     - **events** (required)
+     - Send packages event history to Repomanager
