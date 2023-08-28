@@ -1,4 +1,4 @@
-.. list-table:: Title
+.. list-table:: API
    :widths: 25 25 25 25 50
    :header-rows: 1
 
@@ -7,13 +7,21 @@
      - Authentication
      - JSON param(s)
      - Description
+
    * - https://repomanager.mydomain.net/api/v2/host/registering
      - POST
      - Api key
      - hostname (required), ip (required)
      - Register host to Repomanager
+   
    * - https://repomanager.mydomain.net/api/v2/host/registering
      - DELETE
      - Host Id + token
      -
      - Unregister host from Repomanager
+
+   * - https://repomanager.mydomain.net/api/v2/host/status
+     - PUT
+     - Host Id + token
+     - hostname (optional), os (optional), os_version (optional), os_family (optional), type (=virtualization type) (optional), kernel (optional), arch (optional), profile (optional), env (optional), agent_status (optional), linupdate_version (optional), reboot_required (optional)
+     - Send host general informations to Repomanager
