@@ -1,16 +1,19 @@
-.. list-table:: API
-   :widths: 25 25 25 50
+.. list-table:: Title
+   :widths: 25 25 25 25 50
    :header-rows: 1
 
    * - URL
      - Method
      - Authentication
+     - JSON param(s)
      - Description
    * - https://repomanager.mydomain.net/api/v2/host/registering
      - POST
      - Api key
+     - hostname (required), ip (required)
      - Register host to Repomanager
    * - https://repomanager.mydomain.net/api/v2/host/registering
      - DELETE
      - Host Id + token
+     -
      - Unregister host from Repomanager
