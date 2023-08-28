@@ -28,8 +28,8 @@ Operation errors
 Mirroring
 +++++++++
 
-deb
-~~~
+Deb repo
+~~~~~~~~
 
 - **Release file not found**: No Release file has been found in the source repository xxxxx (looked for InRelease, Release and Release.gpg)
 
@@ -39,11 +39,6 @@ This means that no Release file (InRelease, Release, or Release.gpg) could be do
 - **Error while checking GPG signature**: No GPG key could verify the signature of downloaded file xxxxx
 
 This means that no known GPG key (imported into Repomanager) is able to verify the GPG signature of the downloaded file. To address this issue, retrieve the public GPG key of the source repository's publisher and import it into Repomanager, then retry the operation.
-
-
-
-
-
 
 
 
