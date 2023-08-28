@@ -22,7 +22,7 @@
   :width: 13
   :alt: Update icon
 
-A source repository is a remote repository of packages (deb or rpm) from a third-party publisher (e.g. Debian). It is defined based on a URL pointing to the root of the repository.
+A source repository is a remote repository of packages (deb or rpm) from a third-party publisher (e.g. Debian official repos). It is defined based on a URL pointing to the root of the repository.
 
 Once defined, it is possible to create an identical copy (mirror) of this repository on the local Repomanager server.
 
