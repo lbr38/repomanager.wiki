@@ -1,0 +1,13 @@
+.. list-table:: Title
+   :widths: 25 25 25 50
+   :header-rows: 1
+
+   * - URL
+     - Method
+     - Description
+   * - https://repomanager.mydomain.net/api/v2/host/registering
+     - POST
+     - Register host to Repomanager
+   * - https://repomanager.mydomain.net/api/v2/host/registering
+     - DELETE
+     - Unregister host to Repomanager
