@@ -109,22 +109,3 @@ From the **SETTINGS** tab:
    :target: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/settings/reset-user-passwd.gif
 
 #############################################################
-
-
-Update repomanager
-------------------
-
-Check the footer for a new release version available.
-
-From the **SETTINGS** tab:
-
-1. Use the ↻ button to update **Repomanager** to the latest release version available.
-2. Wait until the update process has completed. A window will confirm if the update was successful or print errors if there was.
-3. Use the **Continue** button to acquit and get back to Repomanager.
-
-.. image:: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/update-repomanager/update-repomanager.gif
-   :target: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/update-repomanager/update-repomanager.gif
-
-**Notes**:
-
-- Always use the target **stable** branch to update Repomanager. Any other branch are used for development or testing and could break the application. 
