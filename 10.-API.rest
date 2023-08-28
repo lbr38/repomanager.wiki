@@ -1,4 +1,11 @@
-.. list-table:: API
+Repomanager exposes an API that allows performing certain actions from a client host:
+
+- Registering or unregistering a host with Repomanager
+- Sending general host information to Repomanager
+- Sending package information of a host to Repomanager
+- Retrieving the configuration of a host profile from Repomanager
+
+.. list-table::
    :widths: 25 25 25 25 50
    :header-rows: 1
 
