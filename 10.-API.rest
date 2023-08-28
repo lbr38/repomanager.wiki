@@ -9,7 +9,7 @@ Repomanager exposes an API that allows performing certain actions from a client 
 
 
 .. list-table::
-   :widths: 25 25 25 25 50
+   :widths: 25 25 20 40 50
    :header-rows: 1
 
    * - Path
