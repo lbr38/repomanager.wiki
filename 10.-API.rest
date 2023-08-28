@@ -21,7 +21,8 @@ Repomanager exposes an API that allows performing certain actions from a client 
    * - /host/registering
      - POST
      - Api key
-     - hostname (required), ip (required)
+     - | **hostname** (required)
+       | **ip** (required)
      - Register host to Repomanager
    
    * - /host/registering
@@ -33,5 +34,16 @@ Repomanager exposes an API that allows performing certain actions from a client 
    * - /host/status
      - PUT
      - Host Id + token
-     - hostname (optional), os (optional), os_version (optional), os_family (optional), type (=virtualization type) (optional), kernel (optional), arch (optional), profile (optional), env (optional), agent_status (optional), linupdate_version (optional), reboot_required (optional)
+     - | **hostname** (optional)
+       | **os** (optional)
+       | **os_version** (optional)
+       | **os_family** (optional)
+       | **type** (=virtualization type) (optional)
+       | **kernel** (optional)
+       | **arch** (optional)
+       | **profile** (optional)
+       | **env** (optional)
+       | **agent_status** (optional)
+       | **linupdate_version** (optional)
+       | **reboot_required** (optional)
      - Send host general informations to Repomanager
