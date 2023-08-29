@@ -9,7 +9,7 @@ Repomanager exposes an API that allows performing certain actions from a client 
 API key
 -------
 
-An API key can be retrieved from user space. Once generated, copy the key and keep it safe. This key is used to authenticate with the API and to perform certain actions when there is no host Id+token pair available.
+An API key can be retrieved from Repomanager user space. Once generated, copy the key and keep it safe. This key is used to authenticate with the API and to perform certain actions when there is no host Id+token pair available.
 
 If a new API key is generated, then all old keys become invalid and unusable.
 
