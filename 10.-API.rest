@@ -65,3 +65,27 @@ Repomanager exposes an API that allows performing certain actions from a client 
      - Host Id + token
      - **events** (required)
      - Send packages event history to Repomanager
+
+   * - /profile
+     - GET
+     - Host Id + token
+     - 
+     - Retrieve all available profiles configuration
+
+   * - /profile/<PROFILE>
+     - GET
+     - Host Id + token
+     -
+     - Retrieve profile's global configuration
+
+   * - /profile/<PROFILE>/excludes
+     - GET
+     - Host Id + token
+     -
+     - Retrieve profile's package exclusion configuration
+
+   * - /profile/<PROFILE>/repos
+     - GET
+     - Host Id + token
+     -
+     - Retrieve profile's repositories configuration
