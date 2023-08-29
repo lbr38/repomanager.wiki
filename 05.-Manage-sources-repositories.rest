@@ -71,3 +71,31 @@ From the **REPOS** tab:
 **Notes**:
 
 - Imported GPG signing key from the source repository will not be deleted.
+
+
+#############################################################
+
+
+Import a source repository GPG key
+----------------------------------
+
+From the **REPOS** tab:
+
+1. Use the **Manage source repos** button to show the **SOURCE REPOSITORIES** panel.
+2. Scroll down to **GPG SIGNING KEYS** then paste the GPG public key in ASCII format to import it into the Repomanager keychain.
+
+(insert GIF)
+
+
+#############################################################
+
+
+Delete a GPG key
+-----------------------
+
+From the **REPOS** tab:
+
+1. Use the **Manage source repos** button to show the **SOURCE REPOSITORIES** panel.
+2. Scroll down to **GPG SIGNING KEYS** then use the |Delete icon| button to delete a GPG key.
+
+(insert GIF)
