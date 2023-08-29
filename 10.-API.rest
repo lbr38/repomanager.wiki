@@ -5,6 +5,19 @@ Repomanager exposes an API that allows performing certain actions from a client 
 - Sending package information of a host to Repomanager
 - Retrieving the configuration of a host profile from Repomanager
 
+
+API key
+-------
+
+An API key can be retrieved from user space. Once generated, copy the key and keep it safe. This key is used to authenticate with the API and to perform certain actions when there is no host Id+token pair available.
+
+If a new API key is generated, then all old keys become invalid and unusable.
+
+
+Paths
+-----
+
+
 **API URL:** https://FQDN/api/v2 
 
 
@@ -80,7 +93,9 @@ Repomanager exposes an API that allows performing certain actions from a client 
 
    * - /profile
      - GET
-     - | id:<HOST_ID>
+     - | apikey:<APIKEY>
+       | or
+       | id:<HOST_ID>
        | token:<HOST_TOKEN>
      - 
      - Retrieve all available profiles configuration
@@ -88,7 +103,10 @@ Repomanager exposes an API that allows performing certain actions from a client 
 
    * - /profile/<PROFILE>
      - GET
-     - | id:<HOST_ID>
+     - | apikey:<APIKEY>
+       | or
+       | id:<HOST_ID>
+       | token:<HOST_TOKEN>
        | token:<HOST_TOKEN>
      -
      - Retrieve profile's global configuration
@@ -96,7 +114,9 @@ Repomanager exposes an API that allows performing certain actions from a client 
 
    * - /profile/<PROFILE>/excludes
      - GET
-     - | id:<HOST_ID>
+     - | apikey:<APIKEY>
+       | or
+       | id:<HOST_ID>
        | token:<HOST_TOKEN>
      -
      - Retrieve profile's package exclusion configuration
@@ -104,7 +124,9 @@ Repomanager exposes an API that allows performing certain actions from a client 
 
    * - /profile/<PROFILE>/repos
      - GET
-     - | id:<HOST_ID>
+     - | apikey:<APIKEY>
+       | or
+       | id:<HOST_ID>
        | token:<HOST_TOKEN>
      -
      - Retrieve profile's repositories configuration
