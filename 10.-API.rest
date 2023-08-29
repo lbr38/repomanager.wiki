@@ -9,7 +9,7 @@ Repomanager exposes an API that allows performing certain actions from a client 
 
 
 .. list-table::
-   :widths: 25 10 20 40 50
+   :widths: 25 10 20 40 50 50
    :header-rows: 1
 
    * - Path
@@ -17,13 +17,15 @@ Repomanager exposes an API that allows performing certain actions from a client 
      - Authentication
      - JSON param(s)
      - Description
+     - Example
 
    * - /host/registering
      - POST
      - apikey:<APIKEY>
-     - | **hostname** (required)
-       | **ip** (required)
+     - | hostname:<FQDN> **(required)**
+       | ip:<IP> **(required)**
      - Register host to Repomanager
+     -
    
    * - /host/registering
      - DELETE
@@ -31,6 +33,7 @@ Repomanager exposes an API that allows performing certain actions from a client 
        | token:<HOST_TOKEN>
      -
      - Unregister host from Repomanager
+     -
 
    * - /host/status
      - PUT
@@ -49,6 +52,7 @@ Repomanager exposes an API that allows performing certain actions from a client 
        | **linupdate_version** (optional)
        | **reboot_required** (optional)
      - Send host general informations to Repomanager
+     -
 
    * - /host/packages/installed
      - PUT
@@ -56,6 +60,7 @@ Repomanager exposes an API that allows performing certain actions from a client 
        | token:<HOST_TOKEN>
      - **installed_packages** (required)
      - Send list of installed packages to Repomanager
+     -
 
    * - /host/packages/available
      - PUT
@@ -63,6 +68,7 @@ Repomanager exposes an API that allows performing certain actions from a client 
        | token:<HOST_TOKEN>
      - **available_packages** (required)
      - Send list of available packages updates to Repomanager
+     -
 
    * - /host/packages/event
      - PUT
@@ -70,6 +76,7 @@ Repomanager exposes an API that allows performing certain actions from a client 
        | token:<HOST_TOKEN>
      - **events** (required)
      - Send packages event history to Repomanager
+     - 
 
    * - /profile
      - GET
@@ -77,6 +84,7 @@ Repomanager exposes an API that allows performing certain actions from a client 
        | token:<HOST_TOKEN>
      - 
      - Retrieve all available profiles configuration
+     - curl -X GET -d '{"id":"id_3266409042dcg63265e082ecf3779f7c","token":"20b9fad57027bdd4f9ee712554db89ab"}' https://repomanager.mydomain.net/api/v2/profile | jq
 
    * - /profile/<PROFILE>
      - GET
@@ -84,6 +92,7 @@ Repomanager exposes an API that allows performing certain actions from a client 
        | token:<HOST_TOKEN>
      -
      - Retrieve profile's global configuration
+     - curl -X GET -d '{"id":"id_3266409042dcg63265e082ecf3779f7c","token":"20b9fad57027bdd4f9ee712554db89ab"}' https://repomanager.mydomain.net/api/v2/profile/db_server | jq
 
    * - /profile/<PROFILE>/excludes
      - GET
@@ -91,6 +100,7 @@ Repomanager exposes an API that allows performing certain actions from a client 
        | token:<HOST_TOKEN>
      -
      - Retrieve profile's package exclusion configuration
+     - curl -X GET -d '{"id":"id_3266409042dcg63265e082ecf3779f7c","token":"20b9fad57027bdd4f9ee712554db89ab"}' https://repomanager.mydomain.net/api/v2/profile/db_server/excludes | jq
 
    * - /profile/<PROFILE>/repos
      - GET
@@ -98,3 +108,4 @@ Repomanager exposes an API that allows performing certain actions from a client 
        | token:<HOST_TOKEN>
      -
      - Retrieve profile's repositories configuration
+     - curl -X GET -d '{"id":"id_3266409042dcg63265e082ecf3779f7c","token":"20b9fad57027bdd4f9ee712554db89ab"}' https://repomanager.mydomain.net/api/v2/profile/db_server/repos | jq
