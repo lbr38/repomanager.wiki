@@ -20,20 +20,22 @@ Repomanager exposes an API that allows performing certain actions from a client 
 
    * - /host/registering
      - POST
-     - Api key
+     - apikey:<APIKEY>
      - | **hostname** (required)
        | **ip** (required)
      - Register host to Repomanager
    
    * - /host/registering
      - DELETE
-     - Host Id + token
+     - | id:<HOST_ID>
+       | token:<HOST_TOKEN>
      -
      - Unregister host from Repomanager
 
    * - /host/status
      - PUT
-     - Host Id + token
+     - | id:<HOST_ID>
+       | token:<HOST_TOKEN>
      - | **hostname** (optional)
        | **os** (optional)
        | **os_version** (optional)
@@ -50,42 +52,49 @@ Repomanager exposes an API that allows performing certain actions from a client 
 
    * - /host/packages/installed
      - PUT
-     - Host Id + token
+     - | id:<HOST_ID>
+       | token:<HOST_TOKEN>
      - **installed_packages** (required)
      - Send list of installed packages to Repomanager
 
    * - /host/packages/available
      - PUT
-     - Host Id + token
+     - | id:<HOST_ID>
+       | token:<HOST_TOKEN>
      - **available_packages** (required)
      - Send list of available packages updates to Repomanager
 
    * - /host/packages/event
      - PUT
-     - Host Id + token
+     - | id:<HOST_ID>
+       | token:<HOST_TOKEN>
      - **events** (required)
      - Send packages event history to Repomanager
 
    * - /profile
      - GET
-     - Host Id + token
+     - | id:<HOST_ID>
+       | token:<HOST_TOKEN>
      - 
      - Retrieve all available profiles configuration
 
    * - /profile/<PROFILE>
      - GET
-     - Host Id + token
+     - | id:<HOST_ID>
+       | token:<HOST_TOKEN>
      -
      - Retrieve profile's global configuration
 
    * - /profile/<PROFILE>/excludes
      - GET
-     - Host Id + token
+     - | id:<HOST_ID>
+       | token:<HOST_TOKEN>
      -
      - Retrieve profile's package exclusion configuration
 
    * - /profile/<PROFILE>/repos
      - GET
-     - Host Id + token
+     - | id:<HOST_ID>
+       | token:<HOST_TOKEN>
      -
      - Retrieve profile's repositories configuration
