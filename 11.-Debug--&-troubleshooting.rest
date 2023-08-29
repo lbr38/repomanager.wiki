@@ -25,20 +25,28 @@
 Operation errors
 ----------------
 
-Mirroring
-+++++++++
+Mirroring repo
+++++++++++++++
 
-Deb repo
-~~~~~~~~
+Deb
+~~~
 
-- **Release file not found**: No Release file has been found in the source repository xxxxx (looked for InRelease, Release and Release.gpg)
+.. list-table::
+   :widths: 25 25 50
+   :header-rows: 1
 
-This means that no Release file (InRelease, Release, or Release.gpg) could be downloaded from the source repository. The repository might be temporarily inaccessible, no longer exist, or the URL could be incorrect.
+   * - Error title
+     - Message
+     - Description
 
+   * - **Release file not found**
+     - No Release file has been found in the source repository xxxxx (looked for InRelease, Release and Release.gpg)
+     - This means that no Release file (InRelease, Release, or Release.gpg) could be downloaded from the source repository. The repository might be temporarily inaccessible, no longer exist, or the URL could be incorrect.
 
-- **Error while checking GPG signature**: No GPG key could verify the signature of downloaded file xxxxx
-
-This means that no known GPG key (imported into Repomanager) is able to verify the GPG signature of the downloaded file. To address this issue, retrieve the public GPG key of the source repository's publisher and import it into Repomanager, then retry the operation.
+   * - **Error while checking GPG signature**
+     - No GPG key could verify the signature of downloaded file xxxxx
+     - | This means that no known GPG key (imported into Repomanager) is able to verify the GPG signature of the downloaded file.
+       | To address this issue, retrieve the public GPG key of the source repository's publisher and import it into Repomanager, then retry the operation.
 
 
 
