@@ -25,7 +25,7 @@ Repomanager exposes an API that allows performing certain actions from a client 
      - | hostname:<FQDN> **(required)**
        | ip:<IP> **(required)**
      - Register host to Repomanager
-     -
+     - curl -X POST -d '{"apikey":"ak_QSXER8PZU70aNVvpilxy4IbDnG1JgFj3"}' https://repomanager.mydomain.net/api/v2/host/registering
    
    * - /host/registering
      - DELETE
@@ -33,7 +33,7 @@ Repomanager exposes an API that allows performing certain actions from a client 
        | token:<HOST_TOKEN>
      -
      - Unregister host from Repomanager
-     -
+     - curl -X DELETE -d '{"id":"id_3266409042dcg63265e082ecf3779f7c","token":"20b9fad57027bdd4f9ee712554db89ab"}' https://repomanager.mydomain.net/api/v2/host/registering
 
    * - /host/status
      - PUT
