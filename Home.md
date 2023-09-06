@@ -1,1 +1,1 @@
-Welcome to the repomanager wiki!
+Outdated page, please check : https://github.com/lbr38/repomanager/wiki/01.-Installation-and-update
