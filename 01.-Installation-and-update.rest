@@ -28,40 +28,32 @@ Requirements
 ------------
 
 - docker (service must be up and running)
-- docker-compose
 - A fully qualified domain name (FQDN) and a valid SSL certificate for this FQDN if you want to access the web interface through a secure connection (https://)
 - A least a SPF record configured for your FQDN, to be able to send emails from Repomanager
 
 
-Build image
------------
+Run the docker image
+--------------------
 
-1. Clone the repository:
+1. You will have to pass the following environment variables to the container:
 
-```
-git clone https://github.com/lbr38/repomanager.git
-```
+- `FQDN` Fully Qualified Domain Name of the Repomanager server.
+- `MAX_UPLOAD_SIZE` Max upload size in MB (default 32). Increase this value if you want to upload large packages to your repos.
 
-2. Edit **docker-compose.yml** file and specify the FQDN for Repomanager:
-
-```
-cd repomanager/docker
-vim docker-compose.yml
-```
-
-Edit the following line:
+2. Run the container with the env variables, the exposed port and some persistent volumes:
 
 ```
-fqdn: repomanager.example.com
+docker run -d --restart always --name repomanager \
+        -e FQDN=repomanager.example.com \
+        -e MAX_UPLOAD_SIZE=32M \
+        -p 8080:8080 \
+        -v /etc/localtime:/etc/localtime:ro \
+        -v /var/lib/docker/volumes/repomanager-data:/var/lib/repomanager \
+        -v /var/lib/docker/volumes/repomanager-repo:/home/repo \
+        lbr38/repomanager:latest
 ```
 
-3. Build the image:
-
-```
-docker-compose up -d
-```
-
-Two volumes will be created on the local host:
+Two persistent volumes will be created on your local host:
 
 - **repomanager-data** (default path: /var/lib/docker/volumes/repomanager-data/): contains database and log files
 - **repomanager-repo** (default path: /var/lib/docker/volumes/repomanager-repo/): contains repositories packages (deb/rpm), this directory might grow large depending on your usage
@@ -71,8 +63,8 @@ Two volumes will be created on the local host:
 ```
 docker ps
 
-CONTAINER ID   IMAGE               COMMAND                CREATED          STATUS          PORTS                    NAMES
-2fe2f8743c80   repomanager-image   "/tmp/entrypoint.sh"   29 minutes ago   Up 18 minutes   0.0.0.0:8080->8080/tcp   repomanager
+CONTAINER ID   IMAGE                      COMMAND                CREATED          STATUS          PORTS                    NAMES
+61088656e1bd   lbr38/repomanager:latest   "/tmp/entrypoint.sh"   12 seconds ago   Up 10 seconds   0.0.0.0:8080->8080/tcp   repomanager
 ```
 
 Reverse proxy
@@ -160,67 +152,6 @@ Open your web browser and connect to https://<FQDN> using the default credential
 - **Password:** repomanager
 
 
-Migrate from a local installation to a docker installation
-----------------------------------------------------------
-
-If you already have a local installation of Repomanager and want to migrate to a docker installation, you can follow the steps below:
-
-1. Build Repomanager docker image and setup a reverse-proxy on the local host as described in the previous section.
-2. Check that your new Repomanager instance is up and running by connecting to https://<FQDN> through a web browser.
-3. Stop the container:
-
-```
-docker stop repomanager
-```
-
-4. Delete the **repomanager-data** and **repomanager-repo** volumes on the local host:
-
-```
-sudo rm /var/lib/docker/volumes/repomanager* -rf
-```
-
-5. Copy your data from the local installation to the **repomanager-data** volume on the local host:
-
-```
-sudo cp -r /var/lib/repomanager /var/lib/docker/volumes/repomanager-data
-```
-
-6. Copy or move your repositories from the local installation to the **repomanager-repo** volume on the local host:
-
-```
-# Copy:
-sudo cp -r /home/repo /var/lib/docker/volumes/repomanager-repo
-# Or move:
-sudo mv /home/repo /var/lib/docker/volumes/repomanager-repo
-```
-
-Or alternatively, you can create a symlink to your repositories if you don't want to move them:
-
-```
-sudo ln -s /home/repo /var/lib/docker/volumes/repomanager-repo
-```
-
-7. Start the container
-
-```
-docker start repomanager
-```
-
-8. Check that your Repomanager instance is up and running by connecting to https://<FQDN> through a web browser, and check that your data and repositories are there.
-
-9. Once you have verified that everything is working fine, you can delete the local installation of Repomanager:
-
-```
-# Remove systemd service:
-systemctl stop repomanager
-rm /etc/systemd/system/repomanager.service /lib/systemd/system/repomanager.service -f
-systemctl daemon-reload
-
-# Remove files:
-sudo rm /var/www/repomanager -rf
-sudo rm /var/lib/repomanager -rf
-```
-
 Update repomanager
 ------------------
 
@@ -239,29 +170,20 @@ docker rm -f repomanager
 docker system prune -a -f
 ```
 
-3. Clone the repository:
+3. Pull and run the latest image available (or specify a version). You will have to pass the following environment variables to the container:
+
+- `FQDN` Fully Qualified Domain Name of the Repomanager server.
+- `MAX_UPLOAD_SIZE` Max upload size in MB (default 32). Increase this value if you want to upload large packages to your repos.
 
 ```
-git clone https://github.com/lbr38/repomanager.git
+docker run -d --restart always --name repomanager \
+       -e FQDN=repomanager.example.com \
+       -e MAX_UPLOAD_SIZE=32M \
+       -p 8080:8080 \
+       -v /etc/localtime:/etc/localtime:ro \
+       -v /var/lib/docker/volumes/repomanager-data:/var/lib/repomanager \
+       -v /var/lib/docker/volumes/repomanager-repo:/home/repo \
+       lbr38/repomanager:latest
 ```
 
-4. Edit **docker-compose.yml** file and specify the FQDN for Repomanager:
-
-```
-cd repomanager/docker
-vim docker-compose.yml
-```
-
-Edit the following line:
-
-```
-fqdn: repomanager.example.com
-```
-
-5. Build the image:
-
-```
-docker-compose up -d
-```
-
-6. Connect to https://<FQDN> through a web browser and clear your browser cache with Ctrl+F5.
+4. Connect to https://<FQDN> through a web browser and clear your browser cache with Ctrl+F5.
