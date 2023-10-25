@@ -206,4 +206,5 @@ From the **REPOS** tab:
 3. Click the **install** icon |Terminal icon| to print the installlation command lines.
 3. Copy the command lines and paste them on your client.
 
-(insert GIF)
+.. image:: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/install-repo/install.gif
+   :target: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/install-repo/install.gif
