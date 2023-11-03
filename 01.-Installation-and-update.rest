@@ -55,10 +55,10 @@ docker run -d --restart always --name repomanager \
 
 Two persistent volumes will be created on your local host:
 
-- **repomanager-data** (default path: /var/lib/docker/volumes/repomanager-data/): contains database and log files
-- **repomanager-repo** (default path: /var/lib/docker/volumes/repomanager-repo/): contains repositories packages (deb/rpm), this directory might grow large depending on your usage
+- ``repomanager-data`` (default path: /var/lib/docker/volumes/repomanager-data/): contains database and log files
+- ``repomanager-repo`` (default path: /var/lib/docker/volumes/repomanager-repo/): contains repositories packages (deb/rpm), this directory might grow large depending on your usage
 
-4. Check that the container is running:
+3. Check that the container is running:
 
 ```
 docker ps
