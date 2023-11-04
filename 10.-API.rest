@@ -38,7 +38,7 @@ Paths
      - | hostname:<FQDN> **(required)**
        | ip:<IP> **(required)**
      - Register host to Repomanager
-     - curl -X POST -d '{"apikey":"ak_QSXER8PZU70aNVvpilxy4IbDnG1JgFj3"}' https://repomanager.mydomain.net/api/v2/host/registering
+     - curl -X POST -d '{"apikey":"ak_QSXER8PZU70aNVvpilxy4IbDnG1JgFj3","hostname":"<FQDN>","ip":"<IP>"}' https://repomanager.mydomain.net/api/v2/host/registering
    
    * - /host/registering
      - DELETE
