@@ -33,9 +33,33 @@ Main configuration
 
 Repositories
 ------------
-![image](https://github.com/lbr38/repomanager/assets/54670129/c5411e04-feb3-45b5-bfb2-ad78c62baabf)
 
-(needs writing)
+(WIP)
+
+GPG signature key
+~~~~~~~~~~~~~~~~~
+
+The GPG signature key is used to sign ``RPM`` packages and ``DEB`` repositories. It is automatically generated at the first start of Repomanager.
+
+It is currently not possible to modify the key Id or the passphrase on the fly from the web interface.
+
+To modify the key Id, you must do it manually with the following steps:
+
+1. Set a new key Id from the web interface respecting the format ``keyname@fqdn`` and **Save**.
+
+.. image:: https://github.com/lbr38/repomanager/assets/54670129/c5411e04-feb3-45b5-bfb2-ad78c62baabf
+   :target: https://github.com/lbr38/repomanager/assets/54670129/c5411e04-feb3-45b5-bfb2-ad78c62baabf
+
+2. Enter the container:
+
+```docker exec -it repomanager /bin/bash```
+
+3. Delete pubring, macros files and the public key:
+
+```rm /var/lib/repomanager/.gnupg/pubring.* /var/lib/repomanager/.rpm/.mcs /home/repo/gpgkeys/* -f```
+
+4. Refresh Repomanager (F5) and test.
+
 
 #############################################################
 
