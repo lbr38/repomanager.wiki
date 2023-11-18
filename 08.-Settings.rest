@@ -52,11 +52,15 @@ To modify the key Id, you must do it manually with the following steps:
 
 2. Enter the container:
 
-```docker exec -it repomanager /bin/bash```
+```
+docker exec -it repomanager /bin/bash
+```
 
 3. Delete pubring, macros files and the public key:
 
-```rm /var/lib/repomanager/.gnupg/pubring.* /var/lib/repomanager/.rpm/.mcs /home/repo/gpgkeys/* -f```
+```
+rm /var/lib/repomanager/.gnupg/pubring.* /var/lib/repomanager/.rpm/.mcs /home/repo/gpgkeys/* -f
+```
 
 4. Refresh Repomanager (F5) and test.
 
