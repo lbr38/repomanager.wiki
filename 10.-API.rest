@@ -21,8 +21,8 @@ An API key can be retrieved from Repomanager user space. Once generated, copy th
 If a new API key is generated, then all old keys become invalid and unusable.
 
 
-Paths
------
+Endpoints
+---------
 
 **API URL:** https://<FQDN>/api/v2
 
@@ -30,7 +30,7 @@ Paths
    :widths: 25 20 40 50 50
    :header-rows: 1
 
-   * - Path and method
+   * - Endpoint and method
      - Authentication method
      - JSON param(s)
      - Description
@@ -39,9 +39,9 @@ Paths
    * - | /host/registering
        | ``POST``
      - ``<APIKEY>``
-     - | hostname:<FQDN> **(required)**
-       | ip:<IP> **(required)**
-     - Register host to Repomanager
+     - | ``hostname`` (required)
+       | ``ip`` (required)
+     - Register host to Repomanager and retrieve host Id and token
      - .. code-block:: bash
 
           curl -L --post301 -s -q -X POST -H "Authorization: Bearer <APIKEY>" -H "Content-Type: application/json" -d '{"hostname":"<FQDN>","ip":"<IP>"}' https://repomanager.mydomain.net/api/v2/host/registering
@@ -57,18 +57,18 @@ Paths
    * - | /host/status
        | ``PUT``
      - ``<HOST_ID>`` and ``<HOST_TOKEN>``
-     - | **hostname** (optional)
-       | **os** (optional)
-       | **os_version** (optional)
-       | **os_family** (optional)
-       | **type** (=virtualization type) (optional)
-       | **kernel** (optional)
-       | **arch** (optional)
-       | **profile** (optional)
-       | **env** (optional)
-       | **agent_status** (optional)
-       | **linupdate_version** (optional)
-       | **reboot_required** (optional)
+     - | ``hostname`` (optional)
+       | ``os`` (optional)
+       | ``os_version`` (optional)
+       | ``os_family`` (optional)
+       | ``type`` (=virtualization type) (optional)
+       | ``kernel`` (optional)
+       | ``arch`` (optional)
+       | ``profile`` (optional)
+       | ``env`` (optional)
+       | ``agent_status`` (optional)
+       | ``linupdate_version`` (optional)
+       | ``reboot_required`` (optional)
      - Send host general informations to Repomanager
      - .. code-block:: bash
      
@@ -77,7 +77,7 @@ Paths
    * - | /host/packages/installed
        | ``PUT``
      - ``<HOST_ID>`` and ``<HOST_TOKEN>``
-     - | **installed_packages** (required)
+     - | ``installed_packages`` (required)
        | Each package must be separated by a comma and contains the package name and the version number separated by a pipe
      - Send list of installed packages to Repomanager
      - .. code-block:: bash
@@ -87,7 +87,7 @@ Paths
    * - | /host/packages/available
        | ``PUT``
      - ``<HOST_ID>`` and ``<HOST_TOKEN>``
-     - | **available_packages** (required)
+     - | ``available_packages`` (required)
        | Each package must be separated by a comma and contains the package name and the version number separated by a pipe
      - Send list of available packages updates to Repomanager
      - .. code-block:: bash
@@ -97,7 +97,7 @@ Paths
    * - | /host/packages/event
        | ``PUT``
      - ``<HOST_ID>`` and ``<HOST_TOKEN>``
-     - **events** (required)
+     - ``events`` (required)
      - Send packages events history (installed / upgraded / removed / downgraded) to Repomanager
      - .. code-block:: bash
 
