@@ -76,10 +76,10 @@ It is recommended to configure a reverse proxy to access the web interface throu
 
 Here is an example of a nginx reverse proxy. Replace the following values:
 
-- <SERVER-IP>
-- <FQDN>
-- <PATH_TO_CERTIFICATE>
-- <PATH_TO_PRIVATE_KEY>
+- ``<SERVER-IP>``
+- ``<FQDN>``
+- ``<PATH_TO_CERTIFICATE>``
+- ``<PATH_TO_PRIVATE_KEY>``
 
 
 ```
