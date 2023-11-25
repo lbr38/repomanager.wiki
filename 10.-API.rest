@@ -2,7 +2,7 @@ Repomanager exposes an API that allows performing certain actions.
 
 From a client host:
 
-- Register or unregister a host with Repomanager
+- Register or unregister a host into Repomanager
 - Send general host informations to Repomanager
 - Send packages informations to Repomanager
 - Retrieve the configuration of a host profile from Repomanager
@@ -202,7 +202,9 @@ Endpoints
        | ``POST``
      - ``<APIKEY>``
      - | ``files`` (required)
-     - Upload a package to a repository snapshot
+     - Upload a package to a repository snapshot. Snapshot Id can be retrieved when you browse a snapshot from the REPOS list: 
+![image](https://github.com/lbr38/repomanager/assets/54670129/d849e588-d4c9-459a-9e5c-98f3d5b37b19)
+
      - .. code-block:: bash
      
           curl -L --post301 -s -q -X POST -H "Authorization: Bearer <APIKEY>" -F "files=@/tmp/mypackage.deb" https://repomanager.mydomain.net/api/v2/snapshot/<SNAPSHOT_ID>/upload
