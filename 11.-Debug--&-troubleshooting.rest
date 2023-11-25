@@ -29,7 +29,6 @@ Mirroring repo
 ++++++++++++++
 
 ``Deb``
-~~~
 
 .. list-table::
    :widths: 25 25 50
