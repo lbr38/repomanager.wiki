@@ -32,7 +32,7 @@ Endpoints
 
    * - Endpoint and method
      - Authentication method
-     - JSON param(s)
+     - Parameter(s)
      - Description
      - Example
 
@@ -165,7 +165,7 @@ Endpoints
      
           curl -L --post301 -s -q -X GET -H "Authorization: Host <HOST_ID>:<HOST_TOKEN>" https://repomanager.mydomain.net/api/v2/profile | jq
 
-   * - | /profile/<PROFILE>
+   * - | /profile/``<PROFILE>``
        | ``GET``
      - | ``<APIKEY>``
        | or
@@ -176,7 +176,7 @@ Endpoints
      
           curl -L --post301 -s -q -X GET -H "Authorization: Host <HOST_ID>:<HOST_TOKEN>" https://repomanager.mydomain.net/api/v2/profile/app_server | jq
 
-   * - | /profile/<PROFILE>/excludes
+   * - | /profile/``<PROFILE>``/excludes
        | ``GET``
      - | ``<APIKEY>``
        | or
@@ -187,7 +187,7 @@ Endpoints
      
           curl -L --post301 -s -q -X GET -H "Authorization: Host <HOST_ID>:<HOST_TOKEN>" https://repomanager.mydomain.net/api/v2/profile/app_server/excludes | jq
 
-   * - | /profile/<PROFILE>/repos
+   * - | /profile/``<PROFILE>``/repos
        | ``GET``
      - | ``<APIKEY>``
        | or
@@ -197,3 +197,21 @@ Endpoints
      - .. code-block:: bash
      
           curl -L --post301 -s -q -X GET -H "Authorization: Host <HOST_ID>:<HOST_TOKEN>" https://repomanager.mydomain.net/api/v2/profile/app_server/repos | jq
+
+   * - | /snapshot/``<SNAPSHOT_ID>``/upload
+       | ``POST``
+     - ``<APIKEY>``
+     - | ``files`` (required)
+     - Upload a package to a repository snapshot
+     - .. code-block:: bash
+     
+          curl -L --post301 -s -q -X POST -H "Authorization: Bearer <APIKEY>" -F "files=@/tmp/mypackage.deb" https://repomanager.mydomain.net/api/v2/snapshot/<SNAPSHOT_ID>/upload
+
+   * - | /snapshot/``<SNAPSHOT_ID>``/rebuild
+       | ``PUT``
+     - ``<APIKEY>``
+     - | ``gpgSign`` (required)
+     - Rebuild repository snapshot metadata
+     - .. code-block:: bash
+     
+          curl -L --post301 -s -q -X POST -H "Authorization: Bearer <APIKEY>" -H "Content-Type: application/json" -d '{"gpgSign":"yes"}' https://repomanager.mydomain.net/api/v2/snapshot/<SNAPSHOT_ID>/rebuild
