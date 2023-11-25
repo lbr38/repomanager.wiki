@@ -1,9 +1,16 @@
-Repomanager exposes an API that allows performing certain actions from a client host:
+Repomanager exposes an API that allows performing certain actions.
 
-- Registering or unregistering a host with Repomanager
-- Sending general host information to Repomanager
-- Sending package information of a host to Repomanager
-- Retrieving the configuration of a host profile from Repomanager
+From a client host:
+
+- Register or unregister a host with Repomanager
+- Send general host informations to Repomanager
+- Send packages informations to Repomanager
+- Retrieve the configuration of a host profile from Repomanager
+
+From a desktop:
+
+- Upload a package to a repository
+- Rebuild repository metadata
 
 
 API key
@@ -17,41 +24,39 @@ If a new API key is generated, then all old keys become invalid and unusable.
 Paths
 -----
 
-
-**API URL:** https://FQDN/api/v2 
-
+**API URL:** https://<FQDN>/api/v2
 
 .. list-table::
-   :widths: 25 10 20 40 50 50
+   :widths: 25 20 40 50 50
    :header-rows: 1
 
-   * - Path
-     - Method
-     - Authentication
+   * - Path and method
+     - Authentication method
      - JSON param(s)
      - Description
      - Example
 
-   * - /host/registering
-     - POST
-     - apikey:<APIKEY>
+   * - | /host/registering
+       | ``POST``
+     - ``<APIKEY>``
      - | hostname:<FQDN> **(required)**
        | ip:<IP> **(required)**
      - Register host to Repomanager
-     - curl -X POST -d '{"apikey":"ak_QSXER8PZU70aNVvpilxy4IbDnG1JgFj3","hostname":"<FQDN>","ip":"<IP>"}' https://repomanager.mydomain.net/api/v2/host/registering
+     - .. code-block:: bash
+
+          curl -L --post301 -s -q -X POST -H "Authorization: Bearer <APIKEY>" -H "Content-Type: application/json" -d '{"hostname":"<FQDN>","ip":"<IP>"}' https://repomanager.mydomain.net/api/v2/host/registering
    
-   * - /host/registering
-     - DELETE
-     - | id:<HOST_ID>
-       | token:<HOST_TOKEN>
+   * - /host/registering (DELETE)
+     - ``<HOST_ID>`` and ``<HOST_TOKEN>``
      -
      - Unregister host from Repomanager
-     - curl -X DELETE -d '{"id":"id_3266409042dcg63265e082ecf3779f7c","token":"20b9fad57027bdd4f9ee712554db89ab"}' https://repomanager.mydomain.net/api/v2/host/registering
+     - .. code-block:: bash
+      
+          curl -L --post301 -s -q -X DELETE -H "Authorization: Host <HOST_ID>:<HOST_TOKEN>" -H "Content-Type: application/json" https://repomanager.mydomain.net/api/v2/host/registering
 
-   * - /host/status
-     - PUT
-     - | id:<HOST_ID>
-       | token:<HOST_TOKEN>
+   * - | /host/status
+       | ``PUT``
+     - ``<HOST_ID>`` and ``<HOST_TOKEN>``
      - | **hostname** (optional)
        | **os** (optional)
        | **os_version** (optional)
@@ -65,69 +70,130 @@ Paths
        | **linupdate_version** (optional)
        | **reboot_required** (optional)
      - Send host general informations to Repomanager
-     -
+     - .. code-block:: bash
+     
+          curl -L --post301 -s -q -X PUT -H "Authorization: Host <HOST_ID>:<HOST_TOKEN>" -H "Content-Type: application/json" -d '{"hostname":"myfqdn.localhost","os":"ubuntu","os_version":"22.04","os_family":"Debian","type":"Bare metal","kernel":"5.15.0-89-generic","arch":"x86_64","profile":"PC","env":"prod","agent_status":"running","linupdate_version":"2.2.2","reboot_required":"false"}' https://repomanager.mydomain.net/api/v2/host/status
 
-   * - /host/packages/installed
-     - PUT
-     - | id:<HOST_ID>
-       | token:<HOST_TOKEN>
-     - **installed_packages** (required)
+   * - | /host/packages/installed
+       | ``PUT``
+     - ``<HOST_ID>`` and ``<HOST_TOKEN>``
+     - | **installed_packages** (required)
+       | Each package must be separated by a comma and contains the package name and the version number separated by a pipe
      - Send list of installed packages to Repomanager
-     -
+     - .. code-block:: bash
+     
+          curl -L --post301 -s -q -X PUT -H "Authorization: Host <HOST_ID>:<HOST_TOKEN>" -H "Content-Type: application/json" -d '{"installed_packages":"accountsservice|22.07.5-2ubuntu1.4,acl|2.3.1-1,acpi-support|0.144,acpid|1:2.0.33-1ubuntu1,add-apt-key|1.0-0.5,adduser, etc..."}' https://repomanager.mydomain.net/api/v2/host/packages/installed
 
-   * - /host/packages/available
-     - PUT
-     - | id:<HOST_ID>
-       | token:<HOST_TOKEN>
-     - **available_packages** (required)
+   * - | /host/packages/available
+       | ``PUT``
+     - ``<HOST_ID>`` and ``<HOST_TOKEN>``
+     - | **available_packages** (required)
+       | Each package must be separated by a comma and contains the package name and the version number separated by a pipe
      - Send list of available packages updates to Repomanager
-     -
+     - .. code-block:: bash
+     
+          curl -L --post301 -s -q -X PUT -H "Authorization: Host <HOST_ID>:<HOST_TOKEN>" -H "Content-Type: application/json" -d '{"available_packages":"apparmor|3.0.4-2ubuntu2.3,libapparmor1|3.0.4-2ubuntu2.3,libapparmor1:i386|3.0.4-2ubuntu2.3,libgd3|2.3.3-9+ubuntu22.04.1+deb.sury.org+1,libgd3:i386|2.3.3-6+ubuntu22.04.1+deb.sury.org+1,lintian|2.114.0ubuntu1.3"}' https://repomanager.mydomain.net/api/v2/host/packages/available
 
-   * - /host/packages/event
-     - PUT
-     - | id:<HOST_ID>
-       | token:<HOST_TOKEN>
+   * - | /host/packages/event
+       | ``PUT``
+     - ``<HOST_ID>`` and ``<HOST_TOKEN>``
      - **events** (required)
-     - Send packages event history to Repomanager
-     - 
+     - Send packages events history (installed / upgraded / removed / downgraded) to Repomanager
+     - .. code-block:: bash
 
-   * - /profile
-     - GET
-     - | apikey:<APIKEY>
+          curl -L --post301 -s -q -X PUT -H "Authorization: Host <HOST_ID>:<HOST_TOKEN>" -H "Content-Type: application/json" -d '
+            {
+                "events": [
+                    {
+                        "date_start": "2022-11-01",
+                        "date_end": "2022-11-01",
+                        "time_start": "12:47:30",
+                        "time_end": "12:47:57",
+                        "command": "/usr/bin/apt upgrade",
+                        "upgraded": [
+                            {
+                                "name": "firefox-locale-en",
+                                "version": "106.0.3+linuxmint1+vanessa"
+                            },
+                            {
+                                "name": "php8.1-opcache",
+                                "version": "8.1.12-1+ubuntu22.04.1+deb.sury.org+1"
+                            },
+                        ],
+                    },
+                    {
+                        "date_start": "2022-11-05",
+                        "date_end": "2022-11-05",
+                        "time_start": "12:21:40",
+                        "time_end": "12:21:41",
+                        "command": "/usr/bin/apt install php8.1-curl",
+                        "installed": [
+                            {
+                                "name": "php8.1-curl",
+                                "version": "8.1.12-1+ubuntu22.04.1+deb.sury.org+1"
+                            }
+                        ]
+                    },
+                    {
+                        "date_start": "2022-11-16",
+                        "date_end": "2022-11-16",
+                        "time_start": "16:26:15",
+                        "time_end": "16:26:20",
+                        "command": "/usr/bin/apt autoremove",
+                        "removed": [
+                            {
+                                "name": "linux-headers-5.15.0-50-generic",
+                                "version": "5.15.0-50.56"
+                            },
+                            {
+                                "name": "linux-modules-5.15.0-50-generic",
+                                "version": "5.15.0-50.56"
+                            }
+                        ]
+                    }
+                ]
+            }' https://repomanager.mydomain.net/api/v2/host/packages/event
+
+   * - | /profile
+       | ``GET``
+     - | ``<APIKEY>``
        | or
-       | id:<HOST_ID>
-       | token:<HOST_TOKEN>
+       | ``<HOST_ID>`` and ``<HOST_TOKEN>``
      - 
      - Retrieve all available profiles configuration
-     - curl -X GET -d '{"id":"id_3266409042dcg63265e082ecf3779f7c","token":"20b9fad57027bdd4f9ee712554db89ab"}' https://repomanager.mydomain.net/api/v2/profile | jq
+     - .. code-block:: bash
+     
+          curl -L --post301 -s -q -X GET -H "Authorization: Host <HOST_ID>:<HOST_TOKEN>" https://repomanager.mydomain.net/api/v2/profile | jq
 
-   * - /profile/<PROFILE>
-     - GET
-     - | apikey:<APIKEY>
+   * - | /profile/<PROFILE>
+       | ``GET``
+     - | ``<APIKEY>``
        | or
-       | id:<HOST_ID>
-       | token:<HOST_TOKEN>
-       | token:<HOST_TOKEN>
+       | ``<HOST_ID>`` and ``<HOST_TOKEN>``
      -
      - Retrieve profile's global configuration
-     - curl -X GET -d '{"id":"id_3266409042dcg63265e082ecf3779f7c","token":"20b9fad57027bdd4f9ee712554db89ab"}' https://repomanager.mydomain.net/api/v2/profile/db_server | jq
+     - .. code-block:: bash
+     
+          curl -L --post301 -s -q -X GET -H "Authorization: Host <HOST_ID>:<HOST_TOKEN>" https://repomanager.mydomain.net/api/v2/profile/app_server | jq
 
-   * - /profile/<PROFILE>/excludes
-     - GET
-     - | apikey:<APIKEY>
+   * - | /profile/<PROFILE>/excludes
+       | ``GET``
+     - | ``<APIKEY>``
        | or
-       | id:<HOST_ID>
-       | token:<HOST_TOKEN>
+       | ``<HOST_ID>`` and ``<HOST_TOKEN>``
      -
      - Retrieve profile's package exclusion configuration
-     - curl -X GET -d '{"id":"id_3266409042dcg63265e082ecf3779f7c","token":"20b9fad57027bdd4f9ee712554db89ab"}' https://repomanager.mydomain.net/api/v2/profile/db_server/excludes | jq
+     - .. code-block:: bash
+     
+          curl -L --post301 -s -q -X GET -H "Authorization: Host <HOST_ID>:<HOST_TOKEN>" https://repomanager.mydomain.net/api/v2/profile/app_server/excludes | jq
 
-   * - /profile/<PROFILE>/repos
-     - GET
-     - | apikey:<APIKEY>
+   * - | /profile/<PROFILE>/repos
+       | ``GET``
+     - | ``<APIKEY>``
        | or
-       | id:<HOST_ID>
-       | token:<HOST_TOKEN>
+       | ``<HOST_ID>`` and ``<HOST_TOKEN>``
      -
      - Retrieve profile's repositories configuration
-     - curl -X GET -d '{"id":"id_3266409042dcg63265e082ecf3779f7c","token":"20b9fad57027bdd4f9ee712554db89ab"}' https://repomanager.mydomain.net/api/v2/profile/db_server/repos | jq
+     - .. code-block:: bash
+     
+          curl -L --post301 -s -q -X GET -H "Authorization: Host <HOST_ID>:<HOST_TOKEN>" https://repomanager.mydomain.net/api/v2/profile/app_server/repos | jq
