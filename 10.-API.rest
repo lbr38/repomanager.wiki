@@ -202,7 +202,7 @@ Endpoints
        | ``POST``
      - ``<APIKEY>``
      - | ``files`` (required)
-     - | Upload a package to a repository snapshot. Snapshot Id can be retrieved when you browse a snapshot from the REPOS list:
+     - | Upload a package to a repository snapshot. ``<SNAPSHOT_ID>`` can be retrieved when you browse a snapshot from the REPOS list:
        .. image:: https://github.com/lbr38/repomanager/assets/54670129/d849e588-d4c9-459a-9e5c-98f3d5b37b19
           :target: https://github.com/lbr38/repomanager/assets/54670129/d849e588-d4c9-459a-9e5c-98f3d5b37b19
 
@@ -214,7 +214,7 @@ Endpoints
        | ``PUT``
      - ``<APIKEY>``
      - | ``gpgSign`` (required)
-     - | Rebuild repository snapshot metadata. Snapshot Id can be retrieved when you browse a snapshot from the REPOS list:
+     - | Rebuild repository snapshot metadata. ``<SNAPSHOT_ID>`` can be retrieved when you browse a snapshot from the REPOS list:
        .. image:: https://github.com/lbr38/repomanager/assets/54670129/d849e588-d4c9-459a-9e5c-98f3d5b37b19
           :target: https://github.com/lbr38/repomanager/assets/54670129/d849e588-d4c9-459a-9e5c-98f3d5b37b19
 
