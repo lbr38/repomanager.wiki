@@ -28,7 +28,7 @@ Operation errors
 Mirroring repo
 ++++++++++++++
 
-Deb
+``Deb``
 ~~~
 
 .. list-table::
