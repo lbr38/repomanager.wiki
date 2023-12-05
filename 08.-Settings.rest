@@ -31,7 +31,7 @@ Specify your timezone. This is especially useful to ensure that scheduled tasks 
 
 ``Default contact``
 
-Default contact for receiving emails. Currently, only scheduled tasks and their reminders are sending emails.
+Default contact for receiving emails. Currently, only scheduled tasks and their reminders are sending emails. You can specify multiple recipients.
 
 
 #############################################################
