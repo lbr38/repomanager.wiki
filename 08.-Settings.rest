@@ -45,7 +45,7 @@ GLOBAL SETTINGS
 
 ``Repos URL``
 
-Root URL for accessing repositories. This URL is not browseable for security reasons. To explore the content of a repository snapshot, use the browsing system, see (INSERT LINK). If you still want to enable the browsing system via the web server, see: (INSERT LINK)
+Root URL for accessing repositories. This URL is not browseable for security reasons. To explore the content of a repository snapshot, use the browsing system, see <INSERT LINK>. If you still want to enable the browsing system via the web server, see: <INSERT LINK>
 
 ``Retention``
 
@@ -134,8 +134,6 @@ ENVIRONMENTS
 See `Manage repositories environments <https://github.com/lbr38/repomanager/wiki/04.-Manage-repositories-environments>`_
 
 
-https://github.com/lbr38/repomanager/wiki/04.-Manage-repositories-environments
-
 STATISTICS
 ~~~~~~~~~~
 
@@ -179,11 +177,11 @@ HOSTS & PROFILES
 
 ``Manage hosts``
 
-Enable the management of client hosts. These hosts can register with Repomanager via the API using Linupdate. See (INSERT LINK).
+Enable the management of client hosts. These hosts can register with Repomanager via the API using Linupdate. See `Manage hosts <https://github.com/lbr38/repomanager/wiki/09.-Manage-hosts-and-profiles#manage-hosts>`_
 
 ``Manage profiles``
 
-Enable the management of profiles for configuring client hosts. See (INSERT LINK).
+Enable the management of profiles for configuring client hosts. See `Manage profiles <https://github.com/lbr38/repomanager/wiki/09.-Manage-hosts-and-profiles#manage-profiles>`_
 
 
 #############################################################
