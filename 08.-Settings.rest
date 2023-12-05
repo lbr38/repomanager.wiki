@@ -1,4 +1,4 @@
-.. |Delete icon| image:: https://raw.githubusercontent.com/lbr38/repomanager/stable/www/public/assets/icons/bin.svg
+.. |Delete icon| image:: https://raw.githubusercontent.com/lbr38/repomanager/stable/www/public/assets/icons/delete.svg
   :width: 13
   :alt: Delete icon
 
@@ -216,13 +216,13 @@ From the ``SETTINGS`` tab:
 2. Specify its username and its role.
 3. A new random password is generated and the user is ready to use.
 
-.. image:: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/settings/create-user.gif
-   :target: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/settings/create-user.gif
+.. image:: https://github.com/lbr38/repomanager/assets/54670129/905ad750-8086-4421-8a18-3acda1e526ae
+   :target: https://github.com/lbr38/repomanager/assets/54670129/905ad750-8086-4421-8a18-3acda1e526ae
 
 **Notes**:
 
-- Usage role has read-only permissions on Repomanager. It can visualize but cannot create or delete any data.
-- Administrator role has full permissions. It can create or delete any data.
+- ``usage`` role has read-only permissions on Repomanager. It can visualize but cannot create or delete any data.
+- ``administrator`` role has full permissions. It can create or delete any data.
 - Only local accounts are supported. No LDAP or SSO supported at the moment.
 
 
