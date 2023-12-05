@@ -102,7 +102,7 @@ GPG SIGNING KEY
 
 ``GPG key Id (email address identifier)``
 
-GPG key for signing packages and repositories, identified by its email address. This key is randomly generated upon Repomanager's first startup.
+GPG key for signing packages and repositories, identified by its email address. This key is randomly generated upon Repomanager's first startup (4096 bits RSA key).
 
 It is currently not possible to modify the key Id or the passphrase on the fly from the web interface. To modify the key Id, you must do it manually with the following steps:
 
@@ -123,7 +123,15 @@ docker exec -it repomanager /bin/bash
 rm /var/lib/repomanager/.gnupg/pubring.* /var/lib/repomanager/.rpm/.mcs /home/repo/gpgkeys/* -f
 ```
 
-4. Refresh Repomanager (F5) and test.
+4. Change the passphrase if you want:
+
+```
+vim /var/lib/repomanager/.gnupg/passphrase
+```
+
+5. Refresh Repomanager (F5) and test.
+
+6. Beware that the packages and repositories signed with the old key will no longer be valid. You must re-sign them with the new key (rebuild repositories metadata).
 
 
 ENVIRONMENTS
