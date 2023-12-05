@@ -201,11 +201,10 @@ Eventually, the CVEs tab should be able to list client hosts imported into Repom
 
 ``Import scheduled time``
 
-Time at which the import of CVEs runs.
+Every day time at which the import of CVEs runs.
 
 
 #############################################################
-
 
 
 USERS
