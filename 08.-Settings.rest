@@ -237,8 +237,8 @@ From the ``SETTINGS`` tab:
 1. Use the ``USERS`` right panel to create a new user.
 2. Use the |Delete icon| button to delete an user.
 
-.. image:: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/settings/delete-user.gif
-   :target: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/settings/delete-user.gif
+.. image:: https://github.com/lbr38/repomanager/assets/54670129/d57e4866-6f81-4776-a4fd-5452b8c6eb50
+   :target: https://github.com/lbr38/repomanager/assets/54670129/d57e4866-6f81-4776-a4fd-5452b8c6eb50
 
 
 #############################################################
