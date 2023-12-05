@@ -23,7 +23,7 @@ GLOBAL SETTINGS
 
 ``Hostname``
 
-FQDN defined during the creation of the Docker container.
+Repomanager FQDN, defined during the creation of the Docker container.
 
 ``Timezone``
 
