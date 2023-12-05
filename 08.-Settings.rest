@@ -1,138 +1,180 @@
-.. |Browse icon| image:: https://raw.githubusercontent.com/lbr38/repomanager/stable/www/public/assets/icons/search.svg
-  :width: 13
-  :alt: Browse icon
-
 .. |Delete icon| image:: https://raw.githubusercontent.com/lbr38/repomanager/stable/www/public/assets/icons/bin.svg
   :width: 13
   :alt: Delete icon
-
-.. |Duplicate icon| image:: https://raw.githubusercontent.com/lbr38/repomanager/stable/www/public/assets/icons/duplicate.svg
-  :width: 13
-  :alt: Duplicate icon
 
 .. |Cog icon| image:: https://raw.githubusercontent.com/lbr38/repomanager/stable/www/public/assets/icons/cog.svg
   :width: 13
   :alt: Cog icon
 
-.. |Stats icon| image:: https://raw.githubusercontent.com/lbr38/repomanager/stable/www/public/assets/icons/stats.svg
-  :width: 13
-  :alt: Stats icon
-
 .. |Update icon| image:: https://raw.githubusercontent.com/lbr38/repomanager/stable/www/public/assets/icons/update.svg
   :width: 13
   :alt: Update icon
 
-
-Main configuration
+MAIN CONFIGURATION
 ------------------
 
-(needs writing)
+SYSTEM
+~~~~~~
+
+General information about the system related to the Docker container.
+
+GLOBAL SETTINGS
+~~~~~~~~~~~~~~~
+
+``Hostname``
+
+FQDN defined during the creation of the Docker container.
+
+``Timezone``
+
+Specify your timezone. This is especially useful to ensure that scheduled tasks (planifications) run at the specified time.
+
+``Default contact``
+
+Default contact for receiving emails. Currently, only scheduled tasks and their reminders are sending emails.
+
 
 #############################################################
 
 
-Repositories
+REPOSITORIES
 ------------
 
-(WIP)
+GLOBAL SETTINGS
+~~~~~~~~~~~~~~~
 
-GPG signature key
-~~~~~~~~~~~~~~~~~
+``Repos URL``
 
-The GPG signature key is used to sign ``RPM`` packages and ``DEB`` repositories. It is automatically generated at the first start of Repomanager.
+Root URL for accessing repositories. This URL is not browseable for security reasons. To explore the content of a repository snapshot, use the browsing system, see (INSERT LINK). If you still want to enable the browsing system via the web server, see: (INSERT LINK)
 
-It is currently not possible to modify the key Id or the passphrase on the fly from the web interface.
+``Retention``
 
-To modify the key Id, you must do it manually with the following steps:
+Maximum number of snapshots to keep per repository.
 
-1. Set a new key Id from the web interface respecting the format ``keyname@fqdn`` and **Save**.
+``Repo configuration file name prefix``
 
-.. image:: https://github.com/lbr38/repomanager/assets/54670129/c5411e04-feb3-45b5-bfb2-ad78c62baabf
-   :target: https://github.com/lbr38/repomanager/assets/54670129/c5411e04-feb3-45b5-bfb2-ad78c62baabf
+Prefix added to repository configuration files when installing on client hosts (e.g., '<myprefix>-debian.list' or '<myprefix>-nginx.repo')
+Leave empty if you want no prefix.
 
-2. Enter the container:
+MIRRORING SETTINGS
+~~~~~~~~~~~~~~~~~~
 
-```
-docker exec -it repomanager /bin/bash
-```
+``Package download timeout (in seconds)``
 
-3. Delete pubring, macros file and the public key:
+Maximum time (in seconds) allowed to download a package during a mirroring process.
 
-```
-rm /var/lib/repomanager/.gnupg/pubring.* /var/lib/repomanager/.rpm/.mcs /home/repo/gpgkeys/* -f
-```
+RPM
+~~~
 
-4. Refresh Repomanager (F5) and test.
+``Enable RPM repositories``
+
+Enable RPM package repositories.
+
+``Sign packages with GPG``
+
+Enable the signing of RPM packages when creating a RPM package repository (mirror or local repository). Packages will be signed using the GPG signing key specified by the ``GPG key Id`` parameter.
+
+``Default release version``
+
+Default release version to use when creating RPM repositories.
+
+``Default package architecture``
+
+Default package architecture to use when creating RPM repositories.
+
+DEB
+~~~
+
+``Enable DEB repositories``
+
+Enable DEB package repositories.
+
+``Sign repositories with GPG``
+
+Enable the signing of DEB repositories when creating a DEB package repository (mirror or local repository). The repository metadata will be signed using the GPG signing key specified by the ``GPG key Id`` parameter.
+
+``Default package architecture``
+
+Default package architecture to use when creating DEB repositories.
+
+GPG SIGNING KEY
+~~~~~~~~~~~~~~~
+
+``GPG key Id (email address identifier)``
+
+GPG key for signing packages and repositories, identified by its email address. This key is randomly generated upon Repomanager's first startup. If you wish to use a personal key, see (INSERT LINK).
+
+
+ENVIRONMENTS
+~~~~~~~~~~~~
+
+See (INSERT LINK)
+
+STATISTICS
+~~~~~~~~~~
+
+``Enable repositories statistics``
+
+Enable logging and statistics on:
+
+- repositories access
+- repositories size
+- repositories packages count
 
 
 #############################################################
 
-Planifications
+
+PLANIFICATIONS
 --------------
 
-(needs writing)
+``Enable planifications``
+
+Enable task scheduling (updates of repositories on a desired date, time, or recurrence).
+
+``Allow planifications to update repositories``
+
+Allow planifications to update repositories. This option is no longer useful, it will be deprecated soon, and enabled by default.
+
+``Allow automatic deletion of old repositories snapshots``
+
+Allow planifications to delete the oldest snapshots of repositories based on the configured retention parameter.
+
+``Enable planifications reminders``
+
+Enable reminders for schedules (upcoming tasks). Reminders are sent via email to the recipients defined when adding a new scheduled task.
+
 
 #############################################################
 
-Hosts management
+
+HOSTS & PROFILES
 ----------------
 
-(needs writing)
+``Manage hosts``
 
-#############################################################
+Enable the management of client hosts. These hosts can register with Repomanager via the API using Linupdate. See (INSERT LINK).
 
+``Manage profiles``
 
-Manage users
-------------
-
-Create an user
-~~~~~~~~~~~~~~
-
-From the **SETTINGS** tab:
-
-1. Use the **USERS** right panel to create a new user.
-2. Specify its username and its role.
-3. A new random password is generated and the user is ready to use.
-
-.. image:: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/settings/create-user.gif
-   :target: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/settings/create-user.gif
-
-**Notes**:
-
-- Usage role has read-only permissions on Repomanager. It can visualize but cannot create or delete any data.
-- Administrator role has full permissions. It can create or delete any data.
-- Only local accounts are supported. There is not LDAP nor SAML support at the moment.
+Enable the management of profiles for configuring client hosts. See (INSERT LINK).
 
 
 #############################################################
 
 
-Delete an user
-~~~~~~~~~~~~~~
+CVE (beta)
+----------
 
-From the **SETTINGS** tab:
+``Import CVEs``
 
-1. Use the **USERS** right panel to create a new user.
-2. Use the |Delete icon| button to delete an user.
+Enable the import of CVEs into Repomanager. The import uses feeds from https://nvd.nist.gov/
+Eventually, the CVEs tab should be able to list client hosts imported into Repomanager that have vulnerable packages.
 
-.. image:: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/settings/delete-user.gif
-   :target: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/settings/delete-user.gif
+``Import scheduled time``
+
+Time at which the import of CVEs runs.
 
 
 #############################################################
 
-
-Reset user password
-~~~~~~~~~~~~~~~~~~~
-
-You must be logged in as an administrator account to reset another user password.
-
-From the **SETTINGS** tab:
-
-1. Use the |Update icon| button to reset user password.
-2. A new random password will be generated.
-
-.. image:: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/settings/reset-user-passwd.gif
-   :target: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/settings/reset-user-passwd.gif
-
-#############################################################
