@@ -131,7 +131,10 @@ rm /var/lib/repomanager/.gnupg/pubring.* /var/lib/repomanager/.rpm/.mcs /home/re
 ENVIRONMENTS
 ~~~~~~~~~~~~
 
-See (INSERT LINK)
+See `Manage repositories environments <https://github.com/lbr38/repomanager/wiki/04.-Manage-repositories-environments>`_
+
+
+https://github.com/lbr38/repomanager/wiki/04.-Manage-repositories-environments
 
 STATISTICS
 ~~~~~~~~~~
