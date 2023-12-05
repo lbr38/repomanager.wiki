@@ -47,7 +47,7 @@ GLOBAL SETTINGS
 
 Root URL for accessing repositories.
 
-This URL is not browseable for security reasons. To explore the content of a repository snapshot, use the browsing system, see <INSERT LINK / NEED DOCUMENTATION>.
+This URL is not browseable for security reasons. To explore the content of a repository snapshot, use the snapshot browsing system, see <INSERT LINK / NEED DOCUMENTATION>.
 
 If you still want to enable the browsing system via the web server, see: <INSERT LINK / NEED DOCUMENTATION>
 
