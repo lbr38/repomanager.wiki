@@ -45,7 +45,9 @@ GLOBAL SETTINGS
 
 ``Repos URL``
 
-Root URL for accessing repositories. This URL is not browseable for security reasons. To explore the content of a repository snapshot, use the browsing system, see <INSERT LINK>. If you still want to enable the browsing system via the web server, see: <INSERT LINK>
+Root URL for accessing repositories.
+
+This URL is not browseable for security reasons. To explore the content of a repository snapshot, use the browsing system, see <INSERT LINK / NEED DOCUMENTATION>. If you still want to enable the browsing system via the web server, see: <INSERT LINK / NEED DOCUMENTATION>
 
 ``Retention``
 
