@@ -25,8 +25,8 @@
 
 
 
-Managing hosts
---------------
+Manage hosts
+------------
 
 - The **MANAGE HOSTS** tab's dashboard provides an easy way to monitor hosts packages and update status. Hosts that are registered to **Repomanager** regulary send their system and packages informations to the server.
 
@@ -147,8 +147,8 @@ From the **MANAGE HOSTS** tab:
 #############################################################
 
 
-Managing profiles
------------------
+Manage profiles
+---------------
 
 - The **MANAGE PROFILES** tab provides a way to create and manage configuration profiles for client hosts, including what repositories they should have access to, to update their packages, and what packages they should exclude from their packages updates (e.g. critical packages).
 
