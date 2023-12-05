@@ -254,5 +254,5 @@ From the ``SETTINGS`` tab:
 1. Use the |Update icon| button to reset user password.
 2. A new random password will be generated.
 
-.. image:: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/settings/reset-user-passwd.gif
-   :target: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/settings/reset-user-passwd.gif
+.. image:: https://github.com/lbr38/repomanager/assets/54670129/a7107cb4-877a-42c3-bbcf-8b75613de505
+   :target: https://github.com/lbr38/repomanager/assets/54670129/a7107cb4-877a-42c3-bbcf-8b75613de505
