@@ -1,101 +1,93 @@
-.. |Browse icon| image:: https://raw.githubusercontent.com/lbr38/repomanager/stable/www/public/assets/icons/search.svg
-  :width: 13
-  :alt: Browse icon
-
 .. |Delete icon| image:: https://raw.githubusercontent.com/lbr38/repomanager/stable/www/public/assets/icons/bin.svg
   :width: 13
   :alt: Delete icon
 
-.. |Duplicate icon| image:: https://raw.githubusercontent.com/lbr38/repomanager/stable/www/public/assets/icons/duplicate.svg
-  :width: 13
-  :alt: Duplicate icon
 
-.. |Cog icon| image:: https://raw.githubusercontent.com/lbr38/repomanager/stable/www/public/assets/icons/cog.svg
-  :width: 13
-  :alt: Cog icon
+A **source repository** is a remote repository of packages (``deb`` or ``rpm``) from a third-party publisher (e.g. **Debian official repos**).
 
-.. |Stats icon| image:: https://raw.githubusercontent.com/lbr38/repomanager/stable/www/public/assets/icons/stats.svg
-  :width: 13
-  :alt: Stats icon
-
-.. |Update icon| image:: https://raw.githubusercontent.com/lbr38/repomanager/stable/www/public/assets/icons/update.svg
-  :width: 13
-  :alt: Update icon
-
-A source repository is a remote repository of packages (deb or rpm) from a third-party publisher (e.g. Debian official repos). It is defined based on a URL pointing to the root of the repository.
-
-Once defined, it is possible to create an identical copy (mirror) of this repository on the local Repomanager server.
+Once defined, it is possible to create a **mirror** of this repository in Repomanager.
 
 
-Add a new source repo
----------------------
+Add a new source repository
+---------------------------
 
 From the **REPOS** tab:
 
-1. Use the **Manage source repos** button to show the **SOURCE REPOSITORIES** panel.
-2. Select the source repository type to add, then define a name for the new source repository, specify its URL and import the public GPG signing key of the repository provided by the editor (optionnal). 
-3. Use the **Add source** button to add the new source repository.
+1. Use the ``Manage source repos`` button to show the **SOURCE REPOSITORIES** panel.
+2. Select the source repository type, then define a name to identify the source repository. Specify its root URL and import its public GPG signing key if provided by the editor (optionnal). 
+3. Use the ``Add source`` button to add the source repository to the list of available source repositories.
 
-.. image:: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/source-repo/add-source-repo.gif
-   :target: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/source-repo/add-source-repo.gif
+.. image:: https://github.com/lbr38/repomanager/assets/54670129/632b9fb7-3a62-4a94-87c2-577db9c808a4
+   :target: https://github.com/lbr38/repomanager/assets/54670129/632b9fb7-3a62-4a94-87c2-577db9c808a4
 
 **Notes**:
 
 - **Supported RPM repo URL format**:
 
-  - Please only provide direct URL to the source repository. **Mirrorlist** URLs are **not supported**.
-  - Standard yum metadata variables inside URL **are supported** ($releasever, $basearch...).
+  - Please only provide **direct** URL to the source repository. **Mirrorlist** URLs are **not supported**.
+  - Standard yum metadata variables inside URL **are supported** (``$releasever`` and ``$basearch``). They will be automatically replaced during the repo mirroring process by the value you have defined for **Release version** and **Architecture** (when creating or updating a repo).
   - E.g of supported URLs:
   
-    - https://mirror.in2p3.fr/pub/epel/$releasever/$basearch
+    - https://dl.fedoraproject.org/pub/epel/8/Everything/$basearch/
     - http://repo.mysql.com/yum/mysql-5.7-community/el/7/$basearch/
 
-- When adding a **RPM** source repository, the URL can contain following yum variables: $releasever, $basearch. They will be automatically replaced during the repo mirroring process by the value you have defined for **Release version** (SETTINGS tab) and **Arch** (when creating or updating a repo).
-- If you don't import any GPG signing key from the editor, you will not be able to check for GPG signatures when mirroring a repository.
+- If you don't import any GPG signing key, you will not be able to check for GPG signatures when mirroring a repository.
 
 
 #############################################################
 
 
-Delete a source repo
---------------------
+Edit a source repository
+------------------------
+
+<NEED DOCUMENTATION>
+
+
+
+#############################################################
+
+
+Delete a source repository
+--------------------------
 
 From the **REPOS** tab:
 
-1. Use the **Manage source repos** button to show the **SOURCE REPOSITORIES** panel.
+1. Use the ``Manage source repos`` button to show the **SOURCE REPOSITORIES** panel.
 2. Use the |Delete icon| icon to delete a source repository.
 
-.. image:: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/source-repo/delete-source-repo.gif
-   :target: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/source-repo/delete-source-repo.gif
+.. image:: https://github.com/lbr38/repomanager/assets/54670129/60b737d8-7fd1-4940-ad41-8f93f78e8878
+   :target: https://github.com/lbr38/repomanager/assets/54670129/60b737d8-7fd1-4940-ad41-8f93f78e8878
 
 **Notes**:
 
-- Imported GPG signing key from the source repository will not be deleted.
+- GPG signing key related to the source repository will not be deleted.
 
 
 #############################################################
 
 
-Import a source repository GPG key
-----------------------------------
+Import a source repository GPG signing key
+------------------------------------------
 
 From the **REPOS** tab:
 
-1. Use the **Manage source repos** button to show the **SOURCE REPOSITORIES** panel.
-2. Scroll down to **GPG SIGNING KEYS** then paste the GPG public key in ASCII format to import it into the Repomanager keychain.
+1. Use the ``Manage source repos`` button to show the **SOURCE REPOSITORIES** panel.
+2. Scroll down to **GPG SIGNING KEYS** then paste the GPG public key in ``ASCII`` text format to import it into Repomanager.
 
-(insert GIF)
+.. image:: https://github.com/lbr38/repomanager/assets/54670129/331a6eb1-f6e2-4a2f-ada6-827a8fc3a5a4
+   :target: https://github.com/lbr38/repomanager/assets/54670129/331a6eb1-f6e2-4a2f-ada6-827a8fc3a5a4
 
 
 #############################################################
 
 
-Delete a GPG key
------------------------
+Delete a GPG signing key
+------------------------
 
 From the **REPOS** tab:
 
-1. Use the **Manage source repos** button to show the **SOURCE REPOSITORIES** panel.
+1. Use the ``Manage source repos`` button to show the **SOURCE REPOSITORIES** panel.
 2. Scroll down to **GPG SIGNING KEYS** then use the |Delete icon| button to delete a GPG key.
 
-(insert GIF)
+.. image:: https://github.com/lbr38/repomanager/assets/54670129/8da0c9d3-2fcf-4e64-9c6c-e089e235fe1f
+   :target: https://github.com/lbr38/repomanager/assets/54670129/8da0c9d3-2fcf-4e64-9c6c-e089e235fe1f
