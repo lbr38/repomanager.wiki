@@ -1,40 +1,18 @@
-.. |Browse icon| image:: https://raw.githubusercontent.com/lbr38/repomanager/stable/www/public/assets/icons/search.svg
-  :width: 13
-  :alt: Browse icon
-
-.. |Delete icon| image:: https://raw.githubusercontent.com/lbr38/repomanager/stable/www/public/assets/icons/bin.svg
+.. |Delete icon| image:: https://raw.githubusercontent.com/lbr38/repomanager/stable/www/public/assets/icons/delete.svg
   :width: 13
   :alt: Delete icon
 
-.. |Duplicate icon| image:: https://raw.githubusercontent.com/lbr38/repomanager/stable/www/public/assets/icons/duplicate.svg
-  :width: 13
-  :alt: Duplicate icon
 
-.. |Cog icon| image:: https://raw.githubusercontent.com/lbr38/repomanager/stable/www/public/assets/icons/cog.svg
-  :width: 13
-  :alt: Cog icon
+Create a group of repositories
+------------------------------
 
-.. |Stats icon| image:: https://raw.githubusercontent.com/lbr38/repomanager/stable/www/public/assets/icons/stats.svg
-  :width: 13
-  :alt: Stats icon
+From the ``REPOS`` tab:
 
-.. |Update icon| image:: https://raw.githubusercontent.com/lbr38/repomanager/stable/www/public/assets/icons/update.svg
-  :width: 13
-  :alt: Update icon
-
-
-
-Create a group of repos
------------------------
-
-From the **REPOS** tab:
-
-1. Use the **Manage groups** button to show the **REPOS GROUPS** panel.
+1. Use the ``Manage groups`` button to show the **REPOS GROUPS** panel.
 2. Specify the name of the group you want to create.
-3. Use the |Cog icon| icon to add or delete repositories from the group.
 
-.. image:: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/groups/create-repo-group.gif
-   :target: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/groups/create-repo-group.gif
+.. image:: https://github.com/lbr38/repomanager/assets/54670129/6904912c-2ac7-45b7-871a-1c1c4b397e98
+   :target: https://github.com/lbr38/repomanager/assets/54670129/6904912c-2ac7-45b7-871a-1c1c4b397e98
 
 
 #############################################################
@@ -43,31 +21,14 @@ From the **REPOS** tab:
 Delete a group
 --------------
 
-From the **REPOS** tab:
+From the ``REPOS`` tab:
 
-1. Use the **Manage groups** button to show the **REPOS GROUPS** panel.
+1. Use the ``Manage groups`` button to show the **REPOS GROUPS** panel.
 2. Use the |Delete icon| icon to delete a group. 
 
-.. image:: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/groups/delete-repo-group.gif
-   :target: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/groups/delete-repo-group.gif
+.. image:: https://github.com/lbr38/repomanager/assets/54670129/207faeba-9420-48c5-b5b4-6ca221d108e4
+   :target: https://github.com/lbr38/repomanager/assets/54670129/207faeba-9420-48c5-b5b4-6ca221d108e4
 
 **Notes**:
 
-- Repositories that were in the deleted group will be moved to the **Default** group.
-
-
-#############################################################
-
-
-Rename a group
---------------
-
-From the **REPOS** tab:
-
-1. Use the **Manage groups** button to show the **REPOS GROUPS** panel.
-2. Click on the group name you wish to rename and specify a new name.
-3. Press **Enter** to save.
-
-.. image:: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/groups/rename-group.gif
-   :target: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/groups/rename-group.gif
-
+- Repositories that were in the deleted group will be moved to the ``Default`` group.
