@@ -33,8 +33,8 @@ From the **REPOS** tab:
 
 1. You must first add one or more source repos to mirror from. See `Add a new source repository <https://github.com/lbr38/repomanager/wiki/05.-Manage-sources-repositories#add-a-new-source-repository>`_.
 2. Click the ``Create a new repo`` button to show the **CREATE A NEW REPO** panel.
-3. Select ``mirror`` as the repo type then complete all the required fields
-4. Confirm and execute
+3. Select ``mirror`` as the repo type then complete all the required fields.
+4. Confirm and execute.
 
 .. image:: https://github.com/lbr38/repomanager/assets/54670129/3e25ff10-0135-43b8-9acf-a7d4db73e1d3
    :target: https://github.com/lbr38/repomanager/assets/54670129/3e25ff10-0135-43b8-9acf-a7d4db73e1d3
@@ -53,8 +53,8 @@ Create a local repository
 From the **REPOS** tab:
 
 1. Click the ``Create a new repo`` button to show the **CREATE A NEW REPO** panel.
-2. Select ``local`` as the repo type then complete all the required fields
-3. Confirm and execute
+2. Select ``local`` as the repo type then complete all the required fields.
+3. Confirm and execute.
 
 .. image:: https://github.com/lbr38/repomanager/assets/54670129/39ed988f-e24a-4493-a5c8-9947d25bbb16
    :target: https://github.com/lbr38/repomanager/assets/54670129/39ed988f-e24a-4493-a5c8-9947d25bbb16
@@ -72,34 +72,34 @@ Update an existing mirror repository
 
 From the **REPOS** tab:
 
-1. Select one or more repository snapshot mirror by checking its checkbox.
-2. Choose **Update**
-3. Specify mirroring parameters
-4. Confirm and execute
+1. Select one or more repository snapshot mirror.
+2. Click the ``Update`` button.
+3. Specify mirroring parameters.
+4. Confirm and execute.
 
 .. image:: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/update-repo/update-repo.gif
    :target: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/update-repo/update-repo.gif
 
 **Notes**:
 
-- Only mirror type repository can be updated.
+- Only mirror repository can be updated.
 
 
 #############################################################
 
 
-Point an environment on a repository
+Point an environment to a repository
 ------------------------------------
 
 From the **REPOS** tab:
 
-1. Select one or more repository snapshot mirror by checking its checkbox.
-2. Choose **Point an env.**
-3. Specify the environment that will point to the snapshot
-4. Confirm and execute
+1. Select one or more repository snapshot.
+2. Click the ``Point an environment`` button.
+3. Specify the environment that will point to the snapshot.
+4. Confirm and execute.
 
-.. image:: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/point-env/point-an-env.gif
-   :target: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/point-env/point-an-env.gif
+.. image:: https://github.com/lbr38/repomanager/assets/54670129/02a38d03-9678-4fe8-af4d-88c8d323067b
+   :target: https://github.com/lbr38/repomanager/assets/54670129/02a38d03-9678-4fe8-af4d-88c8d323067b
 
 
 #############################################################
@@ -110,13 +110,13 @@ Duplicate a repository
 
 From the **REPOS** tab:
 
-1. Select the repository(ies) snapshot(s) mirror you want to duplicate by checking its checkbox.
-2. Choose **Duplicate**
-3. Specify the new repo name that will be created from the selected repo(s)
-4. Confirm and execute
+1. Select the repository snapshot you want to duplicate.
+2. Click the ``Duplicate`` button.
+3. Specify the name of the new repository that will be created from the selected repository.
+4. Confirm and execute.
 
-.. image:: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/duplicate-repo/duplicate-repo.gif
-   :target: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/duplicate-repo/duplicate-repo.gif
+.. image:: https://github.com/lbr38/repomanager/assets/54670129/94eef3af-93b5-4832-9015-a22671b35483
+   :target: https://github.com/lbr38/repomanager/assets/54670129/94eef3af-93b5-4832-9015-a22671b35483
 
 
 #############################################################
