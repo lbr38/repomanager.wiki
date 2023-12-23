@@ -1,63 +1,26 @@
-.. |Browse icon| image:: https://raw.githubusercontent.com/lbr38/repomanager/stable/www/public/assets/icons/search.svg
-  :width: 13
-  :alt: Browse icon
-
-.. |Delete icon| image:: https://raw.githubusercontent.com/lbr38/repomanager/stable/www/public/assets/icons/bin.svg
+.. |Delete icon| image:: https://raw.githubusercontent.com/lbr38/repomanager/stable/www/public/assets/icons/delete.svg
   :width: 13
   :alt: Delete icon
 
-.. |Duplicate icon| image:: https://raw.githubusercontent.com/lbr38/repomanager/stable/www/public/assets/icons/duplicate.svg
-  :width: 13
-  :alt: Duplicate icon
 
-.. |Cog icon| image:: https://raw.githubusercontent.com/lbr38/repomanager/stable/www/public/assets/icons/cog.svg
-  :width: 13
-  :alt: Cog icon
+Planned tasks can be used to update repositories on a specific date and time.
 
-.. |Stats icon| image:: https://raw.githubusercontent.com/lbr38/repomanager/stable/www/public/assets/icons/stats.svg
-  :width: 13
-  :alt: Stats icon
-
-.. |Update icon| image:: https://raw.githubusercontent.com/lbr38/repomanager/stable/www/public/assets/icons/update.svg
-  :width: 13
-  :alt: Update icon
-
-
-
-
-Planned tasks can be used to update repositories on specific date and time.
-
-Enable planifications
----------------------
-
-From the **SETTINGS** tab:
-
-1. Use the slider button to enable plans then save the configuration. A new **PLANIFICATIONS** tab will be available.
-2. Authorize plans to launch repositories updates by enabling **Allow automatic repos updates by plans**.
-3. You can also authorize plans to automaticaly delete old repository snapshots when update is completed. Specify a retention to define how many snapshots must be keeped from deletion.
-4. Enable plan reminders if you wish to receive mail notifications some days before the execution of you plans.
-
-.. image:: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/plans/enable-plans.png
-   :target: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/plans/enable-plans.png
-
-
-#############################################################
-
+Planifications must be enabled, see PLANIFICATIONS > `Enable planifications <https://github.com/lbr38/repomanager/wiki/08.-Settings#planifications>`_ section from the **SETTINGS** tab.
 
 Create a new planned task
 -------------------------
 
 From the **PLANIFICATIONS** tab:
 
-1. Use the **PLAN A TASK** right panel to define your plan action.
+1. Use the **PLAN A TASK** right section to define your plan action.
 2. The plan can either be a single unique task executed once at a defined date and time, or a recurrent task executed on a defined frequency (every hour, every day...).
 3. Select the action you wish the plan to execute (only **Update** is possible at this moment, there will maybe have new features in the future).
-4. Select either one repo or one group of repo to execute the action on.
-5. Specify environment, mirroring and notifications params.
-6. Click the **Plan** button to apply.
+4. Select either one ``repo`` or one ``group`` of repos to execute the action on.
+5. Specify an environment, mirroring and notifications params.
+6. Click the ``Plan`` button to apply.
 
-.. image:: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/plans/create-plan.gif
-   :target: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/plans/create-plan.gif
+.. image:: https://github.com/lbr38/repomanager/assets/54670129/d7ebf6cf-661d-4c8c-8b19-7b404db525d2
+   :target: https://github.com/lbr38/repomanager/assets/54670129/d7ebf6cf-661d-4c8c-8b19-7b404db525d2
 
 
 #############################################################
@@ -68,11 +31,11 @@ Delete a planned task
 
 From the **PLANIFICATIONS** tab:
 
-1. Use the **PLAN A TASK** right panel to check planned tasks.
-2. Use the |Delete icon| icon to delete a plan.
+1. Go to the **QUEUED TASKS** right section to check for planned tasks.
+2. Use the |Delete icon| icon to delete a planned task.
 
-.. image:: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/plans/delete-plan.gif
-   :target: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/plans/delete-plan.gif
+.. image:: https://github.com/lbr38/repomanager/assets/54670129/46f06b03-5ea1-4b1a-8c7e-a07748d71a18
+   :target: https://github.com/lbr38/repomanager/assets/54670129/46f06b03-5ea1-4b1a-8c7e-a07748d71a18
 
 
 #############################################################
@@ -83,10 +46,10 @@ Planned task history and log
 
 From the **PLANIFICATIONS** tab:
 
-1. Use the **PLAN HISTORY** right panel to check for completed planned tasks.
-2. Use the |Browse icon| icon to see the plan settings.
-3. Use the **Check log** button to visualize plan operation log.
+1. Go to the **HISTORY** right section to check for completed planned tasks.
+2. Click a planned task to see the plan details.
+3. Use the ``Visualize`` button to visualize operation log.
 
-.. image:: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/plans/plan-history.gif
-   :target: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/plans/plan-history.gif
+.. image:: https://github.com/lbr38/repomanager/assets/54670129/7759127d-4ab0-4a30-9cc2-5698b8b8c68d
+   :target: https://github.com/lbr38/repomanager/assets/54670129/7759127d-4ab0-4a30-9cc2-5698b8b8c68d
 
