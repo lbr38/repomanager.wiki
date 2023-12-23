@@ -2,7 +2,7 @@
   :width: 13
   :alt: Browse icon
 
-.. |Delete icon| image:: https://raw.githubusercontent.com/lbr38/repomanager/stable/www/public/assets/icons/bin.svg
+.. |Delete icon| image:: https://raw.githubusercontent.com/lbr38/repomanager/stable/www/public/assets/icons/delete.svg
   :width: 13
   :alt: Delete icon
 
@@ -31,38 +31,37 @@ Create a mirror repository
 
 From the **REPOS** tab:
 
-1. You must first add one or more source repos to mirror from. Check the `Manage sources repositories <https://github.com/lbr38/repomanager/wiki/05.-Manage-sources-repositories>`_ section.
-2. Use the **Create a new repo** button to show the **CREATE A NEW REPO** panel.
-3. Select **mirror** as the repo type then complete all the required fields
+1. You must first add one or more source repos to mirror from. See `Add a new source repository <https://github.com/lbr38/repomanager/wiki/05.-Manage-sources-repositories#add-a-new-source-repository>`_.
+2. Click the ``Create a new repo`` button to show the **CREATE A NEW REPO** panel.
+3. Select ``mirror`` as the repo type then complete all the required fields
 4. Confirm and execute
 
-.. image:: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/create-mirror/create-mirror.gif
-   :target: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/create-mirror/create-mirror.gif
+.. image:: https://github.com/lbr38/repomanager/assets/54670129/3e25ff10-0135-43b8-9acf-a7d4db73e1d3
+   :target: https://github.com/lbr38/repomanager/assets/54670129/3e25ff10-0135-43b8-9acf-a7d4db73e1d3
 
 **Notes**:
 
-- Custom repo name is optionnal, if none is specified then the mirror repo will have the same name as the source repo (e.g source repo is named 'nginx' then the mirror repo will be named 'nginx').
+- **Custom repo name** field is optionnal, if none is specified then the mirror repository will have the same name as the source repository (e.g source repo is named ``nginx`` then the mirror repository will also be named ``nginx``).
 
 
 #############################################################
 
 
-Create a local repo
--------------------
+Create a local repository
+-------------------------
 
 From the **REPOS** tab:
 
-1. Use the **Create a new repo** button to show the **CREATE A NEW REPO** panel.
-2. Select **local** as the repo type then complete all the required fields
+1. Click the ``Create a new repo`` button to show the **CREATE A NEW REPO** panel.
+2. Select ``local`` as the repo type then complete all the required fields
 3. Confirm and execute
 
-.. image:: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/create-local/create-local-repo.gif
-   :target: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/create-local/create-local-repo.gif
+.. image:: https://github.com/lbr38/repomanager/assets/54670129/39ed988f-e24a-4493-a5c8-9947d25bbb16
+   :target: https://github.com/lbr38/repomanager/assets/54670129/39ed988f-e24a-4493-a5c8-9947d25bbb16
 
 **Notes**:
 
-- Custom repo name is optionnal, if none is specified then the mirror repo will have the same name as the source repo (e.g source repo is named 'nginx' then the mirror repo will be named 'nginx').
-- Local repo are always empty when created, you must then add you own .rpm or .deb packages by uploading them. Check the `Upload package(s) in a repository <https://github.com/lbr38/repomanager/wiki/02.-Operations-on-repositories#upload-packages-in-a-repository>`_ section.
+- Local repositories are always empty when created, you must then add you own ``rpm`` or ``deb`` packages by uploading them. See `Upload package(s) in a repository <https://github.com/lbr38/repomanager/wiki/02.-Operations-on-repositories#upload-packages-in-a-repository>`_.
 
 
 #############################################################
