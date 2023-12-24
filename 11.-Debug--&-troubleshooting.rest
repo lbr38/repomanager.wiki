@@ -74,10 +74,14 @@ Most of Repomanager errors are catched and displayed through the web interface.
 
 Otherwise here are the locations of log files that could help for debugging or opening an issue:
 
-```
-# Enter the container
-docker exec -it repomanager /bin/bash
+1. Enter the container:
 
-# tail error logs
+```
+docker exec -it repomanager /bin/bash
+```
+
+2. tail error logs: 
+
+```
 tail -f /var/log/nginx/repomanager_error.log /var/lib/repomanager/logs/exceptions
 ```
