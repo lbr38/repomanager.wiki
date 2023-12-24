@@ -181,7 +181,7 @@ Delete package(s) from a repository
 
 From the **REPOS** tab:
 
-1. Locate the repo snapshot date in which you want to delete package(s). It can be either a local or a mirror repository.
+1. Locate the repo snapshot in which you want to delete package(s). It can be either a local or a mirror repository.
 2. Click the |Browse icon| icon under the date to explore repository's content.
 3. Use the package dropdown list to search for the package(s) you need to delete, then use the checkbox to select them.
 4. Use the **Delete** button to delete packages.
@@ -199,12 +199,12 @@ Rebuild repository metadata
 
 From the **REPOS** tab:
 
-1. Locate the repo snapshot date you wish to rebuild. It can be either a local or a mirror repository.
-2. Use the **Rebuild** button.
+1. Locate the repository snapshot you wish to rebuild. It can be either a local or a mirror repository.
+2. Click the ``Rebuild`` button.
 3. Confirm and execute.
 
-.. image:: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/rebuild-repo/rebuild-repo.gif
-   :target: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/rebuild-repo/rebuild-repo.gif
+.. image:: https://github.com/lbr38/repomanager/assets/54670129/dfa511a8-307b-41e0-8ddb-e87baa8fce10
+   :target: https://github.com/lbr38/repomanager/assets/54670129/dfa511a8-307b-41e0-8ddb-e87baa8fce10
 
 
 Install a repository on a client
@@ -214,10 +214,9 @@ Once a repository has been created, you can install it on a client to make it av
 
 From the **REPOS** tab:
 
-1. Locate the repo snapshot date you wish to install. It can be either a local or a mirror repository.
-2. Locate the snapshot environment you wish to install and pass your mouse over it to show the **install** icon |Terminal icon|.
-3. Click the **install** icon |Terminal icon| to print the installlation command lines.
-4. Copy the command lines and paste them on your client.
+1. Locate the repository snapshot environment you wish to install and pass your mouse over it to show the **install** icon |Terminal icon|.
+2. Click the |Terminal icon| icon to print the installlation command lines.
+3. Copy the command lines and paste them in your client terminal console.
 
 .. image:: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/install-repo/install.gif
    :target: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/install-repo/install.gif
