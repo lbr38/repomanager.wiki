@@ -8,11 +8,15 @@ To enable web server directory listing:
 
 1. Enter the container:
 
-``docker exec -it repomanager /bin/bash``
+```
+docker exec -it repomanager /bin/bash
+```
 
 2. Edit Repomanager vhost configuration file:
 
-``vim /etc/nginx/sites-enabled/repomanager.conf``
+```
+vim /etc/nginx/sites-enabled/repomanager.conf
+```
 
 3. Go to the very bottom file and uncomment the ``autoindex`` directives in the ``location /repo`` block:
 
@@ -28,11 +32,15 @@ To enable web server directory listing:
 
 4. Save the file and reload nginx:
 
-``service nginx reload``
+```
+service nginx reload
+```
 
 5. Exit the container:
 
-``exit``
+```
+exit
+```
 
 6. You can now browse the repositories through the web server directory listing: ``https://<FQDN>/repo/``
 
