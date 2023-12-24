@@ -17,7 +17,7 @@ For security reasons, repository browsing through the web server directory listi
 
 To browse a repository through Repomanager, see: `Browse repository content <https://github.com/lbr38/repomanager/wiki/02.-Operations-on-repositories#browse-repository-content>`_
 
-To enable web server directory listing:
+If you really want to enable web server directory listing:
 
 1. Enter the container:
 
