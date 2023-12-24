@@ -47,9 +47,9 @@ GLOBAL SETTINGS
 
 Root URL for accessing repositories.
 
-This URL is not browseable for security reasons. To explore the content of a repository snapshot, use the snapshot browsing system, see <INSERT LINK / NEED DOCUMENTATION>.
+This URL is not browseable for security reasons. To explore the content of a repository snapshot, use the snapshot browsing system, see `Browse repository content <https://github.com/lbr38/repomanager/wiki/02.-Operations-on-repositories#browse-repository-content>`_.
 
-If you still want to enable the browsing system via the web server, see: <INSERT LINK / NEED DOCUMENTATION>
+If you still want to enable the web browser directory listing, see: `Enable repository web browsing <https://github.com/lbr38/repomanager/wiki/12.-Miscellaneous-and-tips#enable-repository-web-browsing>`_
 
 ``Retention``
 
