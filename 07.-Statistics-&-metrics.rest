@@ -1,52 +1,15 @@
-.. |Browse icon| image:: https://raw.githubusercontent.com/lbr38/repomanager/stable/www/public/assets/icons/search.svg
-  :width: 13
-  :alt: Browse icon
-
-.. |Delete icon| image:: https://raw.githubusercontent.com/lbr38/repomanager/stable/www/public/assets/icons/bin.svg
-  :width: 13
-  :alt: Delete icon
-
-.. |Duplicate icon| image:: https://raw.githubusercontent.com/lbr38/repomanager/stable/www/public/assets/icons/duplicate.svg
-  :width: 13
-  :alt: Duplicate icon
-
-.. |Cog icon| image:: https://raw.githubusercontent.com/lbr38/repomanager/stable/www/public/assets/icons/cog.svg
-  :width: 13
-  :alt: Cog icon
-
-.. |Stats icon| image:: https://raw.githubusercontent.com/lbr38/repomanager/stable/www/public/assets/icons/stats.svg
-  :width: 13
-  :alt: Stats icon
-
-.. |Update icon| image:: https://raw.githubusercontent.com/lbr38/repomanager/stable/www/public/assets/icons/update.svg
-  :width: 13
-  :alt: Update icon
-
-
-
-Enable and configure statistics
--------------------------------
-
-From the **SETTINGS** tab:
-
-1. Use the slider button to enable statistics on repositories then save the configuration.
-
-.. image:: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/stats/enable-stats.png
-   :target: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/stats/enable-stats.png
-
-#############################################################
-
+To enable repository **statistics and metrics**, see **REPOSITORIES > STATISTICS >** `Enable repositories statistics <https://github.com/lbr38/repomanager/wiki/08.-Settings#statistics>`_ section from the **SETTINGS** tab.
 
 Visualize repository statistics
 -------------------------------
 
 From the **REPOS** tab:
 
-1. Locate the repository snapshot's environment you want to visualize stats.
-2. Use the |Stats icon| icon to check for statistics.
+1. Locate the repository snapshot environment you want to visualize statistics for.
+2. Click the environment name to open the **STATISTICS & METRICS** page.
 
-.. image:: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/stats/visualize-stats.gif
-   :target: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/stats/visualize-stats.gif
+.. image:: https://github.com/lbr38/repomanager/assets/54670129/d98d7cfe-6e7f-4a3f-a116-ee7bc2cdea08
+   :target: https://github.com/lbr38/repomanager/assets/54670129/d98d7cfe-6e7f-4a3f-a116-ee7bc2cdea08
 
 **Notes**:
 
