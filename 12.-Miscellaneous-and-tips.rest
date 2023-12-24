@@ -13,7 +13,7 @@ Here is a solution from `@protek-jon <https://github.com/protek-jon>`_ to optimi
 Enable repository web browsing
 ------------------------------
 
-For security reasons, repository browsing through the web server directory listing is disabled by default as it allows anybody to browse the content of the repositories without authentication.
+For security reasons, browsing a repository through the web server directory listing is disabled by default as it allows anybody to browse the content of the repositories without authentication.
 
 To browse a repository through Repomanager, see: `Browse repository content <https://github.com/lbr38/repomanager/wiki/02.-Operations-on-repositories#browse-repository-content>`_
 
