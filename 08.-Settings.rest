@@ -57,7 +57,7 @@ Maximum number of snapshots to keep per repository.
 
 ``Repo configuration file name prefix``
 
-Prefix added to repository configuration files when installing on client hosts (e.g., '<myprefix>-debian.list' or '<myprefix>-nginx.repo')
+Prefix added to repository configuration files when installing on client hosts (e.g. ``<myprefix>-debian.list`` or ``<myprefix>-nginx.repo``)
 Leave empty if you want no prefix.
 
 MIRRORING SETTINGS
