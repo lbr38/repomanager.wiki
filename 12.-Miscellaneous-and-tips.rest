@@ -4,6 +4,8 @@ Enable repository web browsing
 
 For security reasons, repository browsing through the web server directory listing is disabled by default as it allows anybody to browse the content of the repositories without authentication.
 
+To browse a repository through Repomanager, see: <INSERT LINK>
+
 To enable web server directory listing:
 
 1. Enter the container:
@@ -42,7 +44,15 @@ service nginx reload
 exit
 ```
 
-6. You can now browse the repositories through the web server directory listing: ``https://<FQDN>/repo/``
+6. You can now browse the repositories through your web browser: ``https://<FQDN>/repo/``
 
 
 #############################################################
+
+
+Disk usage optimization
+-----------------------
+
+Repomanager can use a lot of disk space to store the repositories and there is no 'reuse package file if already present' system actually.
+
+Here is a solution from @protek-jon to optimize disk usage using BTRFS filesystem: https://github.com/lbr38/repomanager/issues/138#issuecomment-1858216970
