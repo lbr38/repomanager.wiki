@@ -5,7 +5,7 @@ Visualize repository statistics
 
 From the **REPOS** tab:
 
-1. Locate the repository snapshot environment you want to visualize statistics for.
+1. Locate the snapshot environment you want to visualize statistics for.
 2. Click the environment name to open the **STATISTICS & METRICS** page.
 
 .. image:: https://github.com/lbr38/repomanager/assets/54670129/d98d7cfe-6e7f-4a3f-a116-ee7bc2cdea08
