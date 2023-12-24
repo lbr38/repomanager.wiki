@@ -152,6 +152,21 @@ From the **REPOS** tab:
 #############################################################
 
 
+Browse repository content
+-------------------------
+
+From the **REPOS** tab:
+
+1. Locate the repository snapshot you want to explore. It can be either a local or a mirror repository.
+2. Click on the ``date`` of the snapshot to browse its content.
+
+.. image:: https://github.com/lbr38/repomanager/assets/54670129/32f7f799-5be0-48b7-bace-231e9d9c01aa
+   :target: https://github.com/lbr38/repomanager/assets/54670129/32f7f799-5be0-48b7-bace-231e9d9c01aa
+
+
+#############################################################
+
+
 Upload package(s) in a repository
 ---------------------------------
 
