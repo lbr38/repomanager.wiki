@@ -5,7 +5,7 @@
 
 A **source repository** is a remote repository of packages (``deb`` or ``rpm``) from a third-party publisher (e.g. **Debian official repos**).
 
-Once defined, it is possible to create a **mirror** of this repository in Repomanager.
+Once the source repository is defined, it is possible to create a **mirror** of this repository in Repomanager.
 
 
 Add a new source repository
@@ -40,8 +40,49 @@ From the **REPOS** tab:
 Edit a source repository
 ------------------------
 
-<NEED DOCUMENTATION>
+From the **REPOS** tab:
 
+1. Use the ``Manage source repos`` button to show the **SOURCE REPOSITORIES** panel.
+2. Click the source repository to edit it.
+3. Update the source repository information.
+
+.. image:: https://github.com/lbr38/repomanager/assets/54670129/bb09cd81-67a5-4d6c-b618-2e4c9a6db3d7
+   :target: https://github.com/lbr38/repomanager/assets/54670129/bb09cd81-67a5-4d6c-b618-2e4c9a6db3d7
+
+**Notes**:
+
+- You can provide a **SSL certificate and its private key** to authenticate to the source repository. This is useful if the source repository is protected by a client certificate (for example, **nginx** requires a client certificate to access nginx-plus repositories).
+  
+  To do so, you must first copy the certificate and its private key in the container data directory (there's no way to do it on the fly for now because it is not a common use case).
+
+  Enter the container:
+
+  ``docker exec -it repomanager-dev /bin/bash``
+
+  Go to the ``ssl`` directory:
+
+  ``cd /var/lib/repomanager/ssl``
+
+  Paste the certificate content in a file:
+
+  ``vim nginx-plus.crt``
+
+  Paste the private key content in a file:
+
+  ``vim nginx-plus.key``
+
+  Set permissions:
+
+  ``chmod 400 nginx-plus.crt nginx-plus.key && chown www-data:www-data nginx-plus.crt nginx-plus.key``
+
+  Exit the container
+
+  ``exit``
+
+  Then edit the source repository and specify the path to the certificate and private key files:
+
+.. image:: https://github.com/lbr38/repomanager/assets/54670129/8c3ebfad-7119-4b20-9266-5bf91d54d4f4
+   :target: https://github.com/lbr38/repomanager/assets/54670129/8c3ebfad-7119-4b20-9266-5bf91d54d4f4
 
 
 #############################################################
