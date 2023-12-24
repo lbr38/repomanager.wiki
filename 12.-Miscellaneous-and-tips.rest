@@ -4,7 +4,7 @@ Disk usage optimization
 
 Repomanager can use a lot of disk space to store the repositories and there is no 'reuse package file if already present' system actually.
 
-Here is a solution from `@protek-jon <https://github.com/protek-jon>`_ to optimize disk usage using BTRFS filesystem: https://github.com/lbr38/repomanager/issues/138#issuecomment-1858216970
+Here is a solution from `@protek-jon <https://github.com/protek-jon>`_ to optimize disk usage using **BTRFS filesystem** and **duperemove**: `Using multiple disks / mount points to split up repo data <https://github.com/lbr38/repomanager/issues/138#issuecomment-1858216970>`_
 
 
 #############################################################
