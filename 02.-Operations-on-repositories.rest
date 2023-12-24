@@ -218,5 +218,5 @@ From the **REPOS** tab:
 2. Click the |Terminal icon| icon to print the installlation command lines.
 3. Copy the command lines and paste them in your client terminal console.
 
-.. image:: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/install-repo/install.gif
-   :target: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/install-repo/install.gif
+.. image:: https://github.com/lbr38/repomanager/assets/54670129/2e04515d-6447-45be-a7cb-e647a9e322b5
+   :target: https://github.com/lbr38/repomanager/assets/54670129/2e04515d-6447-45be-a7cb-e647a9e322b5
