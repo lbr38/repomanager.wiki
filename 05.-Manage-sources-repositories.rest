@@ -51,9 +51,9 @@ From the **REPOS** tab:
 
 **Notes**:
 
-- You can provide a **SSL certificate and its private key** to authenticate to the source repository. This is useful if the source repository is protected by a client certificate (for example, **nginx** requires a client certificate to access nginx-plus repositories).
+- You can provide a **SSL certificate and its private key** to authenticate to the source repository. This is useful if the source repository is protected by a client certificate (for example, **nginx** requires a client certificate to access **nginx-plus** repositories).
   
-  To do so, you must first copy the certificate and its private key in the container data directory (there's no way to do it on the fly for now because it is not a common use case).
+  To do so, you must first copy the certificate and its private key in the container ``ssl`` directory (there's no way to do it on the fly for now because it is not a common use case).
 
   Enter the container:
 
@@ -75,7 +75,7 @@ From the **REPOS** tab:
 
   ``chmod 400 nginx-plus.crt nginx-plus.key && chown www-data:www-data nginx-plus.crt nginx-plus.key``
 
-  Exit the container
+  Exit the container:
 
   ``exit``
 
