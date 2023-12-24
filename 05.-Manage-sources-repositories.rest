@@ -57,7 +57,7 @@ From the **REPOS** tab:
 
   Enter the container:
 
-  ``docker exec -it repomanager-dev /bin/bash``
+  ``docker exec -it repomanager /bin/bash``
 
   Go to the ``ssl`` directory:
 
