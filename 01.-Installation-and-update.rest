@@ -186,4 +186,4 @@ docker run -d --restart always --name repomanager \
        lbr38/repomanager:latest
 ```
 
-4. Connect to https://<FQDN> through a web browser and clear your browser cache with Ctrl+F5.
+4. Connect to https://<FQDN> through a web browser and clear your browser cache with ``Ctrl+F5``.
