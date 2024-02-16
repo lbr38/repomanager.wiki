@@ -5,7 +5,7 @@
 
 Scheduled tasks can be used to update repositories on a specific date and time.
 
-Scheduled tasks must be enabled, see **PLANIFICATIONS** > `Enable planifications <https://github.com/lbr38/repomanager/wiki/08.-Settings#planifications>`_ section from the **SETTINGS** tab.
+Scheduled tasks must be enabled, see **SCHEDULED TASKS** > `Enable task scheduling <https://github.com/lbr38/repomanager/wiki/08.-Settings#scheduled-tasks>`_ section from the **SETTINGS** tab.
 
 Create a new scheduled task
 ---------------------------
