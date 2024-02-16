@@ -3,21 +3,21 @@
   :alt: Delete icon
 
 
-Planned tasks can be used to update repositories on a specific date and time.
+Scheduled tasks can be used to update repositories on a specific date and time.
 
-Planifications must be enabled, see **PLANIFICATIONS** > `Enable planifications <https://github.com/lbr38/repomanager/wiki/08.-Settings#planifications>`_ section from the **SETTINGS** tab.
+Scheduled tasks must be enabled, see **PLANIFICATIONS** > `Enable planifications <https://github.com/lbr38/repomanager/wiki/08.-Settings#planifications>`_ section from the **SETTINGS** tab.
 
-Create a new planned task
--------------------------
+Create a new scheduled task
+---------------------------
 
-From the **PLANIFICATIONS** tab:
+From the **SCHEDULE TASKS** tab:
 
-1. Use the **PLAN A TASK** right section to define your plan action.
-2. The plan can either be a single unique task executed once at a defined date and time, or a recurrent task executed on a defined frequency (every hour, every day...).
-3. Select the action you wish the plan to execute (only **Update** is possible at this moment, there will maybe have new features in the future).
+1. Use the **SCHEDULE TASKS** right section to define your plan action.
+2. The task can either be a single unique task executed once at a defined date and time, or a recurrent task executed on a defined frequency (every hour, every day...).
+3. Select the action you wish the task to execute (only ``Update`` is available at this moment, there will maybe have new features in the future).
 4. Select either one ``repo`` or one ``group`` of repos to execute the action on.
 5. Specify an environment, mirroring and notifications params.
-6. Click the ``Plan`` button to apply.
+6. Click the ``Schedule`` button to apply.
 
 .. image:: https://github.com/lbr38/repomanager/assets/54670129/d7ebf6cf-661d-4c8c-8b19-7b404db525d2
    :target: https://github.com/lbr38/repomanager/assets/54670129/d7ebf6cf-661d-4c8c-8b19-7b404db525d2
@@ -26,13 +26,13 @@ From the **PLANIFICATIONS** tab:
 #############################################################
 
 
-Delete a planned task
----------------------
+Delete a scheduled task
+-----------------------
 
-From the **PLANIFICATIONS** tab:
+From the **SCHEDULE TASKS** tab:
 
-1. Go to the **QUEUED TASKS** right section to check for planned tasks.
-2. Use the |Delete icon| icon to delete a planned task.
+1. Go to the **QUEUED TASKS** right section to check for scheduled tasks.
+2. Use the |Delete icon| icon to delete a scheduled task.
 
 .. image:: https://github.com/lbr38/repomanager/assets/54670129/46f06b03-5ea1-4b1a-8c7e-a07748d71a18
    :target: https://github.com/lbr38/repomanager/assets/54670129/46f06b03-5ea1-4b1a-8c7e-a07748d71a18
@@ -41,14 +41,14 @@ From the **PLANIFICATIONS** tab:
 #############################################################
 
 
-Planned task history and log
-----------------------------
+Scheduled task history and log
+------------------------------
 
-From the **PLANIFICATIONS** tab:
+From the **SCHEDULE TASKS** tab:
 
-1. Go to the **HISTORY** right section to check for completed planned tasks.
-2. Click a planned task to see the plan details.
-3. Use the ``Visualize`` button to visualize operation log.
+1. Go to the **HISTORY** right section to check for completed tasks.
+2. Click a task to see the details.
+3. Use the ``Visualize`` button to visualize task log.
 
 .. image:: https://github.com/lbr38/repomanager/assets/54670129/7759127d-4ab0-4a30-9cc2-5698b8b8c68d
    :target: https://github.com/lbr38/repomanager/assets/54670129/7759127d-4ab0-4a30-9cc2-5698b8b8c68d
