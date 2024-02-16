@@ -27,7 +27,7 @@ Repomanager FQDN, defined during the creation of the Docker container.
 
 ``Timezone``
 
-Specify your timezone. This is especially useful to ensure that scheduled tasks (planifications) run at the specified time.
+Specify your timezone. This is especially useful to ensure that scheduled tasks run at the specified time.
 
 ``Default contact``
 
@@ -153,24 +153,20 @@ Enable logging and statistics on:
 #############################################################
 
 
-PLANIFICATIONS
---------------
+SCHEDULED TASKS
+---------------
 
-``Enable planifications``
+``Enable task scheduling``
 
 Enable task scheduling (updates of repositories on a desired date, time, or recurrence).
 
-``Allow planifications to update repositories``
-
-Allow planifications to update repositories. This option is no longer useful, it will be deprecated soon, and enabled by default.
-
 ``Allow automatic deletion of old repositories snapshots``
 
-Allow planifications to delete the oldest snapshots of repositories based on the configured retention parameter.
+When running a scheduled task, allow deletion of the oldest repositories snapshots based on the configured retention parameter.
 
-``Enable planifications reminders``
+``Enable scheduled tasks reminders``
 
-Enable reminders for schedules (upcoming tasks). Reminders are sent via email to the recipients defined when adding a new scheduled task.
+Enable reminders for scheduled tasks. Reminders are sent via email to the recipients defined when adding a new scheduled task.
 
 
 #############################################################
