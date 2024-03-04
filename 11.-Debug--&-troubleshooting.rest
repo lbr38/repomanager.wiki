@@ -43,8 +43,10 @@ Mirroring repo
      - This means that no Release file (InRelease, Release, or Release.gpg) could be downloaded from the source repository. The repository might be temporarily inaccessible, no longer exist, or the URL could be incorrect.
 
    * - **Error while checking GPG signature**
-     - No GPG key could verify the signature of downloaded file xxxxx
-     - | This means that no known GPG key (imported into Repomanager) is able to verify the GPG signature of the downloaded file.
+     - | - No GPG key could verify the signature of downloaded file xxxxx
+       |
+       | - GPG signature is not OK (unknown GPG signing key ID: xxxxx)
+     - | This means that no GPG key (imported into Repomanager) is able to verify the GPG signature of the downloaded file.
        |
        | To address this issue, retrieve the GPG public key of the source repository's publisher and import it into Repomanager, then retry the operation (check `Import a source repository GPG key <https://github.com/lbr38/repomanager/wiki/05.-Manage-sources-repositories#import-a-source-repository-gpg-key>`_ to import a new GPG key.)
 
