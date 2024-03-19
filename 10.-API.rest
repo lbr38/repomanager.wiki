@@ -46,7 +46,8 @@ Endpoints
 
           curl -L --post301 -s -q -X POST -H "Authorization: Bearer <APIKEY>" -H "Content-Type: application/json" -d '{"hostname":"<FQDN>","ip":"<IP>"}' https://repomanager.mydomain.net/api/v2/host/registering
    
-   * - /host/registering (DELETE)
+   * - | /host/registering
+       | ``DELETE``
      - ``<HOST_ID>`` and ``<HOST_TOKEN>``
      -
      - Unregister host from Repomanager
