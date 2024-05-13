@@ -64,8 +64,8 @@ Maximum number of snapshots to keep per repository.
 Prefix added to repository configuration files when installing on client hosts (e.g. ``<myprefix>-debian.list`` or ``<myprefix>-nginx.repo``)
 Leave empty if you want no prefix.
 
-MIRRORING SETTINGS
-~~~~~~~~~~~~~~~~~~
+GLOBAL MIRRORING SETTINGS
+~~~~~~~~~~~~~~~~~~~~~~~~~
 
 ``Package download timeout (in seconds)``
 
@@ -90,6 +90,16 @@ Default release version to use when creating RPM repositories.
 
 Default package architecture to use when creating RPM repositories.
 
+**MIRRORING SETTINGS**
+
+``When package signature is missing``
+
+Package retrieved from a remote repository may not be signed at all (for example, the publisher released the package forgetting to sign it). This parameter allows you to choose what to do in this case.
+
+``When package signature is invalid``
+
+Package retrieved from a remote repository may have invalid signature (because the GPG key used to sign the package was not imported, or because the publisher signed the package with a different GPG key, or because the package's signature is corrupted or somehow broken). This parameter allows you to choose what to do in this case.
+
 DEB
 ~~~
 
@@ -104,6 +114,12 @@ Enable the signing of DEB repositories when creating a DEB package repository (m
 ``Default package architecture``
 
 Default package architecture to use when creating DEB repositories.
+
+**MIRRORING SETTINGS**
+
+``When Release file signature is invalid``
+
+``InRelease`` / ``Release`` file retrieved from a remote repository may have invalid signature (because the GPG key used to sign the file was not imported, or because the publisher signed the file with a different GPG key, or because the file's signature is corrupted or somehow broken). This parameter allows you to choose what to do in this case.
 
 GPG SIGNING KEY
 ~~~~~~~~~~~~~~~
