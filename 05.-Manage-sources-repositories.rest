@@ -171,3 +171,5 @@ cat /etc/rhsm/ca/redhat-uep.pem
 cat /etc/pki/entitlement/733946906105629479-key.pem
 cat /etc/pki/entitlement/733946906105629479.pem
 ```
+
+You can now import the certificate, private key and CA certificate content into Repomanager (see the **Notes** under `Edit a source repository <https://github.com/lbr38/repomanager/wiki/05.-Manage-sources-repositories/_edit#edit-a-source-repository>`_)
