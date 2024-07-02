@@ -154,6 +154,8 @@ From the **REPOS** tab:
 Use case: Redhat repositories
 -----------------------------
 
+Related issue: https://github.com/lbr38/repomanager/issues/169
+
 To be able to sync Redhat repositories (under ``cdn.redhat.com``), you will need a **Redhat8** or **Redhat9** host/server with a valid subscription (see https://access.redhat.com/solutions/253273)
 
 Once your host is registered, you should have access to Redhat rpm repositories (you can try with ``dnf update``).
