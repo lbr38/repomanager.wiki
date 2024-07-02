@@ -150,8 +150,9 @@ From the **REPOS** tab:
 
 #############################################################
 
-Redhat repositories
--------------------
+
+Use case: Redhat repositories
+-----------------------------
 
 To be able to sync Redhat repositories (under ``cdn.redhat.com``), you will need a **Redhat8** or **Redhat9** host/server with a valid subscription (see https://access.redhat.com/solutions/253273)
 
