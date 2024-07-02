@@ -55,7 +55,7 @@ From the **REPOS** tab:
   
   To do so, you must first copy the certificate and its private key into the container ``/var/lib/repomanager/ssl`` directory. This is a manual process for now, I will see in the future how to do all of this through the web interface when I have more time to work on it.
 
-  Wait but.. where to get my certificate and private key? (see <INSERT LINK>)
+  Wait but.. where to get my certificate and private key? (see `Use case: Redhat repositories <https://github.com/lbr38/repomanager/wiki/05.-Manage-sources-repositories#use-case-redhat-repositories>`_)
 
   Enter the container:
   ```
