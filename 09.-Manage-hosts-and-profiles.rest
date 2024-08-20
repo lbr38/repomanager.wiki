@@ -65,29 +65,6 @@ The host must execute linupdate command line to register to Repomanager. Check l
 #############################################################
 
 
-Remove a host
-~~~~~~~~~~~~~
-
-There is two ways to remove a host that was registered to **Repomanager**:
-
-- From the host by using linupdate command line. Check linupdate documentation `here <https://github.com/lbr38/linupdate/wiki/Module:-reposerver#unregister-a-host-from-a-repomanager-server>`_
-- From Repomanager **MANAGE HOSTS** tab:
-
-1. Select the host(s) you want to delete.
-2. Use the **Delete** button.
-
-.. image:: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/hosts/delete-host.gif
-   :target: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/hosts/delete-host.gif
-
-**Notes**:
-
-- A deleted host is marked as deleted in database and is not visible anymore in Repomanager but its data remains.
-- To make a host visible again in Repomanager, it has to register again to Repomanager using linupdate. Check linupdate documentation `here <https://github.com/lbr38/linupdate/wiki/Module:-reposerver#register-a-host-to-a-repomanager-server>`_
-
-
-#############################################################
-
-
 Reset a host
 ~~~~~~~~~~~~
 
@@ -98,8 +75,26 @@ From the **MANAGE HOSTS** tab:
 1. Select the host(s) you want to reset.
 2. Use the **Reset** button.
 
-.. image:: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/hosts/reset-host.gif
-   :target: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/hosts/reset-host.gif
+.. image:: https://github.com/user-attachments/assets/769d369e-dc06-474d-a259-11b5eb18ec33
+   :target: https://github.com/user-attachments/assets/769d369e-dc06-474d-a259-11b5eb18ec33
+
+
+#############################################################
+
+
+Delete (unregister) a host
+~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+There is two ways to delete/unregister a host from Repomanager:
+
+- From the host using CLI. Check linupdate documentation `here <https://github.com/lbr38/linupdate/wiki/Module:-reposerver#unregister-a-host-from-a-repomanager-server>`_
+- From Repomanager **MANAGE HOSTS** tab:
+
+1. Select the host(s) you want to delete.
+2. Use the **Delete** button.
+
+.. image:: https://github.com/user-attachments/assets/1d6f7500-876e-44f1-87f3-1ac2a8b83e6b
+   :target: https://github.com/user-attachments/assets/1d6f7500-876e-44f1-87f3-1ac2a8b83e6b
 
 
 #############################################################
