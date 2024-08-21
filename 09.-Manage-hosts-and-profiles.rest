@@ -1,27 +1,10 @@
-.. |Browse icon| image:: https://raw.githubusercontent.com/lbr38/repomanager/stable/www/public/assets/icons/search.svg
-  :width: 13
-  :alt: Browse icon
-
-.. |Delete icon| image:: https://raw.githubusercontent.com/lbr38/repomanager/stable/www/public/assets/icons/bin.svg
+.. |Delete icon| image:: https://raw.githubusercontent.com/lbr38/repomanager/stable/www/public/assets/icons/delete.svg
   :width: 13
   :alt: Delete icon
 
 .. |Duplicate icon| image:: https://raw.githubusercontent.com/lbr38/repomanager/stable/www/public/assets/icons/duplicate.svg
   :width: 13
   :alt: Duplicate icon
-
-.. |Cog icon| image:: https://raw.githubusercontent.com/lbr38/repomanager/stable/www/public/assets/icons/cog.svg
-  :width: 13
-  :alt: Cog icon
-
-.. |Stats icon| image:: https://raw.githubusercontent.com/lbr38/repomanager/stable/www/public/assets/icons/stats.svg
-  :width: 13
-  :alt: Stats icon
-
-.. |Update icon| image:: https://raw.githubusercontent.com/lbr38/repomanager/stable/www/public/assets/icons/update.svg
-  :width: 13
-  :alt: Update icon
-
 
 
 
@@ -170,20 +153,18 @@ From the **SETTINGS** tab:
 #############################################################
 
 
-
 Create a new profile
 ~~~~~~~~~~~~~~~~~~~~
 
 From the **MANAGE PROFILES** tab:
 
 1. Use the **Create a new profile** field to specify a new profile to create.
-2. Once the profile has been created, you can edit its configuration using the |Cog icon| button.
-3. Define what repositories this profile will have access to, and what packages must be excluded from updates. 
-4. Save.
-5. Any client host can now use this profile and retrieve its configuration from it.
+2. Once the profile has been created, you can edit its configuration and define what repositories this profile will have access to, and what packages must be excluded from updates.
+3. Save.
+4. Any client host can now use this profile and retrieve its configuration from it (see `Set profile with linupdate <https://github.com/lbr38/linupdate/wiki/Documentation#set-profile>`_)
 
-.. image:: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/profiles/create.gif
-   :target: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/profiles/create.gif
+.. image:: https://github.com/user-attachments/assets/e3defc49-ff74-468a-9dc7-64d3ea0f01a7
+   :target: https://github.com/user-attachments/assets/e3defc49-ff74-468a-9dc7-64d3ea0f01a7
 
 
 #############################################################
@@ -195,9 +176,10 @@ Duplicate a profile and its configuration
 From the **MANAGE PROFILES** tab:
 
 1. Use the |Duplicate icon| button to duplicate a profile and its configuration.
+2. Specify a new name for the duplicated profile and change its configuration if needed and save.
 
-.. image:: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/profiles/duplicate.gif
-   :target: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/profiles/duplicate.gif
+.. image:: https://github.com/user-attachments/assets/3e568720-d555-4247-8ec0-6e2ea2ea27fb
+   :target: https://github.com/user-attachments/assets/3e568720-d555-4247-8ec0-6e2ea2ea27fb
 
 
 #############################################################
@@ -209,10 +191,10 @@ Rename a profile
 From the **MANAGE PROFILES** tab:
 
 1. Click on the profile name you wish to rename and specify a new name.
-2. Press **Enter** to save.
+2. Save.
 
-.. image:: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/profiles/rename.gif
-   :target: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/profiles/rename.gif
+.. image:: https://github.com/user-attachments/assets/6f88a5ec-0823-4fc0-9f60-ade366f9cbaf
+   :target: https://github.com/user-attachments/assets/6f88a5ec-0823-4fc0-9f60-ade366f9cbaf
 
 
 #############################################################
@@ -225,7 +207,5 @@ From the **MANAGE PROFILES** tab:
 
 1. Use the |Delete icon| button to delete a profile. Client hosts that were using this profile will no longer be able to retrieve any configuration from it.
 
-.. image:: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/profiles/delete.gif
-   :target: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/profiles/delete.gif
-
-
+.. image:: https://github.com/user-attachments/assets/5a3fea27-68fd-4451-b2b0-68565e9ecf2e
+   :target: https://github.com/user-attachments/assets/5a3fea27-68fd-4451-b2b0-68565e9ecf2e
