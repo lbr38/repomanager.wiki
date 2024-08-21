@@ -46,8 +46,8 @@ From the **SETTINGS** tab:
 
 1. Use the slider button to enable **Manage hosts** then save the configuration. A new **MANAGE HOSTS** tab will be available.
 
-.. image:: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/hosts/enable-host-management.png
-   :target: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/hosts/enable-host-management.png
+.. image:: https://github.com/user-attachments/assets/f06b3577-3456-4134-bb80-bf8d6d8582e3
+   :target: https://github.com/user-attachments/assets/f06b3577-3456-4134-bb80-bf8d6d8582e3
 
 
 #############################################################
@@ -149,8 +149,8 @@ Manage profiles
 
    Deploying profile configuration on client hosts is possible by using a client side tool like `linupdate <https://github.com/lbr38/linupdate>`_
 
-.. image:: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/profiles/manage-profiles.png
-   :target: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/profiles/manage-profiles.png
+.. image:: https://github.com/user-attachments/assets/56ba2c08-7b80-4224-8188-f8f60c6b661b
+   :target: https://github.com/user-attachments/assets/56ba2c08-7b80-4224-8188-f8f60c6b661b
 
 
 #############################################################
@@ -163,20 +163,12 @@ From the **SETTINGS** tab:
 
 1. Use the slider button to enable **Manage profiles** then save the configuration. A new **MANAGE PROFILES** tab will be available.
 
-.. image:: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/profiles/enable-profile-management.png
-   :target: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/profiles/enable-profile-management.png
+.. image:: https://github.com/user-attachments/assets/f06b3577-3456-4134-bb80-bf8d6d8582e3
+   :target: https://github.com/user-attachments/assets/f06b3577-3456-4134-bb80-bf8d6d8582e3
 
 
 #############################################################
 
-
-Set server profile settings
-~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-(needs writing)
-
-
-#############################################################
 
 
 Create a new profile
