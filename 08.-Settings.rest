@@ -37,6 +37,10 @@ Default contact for receiving emails. Currently, only scheduled tasks and their 
 
 If your Repomanager instance runs behind a proxy, you can specify the proxy URL to use to access the internet (optionnal). Example: https://myproxy.com:8080.
 
+``Task execution memory limit (in MB)``
+
+Specify the PHP memory limit for tasks execution (create, update, etc ... ). Some repositories with a lot of packages may require more memory to be synced as package list is loaded in memory.
+
 
 #############################################################
 
