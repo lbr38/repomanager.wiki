@@ -21,8 +21,8 @@ An API key can be retrieved from userspace. Once generated, copy the key and kee
 
 If a new API key is generated, then all old keys become invalid and unusable.
 
-.. image:: https://github.com/user-attachments/assets/fae95c30-8b4d-4b5b-b1d2-ad765e4f9f4a
-   :target: https://github.com/user-attachments/assets/fae95c30-8b4d-4b5b-b1d2-ad765e4f9f4a
+.. image:: https://github.com/user-attachments/assets/7ece907e-c900-427d-9630-351c3d242de5
+   :target: https://github.com/user-attachments/assets/7ece907e-c900-427d-9630-351c3d242de5
 
 
 #############################################################
