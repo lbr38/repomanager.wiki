@@ -9,6 +9,7 @@ From a client host:
 
 From a desktop:
 
+- Import source repositories
 - Upload a package to a repository
 - Rebuild repository metadata
 
@@ -16,9 +17,15 @@ From a desktop:
 API key
 -------
 
-An API key can be retrieved from Repomanager user space. Once generated, copy the key and keep it safe. This key is used to authenticate with the API and to perform certain actions when there is no host Id+token pair available.
+An API key can be retrieved from userspace. Once generated, copy the key and keep it safe. This key is used to authenticate with the API and to perform certain actions when there is no host Id+token pair available.
 
 If a new API key is generated, then all old keys become invalid and unusable.
+
+.. image:: https://github.com/user-attachments/assets/fae95c30-8b4d-4b5b-b1d2-ad765e4f9f4a
+   :target: https://github.com/user-attachments/assets/fae95c30-8b4d-4b5b-b1d2-ad765e4f9f4a
+
+
+#############################################################
 
 
 Endpoints
