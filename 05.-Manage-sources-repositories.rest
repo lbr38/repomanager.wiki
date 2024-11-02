@@ -80,7 +80,8 @@ chmod 640 /var/lib/docker/volumes/repomanager-data/templates/source-repositories
 
 3. Your custom list is now ready for import through the web interface: 
 
-__INSERT_IMAGE__
+.. image:: https://github.com/user-attachments/assets/842aa0d4-1e08-4acb-871f-4b0380345e13
+   :target: https://github.com/user-attachments/assets/842aa0d4-1e08-4acb-871f-4b0380345e13
 
 
 #############################################################
