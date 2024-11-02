@@ -3,35 +3,111 @@
   :alt: Delete icon
 
 
-A **source repository** is a remote repository of packages (``deb`` or ``rpm``) from a third-party publisher (e.g. **Debian official repos**).
-
-Once the source repository is defined, it is possible to create a **mirror** of this repository in Repomanager.
+A **source repository** is a remote repository of packages (``deb`` or ``rpm``) from a third-party publisher (e.g. **Debian official repos**). Typically, this is the repository from which you will create a mirror.
 
 
-Add a new source repository
----------------------------
+Add a source repository manually
+--------------------------------
 
-From the **REPOS** tab:
+From the **REPOSITORIES** tab:
 
-1. Use the ``Manage source repos`` button to show the **SOURCE REPOSITORIES** panel.
-2. Select the source repository type, then define a name to identify the source repository. Specify its root URL and import its public GPG signing key if provided by the editor (optionnal). 
-3. Use the ``Add source`` button to add the source repository to the list of available source repositories.
+1. Use the ``Manage source repositories`` button to show the **SOURCE REPOSITORIES** panel.
+2. Click the ``Manually add`` button to add a new source repository.
+3. Select the source repository type (``deb`` or ``rpm``), then define a name to identify the source repository and specify its root URL.
+4. Click the ``Add`` button to add the source repository to the list of available source repositories.
+5. You should now edit the source repository to add more information like distributions and components (if deb), release version (if rpm), and import their GPG signing key if any. It is recommended to add the more information you can as this is used for suggestions when creating a mirror.
 
-.. image:: https://github.com/lbr38/repomanager/assets/54670129/632b9fb7-3a62-4a94-87c2-577db9c808a4
-   :target: https://github.com/lbr38/repomanager/assets/54670129/632b9fb7-3a62-4a94-87c2-577db9c808a4
+.. image:: https://github.com/user-attachments/assets/3e02860e-b51f-4a71-8438-f06d1468ba53
+   :target: https://github.com/user-attachments/assets/3e02860e-b51f-4a71-8438-f06d1468ba53
 
 **Notes**:
 
-- **Supported RPM repo URL format**:
+- **Supported RPM repositories URL**:
 
-  - Please only provide **direct** URL to the source repository. **Mirrorlist** URLs are **not supported**.
-  - Standard yum metadata variables inside URL **are supported** (``$releasever`` and ``$basearch``). They will be automatically replaced during the repo mirroring process by the value you have defined for **Release version** and **Architecture** (when creating or updating a repo).
-  - E.g of supported URLs:
-  
-    - https://dl.fedoraproject.org/pub/epel/8/Everything/$basearch/
+  - Please only provide **direct** URL to the source repository. Mirrorlist URLs are **not supported**.
+  - ``$releasever`` and ``$basearch`` yum variables inside URL **are supported**. They will be automatically replaced during the repo mirroring process by the value you have defined for **Release version** and **Architecture** (when creating or updating a repo).
+  - Examples of supported URLs:
+
+    - https://dl.fedoraproject.org/pub/epel/$releasever/Everything/$basearch/
     - http://repo.mysql.com/yum/mysql-5.7-community/el/7/$basearch/
 
-- If you don't import any GPG signing key, you will not be able to check for GPG signatures when mirroring a repository.
+
+#############################################################
+
+
+Import source repositories from predefined or custom lists
+----------------------------------------------------------
+
+From the **REPOSITORIES** tab:
+
+1. Use the ``Manage source repositories`` button to show the **SOURCE REPOSITORIES** panel.
+2. Click the ``Import`` button to import source repositories.
+3. Select the source repositories list you want to import (e.g. **Debian official repositories**). Predefined lists content is public and can be seen here https://github.com/lbr38/repomanager/tree/stable/www/templates/source-repositories. More lists can be added in the future. You can make your own custom list and import it. See **Create custom source repositories list** __INSERT_LINK__
+4. Click the ``Import`` button to import the selected source repositories. It will create new source repositories in the list and import their GPG signing keys if any. If the import fails, it may be due to a temporary issue with the keyserver, try again later.
+
+.. image:: https://github.com/user-attachments/assets/376480e5-028d-4ce1-bd65-6833a83a893b
+   :target: https://github.com/user-attachments/assets/376480e5-028d-4ce1-bd65-6833a83a893b
+
+**Notes**:
+
+- Importing source repositories will overwrite existing source repositories with the same name.
+
+
+#############################################################
+
+
+Create custom source repositories list
+--------------------------------------
+
+You can create your own custom list with all predefined informations and import it through Repomanager web interface. Custom list are made for private purposes, they will not be shared with the community. If you want to share your list, you can create a pull request to add it to the predefined lists.
+
+1. Source repositories lists are defined in YAML format and must be named with **.yml** extension. You can start from templates here `deb template <https://github.com/lbr38/repomanager/blob/stable/www/templates/source-repositories/deb/deb-repository.yml.template>`_ / `rpm template <https://github.com/lbr38/repomanager/blob/stable/www/templates/source-repositories/rpm/rpm-repository.yml.template>`_ or take example from existing lists here `predefined lists <https://github.com/lbr38/repomanager/tree/stable/www/templates/source-repositories>`_ to build your own file.
+2. Once you have created your custom file, you will have to copy it inside the container, in a specific directory of the **repomanager-data** volume.
+You can also import it through the API, for automation purposes, see **Import source repositories lists from API** __INSERT_LINK__
+
+Example with a custom **deb** list. From the docker host, it must be copied into the ``deb`` directory under ``/var/lib/docker/volumes/repomanager-data/templates/source-repositories/``:
+
+```
+# Copy
+cp my-custom-deb-list.yml /var/lib/docker/volumes/repomanager-data/templates/source-repositories/deb/my-custom-deb-list.yml
+
+# Set permissions
+chown 33:33 /var/lib/docker/volumes/repomanager-data/templates/source-repositories/deb/my-custom-deb-list.yml
+chmod 640 /var/lib/docker/volumes/repomanager-data/templates/source-repositories/deb/my-custom-deb-list.yml
+```
+
+3. Your custom list is now ready for import through the web interface: 
+
+__INSERT_IMAGE__
+
+
+#############################################################
+
+
+Import source repositories lists from API
+-----------------------------------------
+
+You can import source repositories lists through the API, for automation purposes. This can be helpful for repositories that require frequent updates, like SSL authentication certificates updates.
+
+1. First create or update your custom list in YAML format, see **Create custom source repositories list** __INSERT_LINK__.
+2. Generate an API token from an admin account, if not already done, see `API key <https://github.com/lbr38/repomanager/wiki/10.-API#api-key>`_.
+3. Use the following API endpoint to import the list:
+
+```
+curl -L --post301 --fail-with-body -s -q -X POST -H "Authorization: Bearer <API_KEY>" -F "template=@/home/user/<CUSTOM_LIST_FILE>" http://<REPOMANAGER_FQDN>/api/v2/source/<TYPE>/import/
+```
+
+Replace the following placeholders:
+- ``<API_KEY>``: Your API key.
+- ``<CUSTOM_LIST_FILE>``: The path to your custom list ``.yml`` file.
+- ``<REPOMANAGER_FQDN>``: Repomanager URL.
+- ``<TYPE>``: The type of source repositories list you want to import (``deb`` or ``rpm``).
+
+4. The API will return a JSON response with ``201`` status code if the import was successful, otherwise it will return an error message with ``400`` status code.
+
+```
+{"return":201,"results":"Source repositories imported successfully"}
+```
 
 
 #############################################################
@@ -40,63 +116,18 @@ From the **REPOS** tab:
 Edit a source repository
 ------------------------
 
-From the **REPOS** tab:
+From the **REPOSITORIES** tab:
 
-1. Use the ``Manage source repos`` button to show the **SOURCE REPOSITORIES** panel.
+1. Use the ``Manage source repositories`` button to show the **SOURCE REPOSITORIES** panel.
 2. Click the source repository to edit it.
-3. Update the source repository information.
+3. Update the source repository informations, like distributions and components (if deb), release version (if rpm), and import their GPG signing key if any. It is recommended to add the more information you can as this is used for suggestions when creating a mirror.
 
-.. image:: https://github.com/lbr38/repomanager/assets/54670129/bb09cd81-67a5-4d6c-b618-2e4c9a6db3d7
-   :target: https://github.com/lbr38/repomanager/assets/54670129/bb09cd81-67a5-4d6c-b618-2e4c9a6db3d7
+.. image:: https://github.com/user-attachments/assets/488616a8-10c9-4350-a1bd-d9f5fd7f8b16
+   :target: https://github.com/user-attachments/assets/488616a8-10c9-4350-a1bd-d9f5fd7f8b16
 
 **Notes**:
 
 - You can provide a **SSL certificate and its private key** to authenticate to the source repository. This is useful if the source repository access is protected (for example, Redhat official repositories ``cdn.redhat.com`` require a private key/certificate to access them).
-  
-  To do so, you must first copy the certificate and its private key into the container ``/var/lib/repomanager/ssl`` directory. This is a manual process for now, I will see in the future how to do all of this through the web interface when I have more time to work on it.
-
-  Wait but.. where to get my certificate and private key? (see `Use case: Redhat repositories <https://github.com/lbr38/repomanager/wiki/05.-Manage-sources-repositories#use-case-redhat-repositories>`_)
-
-  Enter the container:
-  ```
-  docker exec -it repomanager /bin/bash
-  ```
-  Go to the ``ssl`` directory:
-  ```
-  cd /var/lib/repomanager/ssl
-  ```
-  Create a new directory and go into it:
-  ```
-  mkdir redhat
-  cd redhat
-  ```
-  Paste the certificate content in a file:
-  ```
-  vim certificate.crt # paste the content of the certificate
-  ```
-  Paste the private key content in a file:
-  ```
-  vim private.key # paste the content of the private key
-  ```
-  Also paste the CA certificate content in a file if needed (for Redhat you must do it, for others repos it depends):
-  ```
-  vim ca-certificate.crt # paste the content of the CA certificate
-  ```
-  Set permissions:
-  ```
-  chmod 750 /var/lib/repomanager/ssl/redhat
-  chmod 600 /var/lib/repomanager/ssl/redhat/*
-  chown -R www-data:www-data /var/lib/repomanager/ssl/redhat
-  ```
-  Exit the container:
-  ```
-  exit
-  ```
-
-  Then edit the source repository and specify the path to the certificate, private key and CA certificate files:
-
-.. image:: https://github.com/lbr38/repomanager/assets/54670129/7ee105e7-b817-45f3-9813-fd4bd06f8e4d
-   :target: https://github.com/lbr38/repomanager/assets/54670129/7ee105e7-b817-45f3-9813-fd4bd06f8e4d
 
 
 #############################################################
@@ -105,17 +136,17 @@ From the **REPOS** tab:
 Delete a source repository
 --------------------------
 
-From the **REPOS** tab:
+From the **REPOSITORIES** tab:
 
-1. Use the ``Manage source repos`` button to show the **SOURCE REPOSITORIES** panel.
+1. Use the ``Manage source repositories`` button to show the **SOURCE REPOSITORIES** panel.
 2. Use the |Delete icon| icon to delete a source repository.
 
-.. image:: https://github.com/lbr38/repomanager/assets/54670129/60b737d8-7fd1-4940-ad41-8f93f78e8878
-   :target: https://github.com/lbr38/repomanager/assets/54670129/60b737d8-7fd1-4940-ad41-8f93f78e8878
+.. image:: https://github.com/user-attachments/assets/d12bc0f2-06f0-49a1-be30-8863441be0e8
+   :target: https://github.com/user-attachments/assets/d12bc0f2-06f0-49a1-be30-8863441be0e8
 
 **Notes**:
 
-- GPG signing key related to the source repository will not be deleted.
+- GPG signing key(s) related to the source repository will not be deleted.
 
 
 #############################################################
@@ -124,28 +155,17 @@ From the **REPOS** tab:
 Import a source repository GPG signing key
 ------------------------------------------
 
-From the **REPOS** tab:
+From the **REPOSITORIES** tab:
 
-1. Use the ``Manage source repos`` button to show the **SOURCE REPOSITORIES** panel.
-2. Scroll down to **GPG SIGNING KEYS** then paste the GPG public key in ``ASCII`` text format to import it into Repomanager.
+1. Use the ``Manage source repositories`` button to show the **SOURCE REPOSITORIES** panel.
+2. Click the source repository to edit it.
+If it is a **deb** repository, click the distribution you want to import the GPG signing key for.
+If it is a **rpm** repository, click the release version you want to import the GPG key for.
+3. Scroll down to **GPG KEYS** then paste the GPG key fingerprint, URL or plain text.
+4. Click the ``Import`` button to import the GPG key.
 
-.. image:: https://github.com/lbr38/repomanager/assets/54670129/331a6eb1-f6e2-4a2f-ada6-827a8fc3a5a4
-   :target: https://github.com/lbr38/repomanager/assets/54670129/331a6eb1-f6e2-4a2f-ada6-827a8fc3a5a4
-
-
-#############################################################
-
-
-Delete a GPG signing key
-------------------------
-
-From the **REPOS** tab:
-
-1. Use the ``Manage source repos`` button to show the **SOURCE REPOSITORIES** panel.
-2. Scroll down to **GPG SIGNING KEYS** then use the |Delete icon| button to delete a GPG key.
-
-.. image:: https://github.com/lbr38/repomanager/assets/54670129/8da0c9d3-2fcf-4e64-9c6c-e089e235fe1f
-   :target: https://github.com/lbr38/repomanager/assets/54670129/8da0c9d3-2fcf-4e64-9c6c-e089e235fe1f
+.. image:: https://github.com/user-attachments/assets/c1d3e35f-aeb9-4cae-8976-9081a5ae1720
+   :target: https://github.com/user-attachments/assets/c1d3e35f-aeb9-4cae-8976-9081a5ae1720
 
 
 #############################################################
