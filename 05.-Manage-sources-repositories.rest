@@ -13,9 +13,9 @@ From the **REPOSITORIES** tab:
 
 1. Use the ``Manage source repositories`` button to show the **SOURCE REPOSITORIES** panel.
 2. Click the ``Manually add`` button to add a new source repository.
-3. Select the source repository type (``deb`` or ``rpm``), then define a name to identify the source repository and specify its root URL.
+3. Select the source repository type then define a name to identify the source repository and specify its root URL.
 4. Click the ``Add`` button to add the source repository to the list of available source repositories.
-5. You should now edit the source repository to add more information like distributions and components (if deb), release version (if rpm), and import their GPG signing key if any. It is recommended to add the more information you can as this is used for suggestions when creating a mirror.
+5. You should now edit the source repository to add more information like distributions and components or release version and import its GPG signing key if any. It is recommended to add the more informations you can as this is used for suggestions when creating a mirror.
 
 .. image:: https://github.com/user-attachments/assets/3e02860e-b51f-4a71-8438-f06d1468ba53
    :target: https://github.com/user-attachments/assets/3e02860e-b51f-4a71-8438-f06d1468ba53
@@ -42,8 +42,8 @@ From the **REPOSITORIES** tab:
 
 1. Use the ``Manage source repositories`` button to show the **SOURCE REPOSITORIES** panel.
 2. Click the ``Import`` button to import source repositories.
-3. Select the source repositories list you want to import (e.g. **Debian official repositories**). Predefined lists content is public and can be seen here https://github.com/lbr38/repomanager/tree/stable/www/templates/source-repositories. More lists can be added in the future. You can make your own custom list and import it. See **Create custom source repositories list** __INSERT_LINK__
-4. Click the ``Import`` button to import the selected source repositories. It will create new source repositories in the list and import their GPG signing keys if any. If the import fails, it may be due to a temporary issue with the keyserver, try again later.
+3. Select the source repositories list you want to import (e.g. **Debian official repositories**). Predefined lists content is public and can be seen here https://github.com/lbr38/repomanager/tree/stable/www/templates/source-repositories. More lists can be added in the future. You can make your own custom list and import it. `Create custom source repositories list <https://github.com/lbr38/repomanager/wiki/05.-Manage-sources-repositories#create-custom-source-repositories-list>`_.
+4. Click the ``Import`` button to import the selected source repositories. This will create new source repositories in the list and import their GPG signing keys if any. If the import fails, it may be due to a temporary issue with the keyserver, try again later.
 
 .. image:: https://github.com/user-attachments/assets/376480e5-028d-4ce1-bd65-6833a83a893b
    :target: https://github.com/user-attachments/assets/376480e5-028d-4ce1-bd65-6833a83a893b
