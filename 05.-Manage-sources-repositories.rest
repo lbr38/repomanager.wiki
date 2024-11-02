@@ -59,13 +59,15 @@ From the **REPOSITORIES** tab:
 Create custom source repositories list
 --------------------------------------
 
-You can create your own custom list with all predefined informations and import it through Repomanager web interface. Custom list are made for private purposes, they will not be shared with the community. If you want to share your list, you can create a pull request to add it to the predefined lists.
+You can create your own custom list with all predefined informations and import it through Repomanager web interface.
 
-1. Source repositories lists are defined in YAML format and must be named with **.yml** extension. You can start from templates here `deb template <https://github.com/lbr38/repomanager/blob/stable/www/templates/source-repositories/deb/deb-repository.yml.template>`_ / `rpm template <https://github.com/lbr38/repomanager/blob/stable/www/templates/source-repositories/rpm/rpm-repository.yml.template>`_ or take example from existing lists here `predefined lists <https://github.com/lbr38/repomanager/tree/stable/www/templates/source-repositories>`_ to build your own file.
-2. Once you have created your custom file, you will have to copy it inside the container, in a specific directory of the **repomanager-data** volume.
-You can also import it through the API, for automation purposes, see **Import source repositories lists from API** __INSERT_LINK__
+Custom list are made for private purposes, they will not be shared with the community. If you want to share your list, you can create a pull request to add it to the predefined lists.
 
-Example with a custom **deb** list. From the docker host, it must be copied into the ``deb`` directory under ``/var/lib/docker/volumes/repomanager-data/templates/source-repositories/``:
+1. Source repositories lists are defined in YAML format and must be named with ``.yml`` extension. You can start from templates here `deb template <https://github.com/lbr38/repomanager/blob/stable/www/templates/source-repositories/deb/deb-repository.yml.template>`_ / `rpm template <https://github.com/lbr38/repomanager/blob/stable/www/templates/source-repositories/rpm/rpm-repository.yml.template>`_ or take example from existing lists here `predefined lists <https://github.com/lbr38/repomanager/tree/stable/www/templates/source-repositories>`_ to build your own file.
+
+2. Once you have created your custom file, you will have to copy it inside the container in a specific directory of the ``repomanager-data`` volume. You can also import it through the API, for automation purposes, see `Import source repositories lists from API <https://github.com/lbr38/repomanager/wiki/05.-Manage-sources-repositories#import-source-repositories-lists-from-api>`_.
+
+Here is an example with a custom **deb** list. From the docker host, it must be copied into the ``deb`` directory under ``/var/lib/docker/volumes/repomanager-data/templates/source-repositories/``:
 
 ```
 # Copy
