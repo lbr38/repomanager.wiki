@@ -1,26 +1,21 @@
-.. |Browse icon| image:: https://raw.githubusercontent.com/lbr38/repomanager/stable/www/public/assets/icons/search.svg
-  :width: 13
-  :alt: Browse icon
 
-.. |Delete icon| image:: https://raw.githubusercontent.com/lbr38/repomanager/stable/www/public/assets/icons/bin.svg
-  :width: 13
-  :alt: Delete icon
+Error logs
+----------
 
-.. |Duplicate icon| image:: https://raw.githubusercontent.com/lbr38/repomanager/stable/www/public/assets/icons/duplicate.svg
-  :width: 13
-  :alt: Duplicate icon
+Most of Repomanager errors are catched and displayed through the web interface. Otherwise here are the locations of log files that could help for debugging or opening an issue:
 
-.. |Cog icon| image:: https://raw.githubusercontent.com/lbr38/repomanager/stable/www/public/assets/icons/cog.svg
-  :width: 13
-  :alt: Cog icon
+1. Enter the container:
 
-.. |Stats icon| image:: https://raw.githubusercontent.com/lbr38/repomanager/stable/www/public/assets/icons/stats.svg
-  :width: 13
-  :alt: Stats icon
+```
+docker exec -it repomanager /bin/bash
+```
 
-.. |Update icon| image:: https://raw.githubusercontent.com/lbr38/repomanager/stable/www/public/assets/icons/update.svg
-  :width: 13
-  :alt: Update icon
+2. tail error logs: 
+
+```
+tail -f /var/log/nginx/repomanager_error.log
+```
+
 
 Operation errors
 ----------------
@@ -72,22 +67,3 @@ Mirroring repo
      - 
      - 
 
-
-Error logs
-----------
-
-Most of Repomanager errors are catched and displayed through the web interface.
-
-Otherwise here are the locations of log files that could help for debugging or opening an issue:
-
-1. Enter the container:
-
-```
-docker exec -it repomanager /bin/bash
-```
-
-2. tail error logs: 
-
-```
-tail -f /var/log/nginx/repomanager_error.log /var/lib/repomanager/logs/exceptions
-```
