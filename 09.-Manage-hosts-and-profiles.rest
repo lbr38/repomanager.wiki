@@ -7,11 +7,10 @@
   :alt: Duplicate icon
 
 
-
 Manage hosts
 ------------
 
-- The **MANAGE HOSTS** tab's dashboard provides an easy way to monitor hosts packages and update status. Hosts that are registered to **Repomanager** regulary send their system and packages informations to the server.
+- The **HOSTS** tab's dashboard provides an easy way to monitor hosts packages and update status. Hosts that are registered to **Repomanager** regulary send their system and packages informations to the server.
 
    Importing client hosts into **Repomanager** is possible by using a client side tool like `linupdate <https://github.com/lbr38/linupdate>`_
 
@@ -27,10 +26,10 @@ Enable hosts management
 
 From the **SETTINGS** tab:
 
-1. Use the slider button to enable **Manage hosts** then save the configuration. A new **MANAGE HOSTS** tab will be available.
+1. Use the slider button to enable **Manage hosts** then save the configuration. A new **HOSTS** tab will be available.
 
-.. image:: https://github.com/user-attachments/assets/f06b3577-3456-4134-bb80-bf8d6d8582e3
-   :target: https://github.com/user-attachments/assets/f06b3577-3456-4134-bb80-bf8d6d8582e3
+.. image:: https://github.com/user-attachments/assets/527918b4-3a75-463b-a245-fb4dc514b876
+   :target: https://github.com/user-attachments/assets/527918b4-3a75-463b-a245-fb4dc514b876
 
 
 #############################################################
@@ -53,7 +52,7 @@ Reset a host
 
 Reseting a host deletes all known data about it.
 
-From the **MANAGE HOSTS** tab:
+From the **HOSTS** tab:
 
 1. Select the host(s) you want to reset.
 2. Use the **Reset** button.
@@ -71,7 +70,7 @@ Delete (unregister) a host
 There is two ways to delete/unregister a host from Repomanager:
 
 - From the host using CLI. Check linupdate documentation `here <https://github.com/lbr38/linupdate/wiki/Module:-reposerver#unregister-a-host-from-a-repomanager-server>`_
-- From Repomanager **MANAGE HOSTS** tab:
+- From Repomanager **HOSTS** tab:
 
 1. Select the host(s) you want to delete.
 2. Use the **Delete** button.
@@ -86,7 +85,7 @@ There is two ways to delete/unregister a host from Repomanager:
 Request a host to execute packages update
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-From the **MANAGE HOSTS** tab:
+From the **HOSTS** tab:
 
 1. Select the host(s) you want to update.
 2. Use the **Update packages** button.
@@ -100,7 +99,7 @@ From the **MANAGE HOSTS** tab:
 Request a host to send general packages informations
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-From the **MANAGE HOSTS** tab:
+From the **HOSTS** tab:
 
 1. Select the host(s) you want to update.
 2. Use the **General informations** button.
@@ -114,7 +113,7 @@ From the **MANAGE HOSTS** tab:
 Request a host to send packages informations
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-From the **MANAGE HOSTS** tab:
+From the **HOSTS** tab:
 
 1. Select the host(s) you want to update.
 2. Use the **Packages informations** button.
@@ -134,20 +133,6 @@ Manage profiles
 
 .. image:: https://github.com/user-attachments/assets/56ba2c08-7b80-4224-8188-f8f60c6b661b
    :target: https://github.com/user-attachments/assets/56ba2c08-7b80-4224-8188-f8f60c6b661b
-
-
-#############################################################
-
-
-Enable profile management
-~~~~~~~~~~~~~~~~~~~~~~~~~
-
-From the **SETTINGS** tab:
-
-1. Use the slider button to enable **Manage profiles** then save the configuration. A new **MANAGE PROFILES** tab will be available.
-
-.. image:: https://github.com/user-attachments/assets/f06b3577-3456-4134-bb80-bf8d6d8582e3
-   :target: https://github.com/user-attachments/assets/f06b3577-3456-4134-bb80-bf8d6d8582e3
 
 
 #############################################################
