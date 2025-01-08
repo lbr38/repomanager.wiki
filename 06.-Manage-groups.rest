@@ -6,7 +6,7 @@
 Create a group of repositories
 ------------------------------
 
-From the **REPOS** tab:
+From the **REPOSITORIES** tab:
 
 1. Use the ``Manage groups`` button to show the **REPOS GROUPS** panel.
 2. Specify the name of the group you want to create.
@@ -21,7 +21,7 @@ From the **REPOS** tab:
 Delete a group
 --------------
 
-From the **REPOS** tab:
+From the **REPOSITORIES** tab:
 
 1. Use the ``Manage groups`` button to show the **REPOS GROUPS** panel.
 2. Use the |Delete icon| icon to delete a group. 
