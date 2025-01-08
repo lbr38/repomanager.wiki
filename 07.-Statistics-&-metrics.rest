@@ -1,9 +1,9 @@
-To enable repository **statistics and metrics**, see **REPOSITORIES > STATISTICS >** `Enable repositories statistics <https://github.com/lbr38/repomanager/wiki/08.-Settings#statistics>`_ section from the **SETTINGS** tab.
+To enable repository **statistics and metrics**, see **REPOSITORIES > Statistics >** `Enable repositories statistics <https://github.com/lbr38/repomanager/wiki/08.-Settings#statistics>`_ section from the **SETTINGS** tab.
 
 Visualize repository statistics
 -------------------------------
 
-From the **REPOS** tab:
+From the **REPOSITORIES** tab:
 
 1. Locate the snapshot environment you want to visualize statistics for.
 2. Click the environment name to open the **STATISTICS & METRICS** page.
