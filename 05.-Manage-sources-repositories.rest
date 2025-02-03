@@ -1,4 +1,4 @@
-.. |Delete icon| image:: https://raw.githubusercontent.com/lbr38/repomanager/stable/www/public/assets/icons/delete.svg
+.. |Delete icon| image:: https://raw.githubusercontent.com/lbr38/repomanager/main/www/public/assets/icons/delete.svg
   :width: 13
   :alt: Delete icon
 
@@ -42,7 +42,7 @@ From the **REPOSITORIES** tab:
 
 1. Use the ``Manage source repositories`` button to show the **SOURCE REPOSITORIES** panel.
 2. Click the ``Import`` button to import source repositories.
-3. Select the source repositories list you want to import (e.g. **Debian official repositories**). Predefined lists content is public and can be seen here https://github.com/lbr38/repomanager/tree/stable/www/templates/source-repositories. More lists can be added in the future. You can make your own custom list and import it. `Create custom source repositories list <https://github.com/lbr38/repomanager/wiki/05.-Manage-sources-repositories#create-custom-source-repositories-list>`_.
+3. Select the source repositories list you want to import (e.g. **Debian official repositories**). Predefined lists content is public and can be seen here https://github.com/lbr38/repomanager/tree/main/www/templates/source-repositories. More lists can be added in the future. You can make your own custom list and import it. `Create custom source repositories list <https://github.com/lbr38/repomanager/wiki/05.-Manage-sources-repositories#create-custom-source-repositories-list>`_.
 4. Click the ``Import`` button to import the selected source repositories. This will create new source repositories in the list and import their GPG signing keys if any. If the import fails, it may be due to a temporary issue with the keyserver, try again later.
 
 .. image:: https://github.com/user-attachments/assets/376480e5-028d-4ce1-bd65-6833a83a893b
@@ -63,7 +63,7 @@ You can create your own custom list with all predefined informations and import 
 
 Custom list are made for private purposes, they will not be shared with the community. If you want to share your list, you can create a pull request to add it to the predefined lists.
 
-1. Source repositories lists are defined in YAML format and must be named with ``.yml`` extension. You can start from templates here `deb template <https://github.com/lbr38/repomanager/blob/stable/www/templates/source-repositories/deb/deb-repository.yml.template>`_ / `rpm template <https://github.com/lbr38/repomanager/blob/stable/www/templates/source-repositories/rpm/rpm-repository.yml.template>`_ or take example from existing lists here `predefined lists <https://github.com/lbr38/repomanager/tree/stable/www/templates/source-repositories>`_ to build your own file.
+1. Source repositories lists are defined in YAML format and must be named with ``.yml`` extension. You can start from templates here `deb template <https://github.com/lbr38/repomanager/blob/main/www/templates/source-repositories/deb/deb-repository.yml.template>`_ / `rpm template <https://github.com/lbr38/repomanager/blob/main/www/templates/source-repositories/rpm/rpm-repository.yml.template>`_ or take example from existing lists here `predefined lists <https://github.com/lbr38/repomanager/tree/main/www/templates/source-repositories>`_ to build your own file.
 
 2. Once you have created your custom file, you will have to copy it inside the container in a specific directory of the ``repomanager-data`` volume. You can also import it through the API, for automation purposes, see `Import source repositories lists from API <https://github.com/lbr38/repomanager/wiki/05.-Manage-sources-repositories#import-source-repositories-lists-from-api>`_.
 
