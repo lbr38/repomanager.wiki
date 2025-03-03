@@ -1,30 +1,7 @@
-.. |Browse icon| image:: https://raw.githubusercontent.com/lbr38/repomanager/stable/www/public/assets/icons/search.svg
-  :width: 13
-  :alt: Browse icon
-
 .. |Delete icon| image:: https://raw.githubusercontent.com/lbr38/repomanager/stable/www/public/assets/icons/delete.svg
   :width: 13
   :alt: Delete icon
 
-.. |Duplicate icon| image:: https://raw.githubusercontent.com/lbr38/repomanager/stable/www/public/assets/icons/duplicate.svg
-  :width: 13
-  :alt: Duplicate icon
-
-.. |Cog icon| image:: https://raw.githubusercontent.com/lbr38/repomanager/stable/www/public/assets/icons/cog.svg
-  :width: 13
-  :alt: Cog icon
-
-.. |Stats icon| image:: https://raw.githubusercontent.com/lbr38/repomanager/stable/www/public/assets/icons/stats.svg
-  :width: 13
-  :alt: Stats icon
-
-.. |Update icon| image:: https://raw.githubusercontent.com/lbr38/repomanager/stable/www/public/assets/icons/update.svg
-  :width: 13
-  :alt: Update icon
-
-.. |Terminal icon| image:: https://raw.githubusercontent.com/lbr38/repomanager/stable/www/public/assets/icons/terminal.svg
-  :width: 13
-  :alt: Terminal icon
 
 Create a mirror repository
 --------------------------
@@ -72,7 +49,7 @@ Update an existing mirror repository
 
 From the **REPOS** tab:
 
-1. Select one or more repository snapshot mirror.
+1. Select the repository snapshot from which you want to update the mirror.
 2. Click the ``Update`` button.
 3. Specify mirroring parameters.
 4. Confirm and execute.
@@ -93,7 +70,7 @@ Point an environment to a repository
 
 From the **REPOS** tab:
 
-1. Select one or more repository snapshot.
+1. Select the repository snapshot you want to point to an environment.
 2. Click the ``Point an environment`` button.
 3. Specify the environment that will point to the snapshot.
 4. Confirm and execute.
@@ -141,7 +118,7 @@ Delete a repository snapshot
 
 From the **REPOS** tab:
 
-1. Select one or more repository snapshot mirror by checking its checkbox.
+1. Select the repository snapshot you want to delete.
 2. Choose **Delete**
 3. Confirm and execute
 
@@ -173,19 +150,16 @@ Upload package(s) in a repository
 From the **REPOS** tab:
 
 1. Locate the repo snapshot date in which you want to upload package(s). It can be either a local or a mirror repository.
-2. Click the |Browse icon| icon under the date to explore repository's content.
+2. Click on the ``date`` of the snapshot to browse its content.
 3. Use the **UPLOAD PACKAGES** right panel to select and upload packages from your local PC.
-   Valid packages MIME types are: '**application/x-rpm**' (.rpm file) and '**application/vnd.debian.binary-package**' (.deb file). The server will do a strict check to make sure packages are valid and are not corrupted. If so, an error message will display packages that have not been included to the repository.
+   Valid packages MIME types are: '**application/x-rpm**' (.rpm file) and '**application/vnd.debian.binary-package**' (.deb file).
 4. To take the new package(s) into account and make them visible from clients, use the **REBUILD REPO** right panel to rebuild the repository's metadata.
 
 .. image:: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/upload-package/upload-package.gif
    :target: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/upload-package/upload-package.gif
 **Notes**:
 
-- If you encounter errors while uploading files to a repository, it might be caused by upload limitations from PHP or your webserver. Please consider increasing the following values: 
- - php.ini => upload_max_filesize (must be equal or higher than the file's size you're attempting to upload)
- - nginx vhost => client_max_body_size (must be higher than the file's size you're attempting to upload)
-- Be sure that the file MIME type is valid.
+- If you need to increase the maximum upload size, consider increasing the MAX_UPLOAD_SIZE value when running the docker container (see installation process).
 
 
 #############################################################
@@ -197,7 +171,7 @@ Delete package(s) from a repository
 From the **REPOS** tab:
 
 1. Locate the repo snapshot in which you want to delete package(s). It can be either a local or a mirror repository.
-2. Click the |Browse icon| icon under the date to explore repository's content.
+2. Click on the ``date`` of the snapshot to browse its content.
 3. Use the package dropdown list to search for the package(s) you need to delete, then use the checkbox to select them.
 4. Use the **Delete** button to delete packages.
 5. To take the changes into account, use the **REBUILD REPO** right panel to rebuild the repository's metadata.
@@ -214,7 +188,7 @@ Rebuild repository metadata
 
 From the **REPOS** tab:
 
-1. Locate the repository snapshot you wish to rebuild. It can be either a local or a mirror repository.
+1. Select the repository snapshot you wish to rebuild. It can be either a local or a mirror repository.
 2. Click the ``Rebuild`` button.
 3. Confirm and execute.
 
@@ -229,9 +203,7 @@ Once a repository has been created, you can install it on a client to make it av
 
 From the **REPOS** tab:
 
-1. Locate the repository snapshot environment you wish to install and pass your mouse over it to show the **install** icon |Terminal icon|.
-2. Click the |Terminal icon| icon to print the installlation command lines.
-3. Copy the command lines and paste them in your client terminal console.
-
-.. image:: https://github.com/lbr38/repomanager/assets/54670129/2e04515d-6447-45be-a7cb-e647a9e322b5
-   :target: https://github.com/lbr38/repomanager/assets/54670129/2e04515d-6447-45be-a7cb-e647a9e322b5
+1. Select the repository snapshot you wish to install.
+2. Click the **Install** button. 
+3. Select the environment.
+4. Copy the command lines and paste them in your client terminal console.
