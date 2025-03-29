@@ -230,44 +230,65 @@ SSO can be configured:
 
 Note: the ``app.yaml`` content will override the web-UI settings if both are set.
 
-.. list-table:: Example with Okta
-   :width: 200px
-   :widths: 50 50
-   :header-rows: 1
-   :align: left
+**Example with Okta**
 
-   * - Setting
-     - Value
+.. raw:: html
 
-   * - provider_url
-     - (Example: https://dev-0000000.okta.com/)
+   <table style="width: 500px;">
+   <thead>
+      <tr>
+         <th>Setting</th>
+         <th>Value</th>
+      </tr>
+   </thead>
+   <tbody>
+      <tr>
+         <td>provider_url</td>
+         <td>(Example: https://dev-0000000.okta.com/)</td>
+      </tr>
+      <tr>
+         <td>client_id</td>
+         <td>(client id)</td>
+      </tr>
+      <tr>
+         <td>client_secret</td>
+         <td>(client secret)</td>
+      </tr>
+   </tbody>
+   </table>
 
-   * - client_id
-     - (client id)
+**Example with Authentik**
 
-   * - client_secret
-     - (client secret)
+.. raw:: html
 
-.. list-table:: Example with Authentik
-   :width: 200px
-   :widths: 50 50
-   :header-rows: 1
-   :align: left
+   <table style="width: 500px;">
+   <thead>
+      <tr>
+         <th>Setting</th>
+         <th>Value</th>
+      </tr>
+   </thead>
+   <tbody>
+      <tr>
+         <td>provider_url</td>
+         <td>(Example: http://server:9000/application/o/repomanager/)</td>
+      </tr>
+      <tr>
+         <td>authorization_endpoint</td>
+         <td>(Example: http://localhost:9000/application/o/authorize/)</td>
+      </tr>
+      <tr>
+         <td>client_id</td>
+         <td>(client id)</td>
+      </tr>
+      <tr>
+         <td>client_secret</td>
+         <td>(client secret)</td>
+      </tr>
+   </tbody>
+   </table>
 
-   * - Setting
-     - Value
-
-   * - provider_url
-     - (Example: http://server:9000/application/o/repomanager/)
-
-   * - authorization_endpoint
-     - (Example: http://localhost:9000/application/o/authorize/)
-
-   * - client_id
-     - (client id)
-
-   * - client_secret
-     - (client secret)
+--------------------
 
 
 ``Enable SSO``
