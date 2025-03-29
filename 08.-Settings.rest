@@ -231,7 +231,7 @@ SSO can be configured:
 Note: the ``app.yaml`` content will override the web-UI settings if both are set.
 
 .. list-table:: Example with Okta
-   :width: 50%
+   :width: 200px
    :widths: 50 50
    :header-rows: 1
    :align: left
@@ -249,7 +249,7 @@ Note: the ``app.yaml`` content will override the web-UI settings if both are set
      - (client secret)
 
 .. list-table:: Example with Authentik
-   :width: 50%
+   :width: 200px
    :widths: 50 50
    :header-rows: 1
    :align: left
@@ -350,7 +350,6 @@ From the ``SETTINGS`` tab:
 
 - ``usage`` role has read-only permissions on Repomanager. It can visualize but cannot create or delete any data.
 - ``administrator`` role has full permissions. It can create or delete any data.
-- Only local accounts are supported. No LDAP or SSO supported at the moment.
 
 
 #############################################################
