@@ -2,10 +2,6 @@
   :width: 13
   :alt: Delete icon
 
-.. |Cog icon| image:: https://raw.githubusercontent.com/lbr38/repomanager/stable/www/public/assets/icons/cog.svg
-  :width: 13
-  :alt: Cog icon
-
 .. |Update icon| image:: https://raw.githubusercontent.com/lbr38/repomanager/stable/www/public/assets/icons/update.svg
   :width: 13
   :alt: Update icon
@@ -37,9 +33,17 @@ Default contact for receiving emails. Currently, only scheduled tasks and their 
 
 If your Repomanager instance runs behind a proxy, you can specify the proxy URL to use to access the internet (optionnal). Example: https://myproxy.com:8080.
 
+``Task queuing``
+
+Enable or disable the task queuing.
+
+``Maximum number of simultaneous tasks``
+
+Maximum number of tasks that can run simultaneously. The other tasks will be queued.
+
 ``Task execution memory limit (in MB)``
 
-Specify the PHP memory limit for tasks execution (create, update, etc ... ). Some repositories with a lot of packages may require more memory to be synced as package list is loaded in memory.
+Set PHP memory limit for task execution. It is recommended to set this value to a higher value when mirroring large repositories (lot of packages may require more memory to be synced as package list is loaded in memory).
 
 
 #############################################################
@@ -53,17 +57,15 @@ GLOBAL SETTINGS
 
 ``Repos URL``
 
-Root URL for accessing repositories.
-
-This URL is not browseable for security reasons. To explore the content of a repository snapshot, use the snapshot browsing system, see `Browse repository content <https://github.com/lbr38/repomanager/wiki/02.-Operations-on-repositories#browse-repository-content>`_.
+Root URL for accessing repositories. This URL is not browseable for security reasons. To explore the content of a repository snapshot, use the snapshot browsing system, see `Browse repository content <https://github.com/lbr38/repomanager/wiki/02.-Operations-on-repositories#browse-repository-content>`_.
 
 If you still want to enable the web browser directory listing, see: `Enable repository web browsing <https://github.com/lbr38/repomanager/wiki/12.-Miscellaneous-and-tips#enable-repository-web-browsing>`_
 
 ``Retention``
 
-Maximum number of snapshots to keep per repository.
+Maximum number of unused snapshots to keep per repository. Set to 0 to disable retention.
 
-``Repo configuration file name prefix``
+``Repository configuration file name prefix``
 
 Prefix added to repository configuration files when installing on client hosts (e.g. ``<myprefix>-debian.list`` or ``<myprefix>-nginx.repo``)
 Leave empty if you want no prefix.
@@ -73,7 +75,7 @@ GLOBAL MIRRORING SETTINGS
 
 ``Package download timeout (in seconds)``
 
-Maximum time (in seconds) allowed to download a package during a mirroring process.
+Maximum time allowed to download a package during a mirroring process.
 
 RPM
 ~~~
@@ -94,7 +96,7 @@ Default release version to use when creating RPM repositories.
 
 Default package architecture to use when creating RPM repositories.
 
-**MIRRORING SETTINGS**
+**RPM MIRRORING SETTINGS**
 
 ``When package signature is missing``
 
@@ -119,7 +121,7 @@ Enable the signing of DEB repositories when creating a DEB package repository (m
 
 Default package architecture to use when creating DEB repositories.
 
-**MIRRORING SETTINGS**
+**DEB MIRRORING SETTINGS**
 
 ``When Release file signature is invalid``
 
@@ -128,7 +130,7 @@ Default package architecture to use when creating DEB repositories.
 GPG SIGNING KEY
 ~~~~~~~~~~~~~~~
 
-``GPG key Id (email address identifier)``
+``GPG key Id``
 
 GPG key for signing packages and repositories, identified by its email address. This key is randomly generated upon Repomanager's first startup (4096 bits RSA key).
 
@@ -167,11 +169,7 @@ STATISTICS
 
 ``Enable repositories statistics``
 
-Enable logging and statistics on:
-
-- repositories access
-- repositories size
-- repositories packages count
+Enable logging and statistics on repositories access, repositories size and repositories packages count.
 
 
 #############################################################
@@ -188,25 +186,21 @@ Enable reminders for scheduled tasks. Reminders are sent via email to the recipi
 #############################################################
 
 
-HOSTS & PROFILES
-----------------
+HOSTS
+-----
 
 ``Manage hosts``
 
-Enable the management of client hosts. These hosts can register with Repomanager via the API using Linupdate. See `Manage hosts <https://github.com/lbr38/repomanager/wiki/09.-Manage-hosts-and-profiles#manage-hosts>`_
-
-``Manage profiles``
-
-Enable the management of profiles for configuring client hosts. See `Manage profiles <https://github.com/lbr38/repomanager/wiki/09.-Manage-hosts-and-profiles#manage-profiles>`_
+Enable the management of client hosts. These hosts can register to Repomanager using linupdate. See `Manage hosts <https://github.com/lbr38/repomanager/wiki/09.-Manage-hosts-and-profiles#manage-hosts>`_
 
 
 #############################################################
 
 
-CVE (beta)
-----------
+CVE
+---
 
-``Import CVEs``
+``Import CVEs (beta)``
 
 Enable the import of CVEs into Repomanager. The import uses feeds from https://nvd.nist.gov/
 Eventually, the CVEs tab should be able to list client hosts imported into Repomanager that have vulnerable packages.
@@ -217,6 +211,124 @@ Every day time at which the import of CVEs runs.
 
 
 #############################################################
+
+SSO (will be available in ``4.19.0``)
+-----------------------------
+
+SSO was introduced in version ``4.19.0``: https://github.com/lbr38/repomanager/pull/241
+
+The SSO was tested against the following Identity Providers (IdP):
+
+- Okta (Workforce Identity Cloud, Developer Edition)
+- Authentik (Open Source)
+- Microsoft EntraID / Azure AD (tenant of feature sponsor)
+
+SSO can be configured:
+
+- with an administrator account in the web-UI (settings page)
+- with the ``app.yaml`` file located in the root of the ``repomanager-data`` volume of the container
+
+Note: the ``app.yaml`` content will override the web-UI settings if both are set.
+
+.. list-table:: Example with Okta
+   :width: 50%
+   :widths: 50 50
+   :header-rows: 1
+   :align: left
+
+   * - Setting
+     - Value
+
+   * - provider_url
+     - (Example: https://dev-0000000.okta.com/)
+
+   * - client_id
+     - (client id)
+
+   * - client_secret
+     - (client secret)
+
+.. list-table:: Example with Authentik
+   :width: 50%
+   :widths: 50 50
+   :header-rows: 1
+   :align: left
+
+   * - Setting
+     - Value
+
+   * - provider_url
+     - (Example: http://server:9000/application/o/repomanager/)
+
+   * - authorization_endpoint
+     - (Example: http://localhost:9000/application/o/authorize/)
+
+   * - client_id
+     - (client id)
+
+   * - client_secret
+     - (client secret)
+
+
+``Enable SSO``
+
+Enable SSO login via OpenID Connect.
+
+``SSO only``
+
+Only allow login via OpenID Connect. This will disable local login.
+
+``Provider URL``
+
+Provider URL, used for Autodiscovery.
+
+``Authorization endpoint``
+
+Override Authorization Endpoint (leave empty for Autodiscovery).
+
+``Token endpoint``
+
+Override Token Endpoint (leave empty for Autodiscovery).
+
+``Userinfo endpoint``
+
+Override Userinfo Endpoint (leave empty for Autodiscovery).
+
+``Scopes``
+
+Additional OIDC Scopes (openid already present).
+
+``Client ID``
+
+Client ID.
+
+``Client secret``
+
+Client secret.
+
+``Username claim``
+
+OIDC Claim for username.
+
+``First name``
+
+OIDC Claim for First Name.
+
+``Last name``
+
+OIDC Claim for Last Name.
+
+``Email``
+
+OIDC Claim for Email.
+
+``Groups``
+
+OIDC Claim for Groups / Roles.
+
+``Group administrator``
+
+Groups value for Administrator.
 
 
 USERS
