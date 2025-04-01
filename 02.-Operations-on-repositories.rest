@@ -157,9 +157,11 @@ From the **REPOS** tab:
 
 .. image:: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/upload-package/upload-package.gif
    :target: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/upload-package/upload-package.gif
+
 **Notes**:
 
 - If you need to increase the maximum upload size, consider increasing the MAX_UPLOAD_SIZE value when running the docker container (see installation process).
+- ``.deb`` package must contain the architecture in its name (e.g. ``nginx_1.23.3-1_amd64.deb``) otherwise it will not be recognized as a valid package. Valid architectures are: ``amd64``, ``arm64``, ``armel``, ``armhf``, ``i386``, ``mips``, ``mips64el``, ``mipsel``, ``ppc64el``, ``s390x`` and ``all``.
 
 
 #############################################################
