@@ -155,8 +155,8 @@ From the **REPOS** tab:
    Valid packages MIME types are: '**application/x-rpm**' (.rpm file) and '**application/vnd.debian.binary-package**' (.deb file).
 4. To take the new package(s) into account and make them visible from clients, use the **REBUILD REPO** right panel to rebuild the repository's metadata.
 
-.. image:: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/upload-package/upload-package.gif
-   :target: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/upload-package/upload-package.gif
+.. image:: https://github.com/user-attachments/assets/da48e118-e8c3-449e-90d7-86b2b6b4f0b1
+   :target: https://github.com/user-attachments/assets/da48e118-e8c3-449e-90d7-86b2b6b4f0b1
 
 **Notes**:
 
@@ -178,9 +178,8 @@ From the **REPOS** tab:
 4. Use the **Delete** button to delete packages.
 5. To take the changes into account, use the **REBUILD REPO** right panel to rebuild the repository's metadata.
 
-.. image:: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/delete-package/delete-package.gif
-   :target: https://raw.githubusercontent.com/lbr38/resources/main/screenshots/repomanager/documentation/delete-package/delete-package.gif
-
+.. image:: https://github.com/user-attachments/assets/30d8f658-6c1f-4219-86fa-2ef09d61b0c0
+   :target: https://github.com/user-attachments/assets/30d8f658-6c1f-4219-86fa-2ef09d61b0c0
 
 #############################################################
 
