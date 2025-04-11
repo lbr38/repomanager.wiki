@@ -127,12 +127,9 @@ From the **HOSTS** tab:
 Manage profiles
 ---------------
 
-- The **MANAGE PROFILES** tab provides a way to create and manage configuration profiles for client hosts, including what repositories they should have access to, to update their packages, and what packages they should exclude from their packages updates (e.g. critical packages).
+The **Manage profiles** panel provides a way to create and manage configuration profiles for client hosts, including what repositories they should have access to and what packages they should exclude from their packages updates (for example critical packages).
 
-   Deploying profile configuration on client hosts is possible by using a client side tool like `linupdate <https://github.com/lbr38/linupdate>`_
-
-.. image:: https://github.com/user-attachments/assets/56ba2c08-7b80-4224-8188-f8f60c6b661b
-   :target: https://github.com/user-attachments/assets/56ba2c08-7b80-4224-8188-f8f60c6b661b
+Deploying profile configuration on client hosts is possible by using a client side tool like `linupdate <https://github.com/lbr38/linupdate>`_
 
 
 #############################################################
@@ -141,45 +138,16 @@ Manage profiles
 Create a new profile
 ~~~~~~~~~~~~~~~~~~~~
 
-From the **MANAGE PROFILES** tab:
+From the **HOSTS** tab:
 
-1. Use the **Create a new profile** field to specify a new profile to create.
-2. Once the profile has been created, you can edit its configuration and define what repositories this profile will have access to, and what packages must be excluded from updates.
-3. Save.
-4. Any client host can now use this profile and retrieve its configuration from it (see `Set profile with linupdate <https://github.com/lbr38/linupdate/wiki/Documentation#set-profile>`_)
+1. Click the **Manage profiles** button to open the **MANAGE PROFILES** panel.
+2. Specify the name of the profile you want to create and create it.
+3. Once the profile has been created, you can edit its configuration and define what repositories this profile will have access to and what packages must be excluded from updates.
+4. Save.
+5. Any client host can now use this profile and retrieve its configuration from it (see `Set profile with linupdate <https://github.com/lbr38/linupdate/wiki/Documentation#set-profile>`_)
 
-.. image:: https://github.com/user-attachments/assets/e3defc49-ff74-468a-9dc7-64d3ea0f01a7
-   :target: https://github.com/user-attachments/assets/e3defc49-ff74-468a-9dc7-64d3ea0f01a7
-
-
-#############################################################
-
-
-Duplicate a profile and its configuration
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-From the **MANAGE PROFILES** tab:
-
-1. Use the |Duplicate icon| button to duplicate a profile and its configuration.
-2. Specify a new name for the duplicated profile and change its configuration if needed and save.
-
-.. image:: https://github.com/user-attachments/assets/3e568720-d555-4247-8ec0-6e2ea2ea27fb
-   :target: https://github.com/user-attachments/assets/3e568720-d555-4247-8ec0-6e2ea2ea27fb
-
-
-#############################################################
-
-
-Rename a profile
-~~~~~~~~~~~~~~~~
-
-From the **MANAGE PROFILES** tab:
-
-1. Click on the profile name you wish to rename and specify a new name.
-2. Save.
-
-.. image:: https://github.com/user-attachments/assets/6f88a5ec-0823-4fc0-9f60-ade366f9cbaf
-   :target: https://github.com/user-attachments/assets/6f88a5ec-0823-4fc0-9f60-ade366f9cbaf
+.. image:: https://github.com/user-attachments/assets/7310a3b7-4321-4fe3-aa75-723924091ef7
+   :target: https://github.com/user-attachments/assets/7310a3b7-4321-4fe3-aa75-723924091ef7
 
 
 #############################################################
@@ -188,9 +156,10 @@ From the **MANAGE PROFILES** tab:
 Delete a profile
 ~~~~~~~~~~~~~~~~
 
-From the **MANAGE PROFILES** tab:
+From the **HOSTS** tab:
 
-1. Use the |Delete icon| button to delete a profile. Client hosts that were using this profile will no longer be able to retrieve any configuration from it.
+1. Click the **Manage profiles** button to open the **MANAGE PROFILES** panel.
+2. Use the |Delete icon| button to delete a profile. Client hosts that were using this profile will no longer be able to retrieve any configuration from it.
 
-.. image:: https://github.com/user-attachments/assets/5a3fea27-68fd-4451-b2b0-68565e9ecf2e
-   :target: https://github.com/user-attachments/assets/5a3fea27-68fd-4451-b2b0-68565e9ecf2e
+.. image:: https://github.com/user-attachments/assets/e98d5981-d83f-455a-98ea-52cc9b0ef835
+   :target: https://github.com/user-attachments/assets/e98d5981-d83f-455a-98ea-52cc9b0ef835
