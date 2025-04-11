@@ -57,8 +57,8 @@ From the **HOSTS** tab:
 1. Select the host(s) you want to reset.
 2. Use the **Reset** button.
 
-.. image:: https://github.com/user-attachments/assets/769d369e-dc06-474d-a259-11b5eb18ec33
-   :target: https://github.com/user-attachments/assets/769d369e-dc06-474d-a259-11b5eb18ec33
+.. image:: https://github.com/user-attachments/assets/7d219d8c-f17c-4147-881e-ee3b90fed3fb
+   :target: https://github.com/user-attachments/assets/7d219d8c-f17c-4147-881e-ee3b90fed3fb
 
 
 #############################################################
@@ -82,29 +82,18 @@ There is two ways to delete/unregister a host from Repomanager:
 #############################################################
 
 
-Request a host to execute packages update
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-From the **HOSTS** tab:
-
-1. Select the host(s) you want to update.
-2. Use the **Update packages** button.
-
-(insert gif)
-
-
-#############################################################
-
-
-Request a host to send general packages informations
+Request a host to send general informations
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
+The general informations include the host name, OS version, kernel version, architecture, the profile and environment. Each host send this information to Repomanager every 1 hour but you can force it to be sent immediately.
+
 From the **HOSTS** tab:
 
-1. Select the host(s) you want to update.
-2. Use the **General informations** button.
+1. Select the host(s) you want to request.
+2. Use the **Request general informations** button.
 
-(insert gif)
+.. image:: https://github.com/user-attachments/assets/24815e66-2d7c-4772-8f44-8ab88029d9f4
+   :target: https://github.com/user-attachments/assets/24815e66-2d7c-4772-8f44-8ab88029d9f4
 
 
 #############################################################
@@ -113,12 +102,41 @@ From the **HOSTS** tab:
 Request a host to send packages informations
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
+The packages informations include the list of installed packages, their version and their history (installed, updated, removed). Each host send this information to Repomanager every 1 hour but you can force it to be sent immediately.
+
 From the **HOSTS** tab:
 
 1. Select the host(s) you want to update.
-2. Use the **Packages informations** button.
+2. Use the **Request packages informations** button. It can take some minutes to be sent depending on the number of packages installed on the host.
 
-(insert gif)
+.. image:: https://github.com/user-attachments/assets/741829cf-e923-4817-a93c-bb938671c707
+   :target: https://github.com/user-attachments/assets/741829cf-e923-4817-a93c-bb938671c707
+
+
+#############################################################
+
+
+Request a host to execute packages update
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+From the **HOSTS** tab:
+
+1. Select the host(s) you want to update.
+2. Use the **Update packages** button.
+3. Select either **All packages** or **Specific packages** to specify which packages you want to update.
+
+.. image:: https://github.com/user-attachments/assets/8b3e4841-c2ce-420f-a7bc-7eaa5521f53a
+   :target: https://github.com/user-attachments/assets/8b3e4841-c2ce-420f-a7bc-7eaa5521f53a
+
+Note: you can also select specific packages to be updated by going to the host details page and selecting the packages you want to update:
+
+.. image:: https://github.com/user-attachments/assets/45da12e7-51bd-4f89-b0d4-fe71d502603b
+   :target: https://github.com/user-attachments/assets/45da12e7-51bd-4f89-b0d4-fe71d502603b
+
+Note: You can have a look at the running requests and their status in the host details page:
+
+.. image:: https://github.com/user-attachments/assets/00a87a9b-1745-4ad7-8b5c-6a6f394fb540
+   :target: https://github.com/user-attachments/assets/00a87a9b-1745-4ad7-8b5c-6a6f394fb540
 
 
 #############################################################
