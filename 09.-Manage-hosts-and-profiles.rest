@@ -67,10 +67,7 @@ From the **HOSTS** tab:
 Delete (unregister) a host
 ~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-There is two ways to delete/unregister a host from Repomanager:
-
-- From the host using CLI. Check linupdate documentation `here <https://github.com/lbr38/linupdate/wiki/Module:-reposerver#unregister-a-host-from-a-repomanager-server>`_
-- From Repomanager **HOSTS** tab:
+From the **HOSTS** tab:
 
 1. Select the host(s) you want to delete.
 2. Use the **Delete** button.
@@ -164,8 +161,8 @@ From the **HOSTS** tab:
 4. Save.
 5. Any client host can now use this profile and retrieve its configuration from it (see `Set profile with linupdate <https://github.com/lbr38/linupdate/wiki/Documentation#set-profile>`_)
 
-.. image:: https://github.com/user-attachments/assets/7310a3b7-4321-4fe3-aa75-723924091ef7
-   :target: https://github.com/user-attachments/assets/7310a3b7-4321-4fe3-aa75-723924091ef7
+.. image:: https://github.com/user-attachments/assets/c4c97f42-22e2-4db0-90ff-1147ae49967c
+   :target: https://github.com/user-attachments/assets/c4c97f42-22e2-4db0-90ff-1147ae49967c
 
 
 #############################################################
@@ -179,5 +176,5 @@ From the **HOSTS** tab:
 1. Click the **Manage profiles** button to open the **MANAGE PROFILES** panel.
 2. Use the |Delete icon| button to delete a profile. Client hosts that were using this profile will no longer be able to retrieve any configuration from it.
 
-.. image:: https://github.com/user-attachments/assets/e98d5981-d83f-455a-98ea-52cc9b0ef835
-   :target: https://github.com/user-attachments/assets/e98d5981-d83f-455a-98ea-52cc9b0ef835
+.. image:: https://github.com/user-attachments/assets/dc0d27b4-11be-45e2-8556-89128bc355d8
+   :target: https://github.com/user-attachments/assets/dc0d27b4-11be-45e2-8556-89128bc355d8
