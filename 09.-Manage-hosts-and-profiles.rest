@@ -41,7 +41,7 @@ Register a new host
 The host must execute linupdate command line to register to Repomanager. Check linupdate documentation:
 
 - Install and start using linupdate `here <https://github.com/lbr38/linupdate/wiki/Documentation>`_
-- Enable reposerver module and register a host using linupdate `here <https://github.com/lbr38/linupdate/wiki/Module:-reposerver>`_
+- Enable reposerver module and register a host using linupdate, see **Quick setup example** `here <https://github.com/lbr38/linupdate/wiki/Module:-reposerver#quick-setup-example>`_
 
 
 #############################################################
