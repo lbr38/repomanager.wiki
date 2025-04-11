@@ -14,11 +14,11 @@ Manage hosts
 
    Importing client hosts into **Repomanager** is possible by using a client side tool like `linupdate <https://github.com/lbr38/linupdate>`_
 
-.. image:: https://github.com/user-attachments/assets/56e5709d-ee10-42f7-957e-6ddca9ff667f
-   :target: https://github.com/user-attachments/assets/56e5709d-ee10-42f7-957e-6ddca9ff667f
+.. image:: https://github.com/user-attachments/assets/b99d6a21-06ab-4079-8fe0-7be3842651d7
+   :target: https://github.com/user-attachments/assets/b99d6a21-06ab-4079-8fe0-7be3842651d7
 
-.. image:: https://github.com/user-attachments/assets/2631816d-1b52-4464-9c73-df0fc26d59e4
-   :target: https://github.com/user-attachments/assets/2631816d-1b52-4464-9c73-df0fc26d59e4
+.. image:: https://github.com/user-attachments/assets/27b7b7fa-a5b3-4fc5-9954-9b28abcb09a8
+   :target: https://github.com/user-attachments/assets/27b7b7fa-a5b3-4fc5-9954-9b28abcb09a8
 
 
 Enable hosts management
