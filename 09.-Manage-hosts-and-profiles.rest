@@ -72,8 +72,8 @@ From the **HOSTS** tab:
 1. Select the host(s) you want to delete.
 2. Use the **Delete** button.
 
-.. image:: https://github.com/user-attachments/assets/1d6f7500-876e-44f1-87f3-1ac2a8b83e6b
-   :target: https://github.com/user-attachments/assets/1d6f7500-876e-44f1-87f3-1ac2a8b83e6b
+.. image:: https://github.com/user-attachments/assets/28197c81-558b-426d-b0d4-a7d64c1e193e
+   :target: https://github.com/user-attachments/assets/28197c81-558b-426d-b0d4-a7d64c1e193e
 
 
 #############################################################
