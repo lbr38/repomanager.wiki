@@ -212,8 +212,8 @@ Every day time at which the import of CVEs runs.
 
 #############################################################
 
-SSO (will be available in ``4.19.0``)
------------------------------
+SSO
+---
 
 SSO was introduced in version ``4.19.0``: https://github.com/lbr38/repomanager/pull/241
 
@@ -221,7 +221,7 @@ The SSO was tested against the following Identity Providers (IdP):
 
 - Okta (Workforce Identity Cloud, Developer Edition)
 - Authentik (Open Source)
-- Microsoft EntraID / Azure AD (tenant of feature sponsor)
+- Microsoft EntraID / Azure AD
 
 SSO can be configured:
 
