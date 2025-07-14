@@ -369,8 +369,8 @@ From the ``SETTINGS`` tab:
 
 **Notes**:
 
-- ``usage`` role has read-only permissions on Repomanager. It can visualize but cannot create or delete any data.
-- ``administrator`` role has full permissions. It can create or delete any data.
+- ``administrator`` role has full permissions. It can create or delete any data. It cannot delete other administrators.
+- ``standard`` role has limited permissions which can be configured by administrators. 
 
 
 #############################################################
