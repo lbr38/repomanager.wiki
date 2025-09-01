@@ -33,14 +33,14 @@ If a new API key is generated, then all old keys become invalid and unusable.
 Endpoints
 ---------
 
-**API URL:** https://<FQDN>/api/v2
+**API root URL:** ``https://<FQDN>/api/v2``
 
 .. list-table::
    :widths: 25 20 40 60 50
    :header-rows: 1
 
    * - Endpoint and method
-     - Authentication method
+     - Authentication
      - Parameter(s)
      - Description
      - Example
