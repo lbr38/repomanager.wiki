@@ -33,7 +33,99 @@ If a new API key is generated, then all old keys become invalid and unusable.
 Endpoints
 ---------
 
-**API root URL:** ``https://<FQDN>/api/v2``
+- **API root URL:** ``https://<FQDN>/api/v2``
+- ``<SNAPSHOT_ID>`` can be retrieved when you browse a snapshot from the repositories list:
+.. image:: https://github.com/lbr38/repomanager/assets/54670129/d849e588-d4c9-459a-9e5c-98f3d5b37b19
+   :target: https://github.com/lbr38/repomanager/assets/54670129/d849e588-d4c9-459a-9e5c-98f3d5b37b19
+
+Repositories & snapshots
+~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. list-table::
+   :widths: 25 20 40 60 50
+   :header-rows: 1
+
+   * - Endpoint and method
+     - Authentication
+     - Parameter(s)
+     - Description
+     - Example
+
+   * - | /repo/
+       | ``GET``
+     - ``<APIKEY>``
+     -
+     - List all repositories
+     - .. code-block:: bash
+
+          curl --fail-with-body -s -q -X GET -H "Authorization: Bearer <API_KEY>" https://repomanager.mydomain.net/api/v2/repo/ | jq
+
+   * - | /repo/
+       | ``GET``
+     - ``<APIKEY>``
+     -
+     - List all repositories whose name is ``nginx``
+     - .. code-block:: bash
+
+          curl --fail-with-body -s -q -X GET -H "Authorization: Bearer <API_KEY>" https://repomanager.mydomain.net/api/v2/repo/ | jq -r '.results[] | select(.Name == "nginx")'
+
+   * - | /repo/
+       | ``GET``
+     - ``<APIKEY>``
+     -
+     - (RPM repos) List all repositories whose name is ``nginx`` and the release version is ``8``
+     - .. code-block:: bash
+
+          curl --fail-with-body -s -q -X GET -H "Authorization: Bearer <API_KEY>" https://repomanager.mydomain.net/api/v2/repo/ | jq -r '.results[] | select(.Name == "nginx")'
+
+   * - | /repo/
+       | ``GET``
+     - ``<APIKEY>``
+     -
+     - (DEB repos) List all repositories whose name is ``nginx``, the distribution is ``bookworm`` and the section/component is ``nginx``
+     - .. code-block:: bash
+
+          curl --fail-with-body -s -q -X GET -H "Authorization: Bearer <API_KEY>" https://repomanager.mydomain.net/api/v2/repo/ | jq -r '.results[] | select(.Name == "nginx" and .Dist == "bookworm" and .Section == "nginx")'
+
+   * - | /repo/``<REPO_ID>``/
+       | ``GET``
+     - ``<APIKEY>``
+     -
+     - List all snapshots of a repository whose ID is ``12``
+     - .. code-block:: bash
+
+          curl --fail-with-body -s -q -X GET -H "Authorization: Bearer <API_KEY>" https://repomanager.mydomain.net/api/v2/repo/12/ | jq -r
+
+   * - | /repo/``<REPO_ID>``/
+       | ``GET``
+     - ``<APIKEY>``
+     -
+     - Get the ID of the most recent snapshot of a repository whose ID is ``12``
+     - .. code-block:: bash
+
+          curl --fail-with-body -s -q -X GET -H "Authorization: Bearer <API_KEY>" https://repomanager.mydomain.net/api/v2/repo/12/ | jq -r .results[].Id | head -n1
+
+   * - | /snapshot/``<SNAPSHOT_ID>``/upload
+       | ``POST``
+     - ``<APIKEY>``
+     - | ``files`` (required)
+     - | Upload a package to a repository snapshot.
+     - .. code-block:: bash
+     
+          curl -L --post301 -s -q -X POST -H "Authorization: Bearer <APIKEY>" -F "files=@/tmp/mypackage.deb" https://repomanager.mydomain.net/api/v2/snapshot/<SNAPSHOT_ID>/upload
+
+   * - | /snapshot/``<SNAPSHOT_ID>``/rebuild
+       | ``PUT``
+     - ``<APIKEY>``
+     - | ``gpgSign`` (required)
+     - | Rebuild repository snapshot metadata.
+     - .. code-block:: bash
+     
+          curl -L -s -q -X PUT -H "Authorization: Bearer <APIKEY>" -H "Content-Type: application/json" -d '{"gpgSign":"true"}' https://repomanager.mydomain.net/api/v2/snapshot/<SNAPSHOT_ID>/rebuild
+
+
+Hosts
+~~~~~
 
 .. list-table::
    :widths: 25 20 40 60 50
@@ -207,27 +299,3 @@ Endpoints
      - .. code-block:: bash
      
           curl -L --post301 -s -q -X GET -H "Authorization: Host <HOST_ID>:<HOST_TOKEN>" https://repomanager.mydomain.net/api/v2/profile/app_server/repos | jq
-
-   * - | /snapshot/``<SNAPSHOT_ID>``/upload
-       | ``POST``
-     - ``<APIKEY>``
-     - | ``files`` (required)
-     - | Upload a package to a repository snapshot. ``<SNAPSHOT_ID>`` can be retrieved when you browse a snapshot from the REPOS list:
-       .. image:: https://github.com/lbr38/repomanager/assets/54670129/d849e588-d4c9-459a-9e5c-98f3d5b37b19
-          :target: https://github.com/lbr38/repomanager/assets/54670129/d849e588-d4c9-459a-9e5c-98f3d5b37b19
-
-     - .. code-block:: bash
-     
-          curl -L --post301 -s -q -X POST -H "Authorization: Bearer <APIKEY>" -F "files=@/tmp/mypackage.deb" https://repomanager.mydomain.net/api/v2/snapshot/<SNAPSHOT_ID>/upload
-
-   * - | /snapshot/``<SNAPSHOT_ID>``/rebuild
-       | ``PUT``
-     - ``<APIKEY>``
-     - | ``gpgSign`` (required)
-     - | Rebuild repository snapshot metadata. ``<SNAPSHOT_ID>`` can be retrieved when you browse a snapshot from the REPOS list:
-       .. image:: https://github.com/lbr38/repomanager/assets/54670129/d849e588-d4c9-459a-9e5c-98f3d5b37b19
-          :target: https://github.com/lbr38/repomanager/assets/54670129/d849e588-d4c9-459a-9e5c-98f3d5b37b19
-
-     - .. code-block:: bash
-     
-          curl -L -s -q -X PUT -H "Authorization: Bearer <APIKEY>" -H "Content-Type: application/json" -d '{"gpgSign":"true"}' https://repomanager.mydomain.net/api/v2/snapshot/<SNAPSHOT_ID>/rebuild
