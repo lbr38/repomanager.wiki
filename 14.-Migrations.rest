@@ -17,13 +17,13 @@ What to check/do after upgrading
 
 1. Once upgraded, check the docker container output with:
 
-```
+```bash
 docker logs -f repomanager
 ```
 
 Check for the ``migration started`` messages and wait until ``5.0.0 migration completed. Please check that everything is fine with your repositories.`` is displayed. Check that there is no red error message in between.
 
-```
+```bash
  ______  ____ ______   ____   _____ _____   ____  _____    ____   ___________
  \_  _ \/ __ \\____ \ /  _ \ /     \\__  \ /     \\__  \  / ___\_/ __ \_  __ \
  |  | \|  ___/|  |_> )  (_) )  Y Y  \/ __ \|   |  \/ __ \/ /_/  >  ___/|  | \/
