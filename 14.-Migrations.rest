@@ -8,14 +8,14 @@
 What to check/do before upgrading
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-- Make sure to be on the latest ``4.24.1`` version before upgrading to ``5.0.0``.
-- Make sure to do a backup of your Repomanager instance before upgrading. This includes volumes ``repomanager-data`` and ``repomanager-repo``. See https://github.com/lbr38/repomanager/wiki/13.-Backup-and-restore
-- If possible, test the upgrade on a staging environment before doing it on production.
+1. Make sure to be on the latest ``4.24.1`` version before upgrading to ``5.0.0``.
+2. Make sure to do a backup of your Repomanager instance before upgrading. This includes volumes ``repomanager-data`` and ``repomanager-repo``. See https://github.com/lbr38/repomanager/wiki/13.-Backup-and-restore
+3. If possible, test the upgrade on a staging environment before doing it on production.
 
 What to check/do after upgrading
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-- Once upgraded, check the docker container logs with:
+1. Once upgraded, check the docker container output with:
 
 ```
 docker logs -f repomanager
@@ -67,6 +67,10 @@ Check for the ``migration started`` messages and wait until ``5.0.0 migration co
 [Tue Sep 2 08:59:39] Disabling maintenance page
 ```
 
-- If an error occurs during the migration process, please open an issue and provide the logs or reach me on Discord. Restore a backup, see https://github.com/lbr38/repomanager/wiki/13.-Backup-and-restore#restoring-from-backup
+If an error occurs during the migration process, please open a Github issue and provide the logs or reach me on Discord. Then restore a backup if needed, see https://github.com/lbr38/repomanager/wiki/13.-Backup-and-restore#restoring-from-backup
+
+2. Login to Repomanager web interface and check that everything is fine with your repositories.
+3. If possible, try to do some snapshot updates and to make sure everything is working fine.
+4. Your repositories URLs have changed, you need to update the repository URLs on all your clients. See https://github.com/lbr38/repomanager/wiki/02.-Operations-on-repositories#install-a-repository-on-a-client
 
 
