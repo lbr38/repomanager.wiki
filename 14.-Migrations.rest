@@ -1,8 +1,6 @@
 5.0.0
 -----
 
-(WIP)
-
 ``5.0.0`` is a major release including breaking changes. Here is a list of what to check and do before/after upgrading.
 
 What to check/do before upgrading
