@@ -1,7 +1,7 @@
 5.0.0
 -----
 
-``5.0.0`` is a major release including breaking changes. Here is a list of what to check and do before/after upgrading.
+``5.0.0`` is a major release including breaking changes. Here is a list of what to check and do before and after upgrading.
 
 What to check/do before upgrading
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -19,7 +19,7 @@ What to check/do after upgrading
 docker logs -f repomanager
 ```
 
-Check for the ``migration started`` messages and wait until ``5.0.0 migration completed. Please check that everything is fine with your repositories.`` is displayed. Check that there is no red error message in between.
+Check for the yellow ``* migration started`` messages and wait until ``5.0.0 migration completed. Please check that everything is fine with your repositories.`` is displayed. Check that there is no red error message in between.
 
 ```bash
  ______  ____ ______   ____   _____ _____   ____  _____    ____   ___________
@@ -69,6 +69,6 @@ If an error occurs during the migration process, please open a Github issue and 
 
 2. Login to Repomanager web interface and check that everything is fine with your repositories.
 3. If possible, try to do some snapshot updates and to make sure everything is working fine.
-4. Your repositories URLs have changed, you need to update the repository URLs on all your clients. See https://github.com/lbr38/repomanager/wiki/02.-Operations-on-repositories#install-a-repository-on-a-client
+4. Your repositories URLs have changed, you need to update the repository URLs on all your clients (select snapshots > ``Install``). See https://github.com/lbr38/repomanager/wiki/02.-Operations-on-repositories#install-a-repository-on-a-client
 
 
