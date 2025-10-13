@@ -198,3 +198,14 @@ cat /etc/pki/entitlement/733946906105629479.pem
 ```
 
 You can now import the certificate, private key and CA certificate content into Repomanager (see the **Notes** under `Edit a source repository <https://github.com/lbr38/repomanager/wiki/05.-Manage-sources-repositories#edit-a-source-repository>`_)
+
+
+Non-compliant deb source repositories
+-------------------------------------
+
+Some ``.deb`` repositories do not follow the standard layout (``<root_url>/dists/<distribution>/...``) and causes issues when trying to sync them with Repomanager. For example, repositories with packages and metadata stored directly under the root URL (``<root_url>/xxx.deb``) will fail to sync.
+
+If you encounter such a repository, you can try to enable the ``NON-COMPLIANT REPOSITORY`` parameter when editing the source repository. Repomanager will try to sync from the root url without adding the ``/dists/<distribution>/`` part.
+
+If it still does not work, please open an issue on GitHub with the repository details so it can be investigated and fixed if possible.
+
