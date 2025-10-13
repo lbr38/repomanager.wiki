@@ -2,7 +2,6 @@
   :width: 13
   :alt: Delete icon
 
-
 A **source repository** is a remote repository of packages (``deb`` or ``rpm``) from a third-party publisher (e.g. **Debian official repos**). Typically, this is the repository from which you will create a mirror.
 
 
@@ -206,6 +205,8 @@ Non-compliant deb source repositories
 Some ``.deb`` repositories do not follow the standard layout (``<root_url>/dists/<distribution>/...``) and causes issues when trying to sync them with Repomanager. For example, repositories with packages and metadata stored directly under the root URL (``<root_url>/xxx.deb``) will fail to sync.
 
 If you encounter such a repository, you can try to enable the ``NON-COMPLIANT REPOSITORY`` parameter when editing the source repository. Repomanager will try to sync from the root url without adding the ``/dists/<distribution>/`` part.
+
+<img width="515" height="90" alt="image" src="https://github.com/user-attachments/assets/c046b1c9-993b-483f-b496-0c7ec51cec24" />
 
 If it still does not work, please open an issue on GitHub with the repository details so it can be investigated and fixed if possible.
 
