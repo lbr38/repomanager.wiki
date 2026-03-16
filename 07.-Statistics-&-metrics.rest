@@ -5,13 +5,8 @@ Visualize repository statistics
 
 From the **REPOSITORIES** tab:
 
-1. Locate the snapshot environment you want to visualize statistics for.
-2. Click the environment name to open the **STATISTICS & METRICS** page.
+1. Locate the repository you want to visualize statistics for.
+2. Click on the ``Release version`` or ``Dist / component`` to access the statistics tab
 
-.. image:: https://github.com/lbr38/repomanager/assets/54670129/d98d7cfe-6e7f-4a3f-a116-ee7bc2cdea08
-   :target: https://github.com/lbr38/repomanager/assets/54670129/d98d7cfe-6e7f-4a3f-a116-ee7bc2cdea08
-
-**Notes**:
-
-- You may have multiple environments pointing to the same repository snapshot, but they will have different stats values.
-
+.. image:: https://github.com/user-attachments/assets/6b6f6ce6-1e04-472c-a31b-5e553962c7e3
+   :target: https://github.com/user-attachments/assets/6b6f6ce6-1e04-472c-a31b-5e553962c7e3
