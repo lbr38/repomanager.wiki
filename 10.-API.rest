@@ -108,11 +108,20 @@ Repositories & snapshots
    * - | /snapshot/``<SNAPSHOT_ID>``/upload
        | ``POST``
      - ``<APIKEY>``
-     - | ``files`` (required)
-     - | Upload a package to a repository snapshot.
-     - .. code-block:: bash
-     
-          curl -L --post301 -s -q -X POST -H "Authorization: Bearer <APIKEY>" -F "files=@/tmp/mypackage.deb" https://repomanager.mydomain.net/api/v2/snapshot/<SNAPSHOT_ID>/upload
+     - | ``file`` (required)
+     - | Upload one or more packages to a repository snapshot.
+     - | Single file example:
+
+        .. code-block:: bash
+
+          curl -L --post301 -s -q -X POST -H "Authorization: Bearer <APIKEY>" -F "file1=@/tmp/mypackage.deb" https://repomanager.mydomain.net/api/v2/snapshot/<SNAPSHOT_ID>/upload
+
+       | Multiple files example:
+         
+        .. code-block:: bash
+        
+          curl -L --post301 -s -q -X POST -H "Authorization: Bearer <APIKEY>" -F "file1=@/tmp/mypackage1.deb" -F "file2=@/tmp/mypackage2.deb" https://repomanager.mydomain.net/api/v2/snapshot/<SNAPSHOT_ID>/upload
+
 
    * - | /snapshot/``<SNAPSHOT_ID>``/rebuild
        | ``PUT``
