@@ -1,0 +1,1 @@
+Documentation moved to https://docs.repomanager.net
