@@ -1,1 +1,1 @@
-Welcome to the repomanager wiki!
+Documentation moved to https://docs.repomanager.net
